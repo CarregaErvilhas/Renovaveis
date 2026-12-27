@@ -1,0 +1,60 @@
+# Builds the site (scripts/build.py) and publishes it on GitHub Pages at https://renovaveis.net/.
+# Runs on every push to main, by hand, and every Monday: grants open and close by date, and the build
+# is what moves them, so the site follows the calendar without a new commit.
+# One-time setup in the repo settings: Pages, Source "GitHub Actions" (custom domain renovaveis.net).
+name: Pages
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 5 * * 1"
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          submodules: true
+      - run: scripts/check.py --no-build
+      - run: scripts/build.py --out _site
+      - run: python3 brand/check.py --against _site grupo fonts vizinho
+      - run: scripts/check_links.py --site _site --no-external
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sitemap
+          path: _site/sitemap.xml
+          retention-days: 1
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Tells the IndexNow engines what to crawl again after a deploy. The job lives in OCarroEletrico so the
+  # group's sites share one copy (its docs/shared-ci.md). Failing there never fails the deploy.
+  indexnow:
+    needs: deploy
+    if: github.event_name != 'workflow_dispatch'
+    uses: CarregaErvilhas/OCarroEletrico/.github/workflows/indexnow.yml@6a7baafa7d21b699c0227df0de3a1f8cb9a80923 # main
+    with:
+      host: renovaveis.net
+      key: 332c72b572d108d00dab4535e6da8a39
+      sitemap-artifact: sitemap
