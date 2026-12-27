@@ -51,7 +51,7 @@ Factory connectors are not to be cut or swapped. And on a balcony or façade, a 
 
 - **The Portuguese wiring rules (RTIEBT) have no section on solar panels.** The famous "section 712" belongs to an international standard. What applies is section 551, on generators: the installation must disconnect if the grid fails or drifts out of limits (551.7.2) and have a disconnector the grid operator can always reach (551.7.4).
 - **A consumer unit with more than one source needs a warning sign** (462.3), unless an interlock cuts all of them before you reach live parts.
-- **The inverter's power can't exceed the home's certified power**, and anyone who declares they don't export must have a device that prevents it (DGEG's technical and quality regulation, 3.1).
+- **The combined inverter power (the whole UPAC) can't exceed the home's certified power** (DGEG's technical and quality regulation, 3.1.1), and anyone who declares they don't export must have a device that prevents it (3.1).
 - **Above 4 kW with a grid connection, there is a meter for total output** (DL 15/2022, art. 95.º, n.º 1).
 - **Equipment must be certified** by an accredited body (art. 96.º). A CE mark alone isn't that.
 - **New rules are on the way.** Despacho n.º 5825/2026 ordered replacement regulations within 180 days, and we haven't found them published yet. The ones in Despacho n.º 4/2020 still apply.

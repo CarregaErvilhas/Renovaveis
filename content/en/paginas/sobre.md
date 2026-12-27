@@ -1,5 +1,5 @@
 ---
-title: "About us: the community, the sources and the windmill"
+title: "About us: the community, the sources and the weathercock"
 description: "Renewable energy in Portugal explained, every fact with its law or its source. Made by the O Carro Elétrico community, open, with nothing to sell."
 updated: "2026-12-27"
 ---
@@ -22,9 +22,9 @@ Most of what you read about solar panels was written by someone selling them, an
 - **Nothing to sell.** No ads, no commissions, no recommended installers. This site uses no cookies and doesn't count visits.
 - **Open.** The [code and the text](https://github.com/CarregaErvilhas/Renovaveis) are on GitHub. The text is licensed CC-BY-4.0: reuse it, as long as you say where it comes from.
 
-## Why a windmill {#porque-um-moinho}
+## Why a weathercock {#porque-um-galo}
 
-Because Portugal was putting the wind to work long before there were kilowatts, and because a whitewashed windmill with solar panels for sails is a good idea, at least in a drawing. The other sites, each with its own mascot, are on the [group](/grupo/) page.
+Because it puts everything this site explains in a single drawing: the wind in the weathercock, the sun in the solar-panel tail, storage in the battery and water flowing underneath. The other sites, each with its own mascot, are on the [group](/grupo/) page.
 
 ## How to help {#como-ajudar}
 

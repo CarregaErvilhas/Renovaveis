@@ -1,5 +1,5 @@
 ---
-title: "Quem somos: a comunidade, as fontes e o moinho"
+title: "Quem somos: a comunidade, as fontes e o galo"
 description: "O Renováveis explica as energias renováveis em Portugal com a lei e a fonte de cada facto. É da comunidade d'O Carro Elétrico, aberto e sem nada para vender."
 updated: "2026-12-27"
 ---
@@ -22,9 +22,9 @@ Quase tudo o que se lê sobre painéis foi escrito por quem os vende, e quase tu
 - **Sem vender nada.** Não há anúncios, comissões nem instaladores recomendados. Este site não usa cookies nem conta visitas.
 - **Aberto.** O [código e os textos](https://github.com/CarregaErvilhas/Renovaveis) estão no GitHub. O texto tem licença CC-BY-4.0: podes reutilizá-lo, desde que digas de onde vem.
 
-## Porquê um moinho {#porque-um-moinho}
+## Porquê um galo cata-vento {#porque-um-galo}
 
-Porque Portugal já aproveitava o vento muito antes de haver kilowatts, e porque um moinho caiado com velas de painel solar é uma boa ideia, pelo menos em desenho. Os outros sites, cada um com a sua mascote, estão na página do [grupo](/grupo/).
+Porque junta num só desenho o que este site explica: o vento no cata-vento, o sol nos painéis da cauda, o armazenamento na bateria e a água a correr por baixo. Os outros sites, cada um com a sua mascote, estão na página do [grupo](/grupo/).
 
 ## Como ajudar {#como-ajudar}
 

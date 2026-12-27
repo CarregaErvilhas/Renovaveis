@@ -18,11 +18,11 @@ font = "data:font/woff2;base64," + base64.b64encode((ROOT / "brand" / "fonts" / 
 
 OG = f"""<style>@font-face{{font-family:N;src:url({font}) format("woff2");font-weight:400 900}}
 body{{margin:0;width:1200px;height:630px;background:#fbfaf5;font-family:N;color:#1b2230;position:relative;overflow:hidden}}
-.blob{{position:absolute;right:64px;top:76px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#fbe8c4,#dcebfa 72%)}}
-svg{{position:absolute;right:104px;top:62px;width:400px;height:462px}}
+.blob{{position:absolute;right:64px;top:76px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#e6f4ce,#dcebfa 72%)}}
+svg{{position:absolute;right:88px;top:64px;width:430px;height:460px}}
 h1{{position:absolute;left:80px;top:176px;margin:0;font-size:104px;line-height:1.02;font-weight:900;letter-spacing:-2px}}
-p{{position:absolute;left:80px;top:316px;margin:0;font-size:38px;line-height:1.3;width:560px;color:#5c6270;font-weight:600}}
-b{{position:absolute;left:80px;top:470px;font-size:30px;font-weight:800;color:#8a5200}}</style>
+p{{position:absolute;left:80px;top:316px;margin:0;font-size:38px;line-height:1.3;width:560px;color:#555f6b;font-weight:600}}
+b{{position:absolute;left:80px;top:470px;font-size:30px;font-weight:800;color:#4d7c0f}}</style>
 <div class="blob"></div>{mascot}
 <h1>Renováveis</h1><p>Sol, vento e água em Portugal, sem letra pequena.</p><b>renovaveis.net</b>"""
 

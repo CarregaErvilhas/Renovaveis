@@ -113,7 +113,7 @@ class Site:
         # the image changes, and a page URL they re-crawl never keeps pointing at a stale or missing image.
         og = (SITE / "static" / "og.png").read_bytes()
         self.og_image = f"{core.SITE_URL}/og.png?v={hashlib.sha256(og).hexdigest()[:10]}"
-        self.mascot = symbol(core.BRAND / "grupo" / f"{core.SITE_ID}.svg", "moinho")
+        self.mascot = symbol(core.BRAND / "grupo" / f"{core.SITE_ID}.svg", "galo")
         self.logo = symbol(SITE / "static" / "icon.svg", "logo")
         self.sitemap = {}
         self.anchors = {}
@@ -474,7 +474,7 @@ class Site:
     </div>
     <div class="stage">
       <div class="blob"></div>
-      <svg class="mascot" viewBox="0 0 260 300" role="img" aria-label="{esc(S("mascot.alt"))}"><use href="#moinho"/></svg>
+      <svg class="mascot" viewBox="0 0 280 300" role="img" aria-label="{esc(S("mascot.alt"))}"><use href="#galo"/></svg>
       <p class="bubble">{S("hero.bubble")}</p>
     </div>
   </div>
@@ -716,7 +716,7 @@ class Site:
     </div>
     <div class="stage">
       <div class="blob"></div>
-      <svg class="mascot" viewBox="0 0 260 300" role="img" aria-label="{esc(S("mascot.alt"))}"><use href="#moinho"/></svg>
+      <svg class="mascot" viewBox="0 0 280 300" role="img" aria-label="{esc(S("mascot.alt"))}"><use href="#galo"/></svg>
       <p class="bubble">{S("grupo.bubble")}</p>
     </div>
   </div>
@@ -744,7 +744,7 @@ class Site:
                          f'<p class="lead">{self.s(lang, "404.text")}</p>'
                          f'<div class="ctas"><a class="btn btn-main" href="{lang_prefix(lang)}/">{self.s(lang, "404.home")}</a></div></div>')
         main = (f'<section><div class="wrap hero-grid"><div class="hero-text">{"".join(parts)}</div>'
-                f'<div class="stage"><div class="blob"></div><svg class="mascot" viewBox="0 0 260 300" aria-hidden="true"><use href="#moinho"/></svg></div></div></section>')
+                f'<div class="stage"><div class="blob"></div><svg class="mascot" viewBox="0 0 280 300" aria-hidden="true"><use href="#galo"/></svg></div></div></section>')
         page = self.render("pt", main, title=f"404 | {core.SITE_NAME}", desc=self.s("pt", "404.text"), slug="404",
                            jsonld={"@context": "https://schema.org", "@type": "WebPage", "name": "404"},
                            robots='<meta name="robots" content="noindex">')

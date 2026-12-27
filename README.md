@@ -33,7 +33,7 @@ Podes usar, adaptar e redistribuir, incluindo para fins comerciais, desde que cr
 
 ### O nome e a imagem ficam de fora
 
-As licenças cobrem o conteúdo e o código, não a marca. Não estão licenciados o nome **Renováveis** como nome do site, o domínio, a mascote (o moinho caiado com velas de painel solar), o ícone e as imagens feitas com eles (os ficheiros em `site/static/`). As mascotes, esta incluída, e a fonte vêm do [Brand](https://github.com/CarregaErvilhas/Brand), o kit do grupo (submódulo em `brand/`, com as suas licenças). Um fork precisa de nome e de imagem próprios.
+As licenças cobrem o conteúdo e o código, não a marca. Não estão licenciados o nome **Renováveis** como nome do site, o domínio, a mascote (o galo cata-vento branco com painéis solares, bateria e água), o ícone e as imagens feitas com eles (os ficheiros em `site/static/`). As mascotes, esta incluída, e a fonte vêm do [Brand](https://github.com/CarregaErvilhas/Brand), o kit do grupo (submódulo em `brand/`, com as suas licenças). Um fork precisa de nome e de imagem próprios.
 
 A fonte Nunito tem a sua licença: [SIL OFL 1.1](https://renovaveis.net/fonts/OFL-Nunito.txt).
 

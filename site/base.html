@@ -2,7 +2,7 @@
 <!-- The one template of renovaveis.net. scripts/build.py fills every key in double braces: s.* are the strings in
      site/strings.json (trusted HTML), page.* come from the build and are already escaped. A key the
      build doesn't know fails it. Same family as O Carro Elétrico: rounded type, warm background, a mascot.
-     This site's colours are the windmill's: ochre from its cap and band, blue from its solar sails. -->
+     This site's colours are the weathercock's: leaf green from its battery, blue from its solar panels and water. -->
 <html lang="{{page.lang}}">
 <head>
 <meta charset="utf-8">
@@ -68,11 +68,11 @@
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
   [hidden] { display: none !important; }
   :root {
-    --bg: #fbfaf5; --bg-alt: #faf4e6; --card: #ffffff; --fg: #1b2230; --muted: #5c6270; --line: #eae2d2; --ctl: #857a68;
-    --ink: #8a5200; --ink-strong: #6b3f00; --ink-soft: #fbe8c4; --on-ink: #ffffff; --ink-btn: #a16207; --ink-glow: rgba(138, 82, 0, .22);
+    --bg: #fbfaf5; --bg-alt: #f4f7ec; --card: #ffffff; --fg: #1b2230; --muted: #555f6b; --line: #e2e8d6; --ctl: #758268;
+    --ink: #4d7c0f; --ink-strong: #365314; --ink-soft: #e6f4ce; --on-ink: #ffffff; --ink-btn: #4d7c0f; --ink-glow: rgba(77, 124, 15, .22);
     --sun-soft: #fde6da; --sun-ink: #7c2d0a; --sun-border: #b4440e; --mark: #fde047;
     --go: #1d5fa8; --go-shadow: #143f73; --go-soft: #dcebfa; --go-text: #ffffff; --go-ink: #143f73; --go-glow: rgba(29, 95, 168, .22);
-    --old: #f0ede6; --old-ink: #5c6270; --code-bg: #f7f1e4;
+    --old: #f0ede6; --old-ink: #5c6270; --code-bg: #f1f5ea;
     --shadow: 0 1px 2px rgba(43, 32, 10, .06), 0 10px 28px rgba(43, 32, 10, .07);
     --font: "Nunito", ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, sans-serif;
     --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -83,7 +83,7 @@
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #10151f; --bg-alt: #171d2a; --card: #1a2130; --fg: #ebedf2; --muted: #a8b0c0; --line: #2b3446; --ctl: #75829b;
-      --ink: #f5b95c; --ink-strong: #ffdca3; --ink-soft: #3a2a0e; --on-ink: #1d1200; --ink-btn: #f5b95c; --ink-glow: rgba(0, 0, 0, .3);
+      --ink: #a3e635; --ink-strong: #d9f99d; --ink-soft: #22360b; --on-ink: #0f1c03; --ink-btn: #a3e635; --ink-glow: rgba(0, 0, 0, .3);
       --sun-soft: #3d1d10; --sun-ink: #ffc9ad; --sun-border: #f08a5a; --mark: rgba(250, 204, 21, .42);
       --go: #7cc0f5; --go-shadow: #2f74b5; --go-soft: #14304d; --go-text: #06121f; --go-ink: #cfe6fb; --go-glow: rgba(0, 0, 0, .3);
       --old: #212a3b; --old-ink: #a8b0c0; --code-bg: #121927;
@@ -93,14 +93,14 @@
   }
   :root[data-theme="dark"] {
     --bg: #10151f; --bg-alt: #171d2a; --card: #1a2130; --fg: #ebedf2; --muted: #a8b0c0; --line: #2b3446; --ctl: #75829b;
-    --ink: #f5b95c; --ink-strong: #ffdca3; --ink-soft: #3a2a0e; --on-ink: #1d1200; --ink-btn: #f5b95c; --ink-glow: rgba(0, 0, 0, .3);
+    --ink: #a3e635; --ink-strong: #d9f99d; --ink-soft: #22360b; --on-ink: #0f1c03; --ink-btn: #a3e635; --ink-glow: rgba(0, 0, 0, .3);
     --sun-soft: #3d1d10; --sun-ink: #ffc9ad; --sun-border: #f08a5a; --mark: rgba(250, 204, 21, .42);
     --go: #7cc0f5; --go-shadow: #2f74b5; --go-soft: #14304d; --go-text: #06121f; --go-ink: #cfe6fb; --go-glow: rgba(0, 0, 0, .3);
     --old: #212a3b; --old-ink: #a8b0c0; --code-bg: #121927;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px rgba(0, 0, 0, .28);
     color-scheme: dark;
   }
-  /* Vision options (appearance panel). There is no colour-blind palette: ochre and blue already stay apart in the
+  /* Vision options (appearance panel). There is no colour-blind palette: leaf green and solar blue stay apart in the
      common kinds of colour blindness, and no state is told by colour alone.
      High contrast: black on white or white on black, borders on every surface, links always underlined. */
   :root[data-contrast] { --bg: #ffffff; --bg-alt: #f0f0f0; --card: #ffffff; --fg: #000000; --muted: #202020; --line: #000000; --ctl: #000000; --ink: #0033a0; --ink-btn: #0033a0; --ink-strong: #001a66; --ink-soft: #dfe8ff; --on-ink: #ffffff; --sun-soft: #fff3b0; --sun-ink: #3d2c00; --sun-border: #000000; --mark: #ffe14d; --go: #7a3300; --go-shadow: #3d1a00; --go-soft: #ffe9d2; --go-text: #ffffff; --go-ink: #3d1a00; --old: #e8e8e8; --old-ink: #202020; --code-bg: #f0f0f0; --shadow: 0 0 0 transparent; }
@@ -299,7 +299,7 @@
      only for the blob and the dot: text stays in the page's own colours. */
   .m-carro { --c: #ff6b4a; } .m-ohmigo { --c: #22c55e; } .m-voltaria { --c: #2f5bd0; }
   .m-ceme { --c: #db2777; } .m-nap { --c: #0284c7; } .m-ampere { --c: #8b5cf6; }
-  .m-renovaveis { --c: #b87708; } .m-oop { --c: #f2b33d; } .m-cabosolto { --c: #0f5c59; } .m-pano { --c: #8f2a85; }
+  .m-renovaveis { --c: #4d7c0f; } .m-oop { --c: #f2b33d; } .m-cabosolto { --c: #0f5c59; } .m-pano { --c: #8f2a85; }
   .grupo-jump { display: flex; flex-wrap: nowrap; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 28px; }
   .grupo-jump a { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--ctl); color: var(--fg); font: 800 .875rem var(--font); text-decoration: none; white-space: nowrap; }
   .grupo-jump a:hover { border-color: var(--ink); }
@@ -489,8 +489,8 @@
 </style>
 </head>
 <body>
-<!-- Drawings, defined once and reused with <use>. "moinho" is the site's mascot, from brand/grupo/renovaveis.svg: a whitewashed
-     Portuguese windmill whose sails are solar panels. "logo" is site/static/icon.svg, the same windmill without a face. -->
+<!-- Drawings, defined once and reused with <use>. "galo" is the site's mascot, from brand/grupo/renovaveis.svg: a white
+     weathercock with solar-panel tail, battery and flowing water. "logo" is site/static/icon.svg, the same weathercock without a face. -->
 <svg class="sprite" width="0" height="0" aria-hidden="true">
   <defs>
     {{page.mascot}}

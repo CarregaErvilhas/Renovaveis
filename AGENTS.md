@@ -9,7 +9,7 @@ renovaveis.net: the renewables site of the O Carro Elétrico group, for people, 
 - `/instalar/` (`/en/install/`): how to install Voltaria's skills in an assistant. The commands are `COMMANDS` in `build.py`, the text is `inst.*` in `strings.json`. Voltaria's own site and README say the same: when the way of installing changes there, change it here.
 - `scripts/check.py`: what keeps the agent honest. Every diploma, article, number with a unit and (pt) date in a page must be in the skill; no money in the prose; glossary; no assistant voice; pages current with their SKILL.md (`sourceSha`). Tone problems are warnings.
 - `scripts/core.py`: shared code. `GROUPS` (the skills this site publishes, by home page group), `SKIP` (the ones it doesn't, and why), `GRUPO` (the group's sites on `/grupo/`, read from `brand/group.json`).
-- `brand/grupo/renovaveis.svg`: the mascot, a whitewashed windmill with solar panels for sails. It lives in Brand, like every site's: change it there. `site/static/icon.svg` is the same windmill without a face. After either changes, run `scripts/make_images.py` and commit the PNG and ICO.
+- `brand/grupo/renovaveis.svg`: the mascot, a white weathercock with solar panels for a tail, a battery and flowing water. It lives in Brand, like every site's: change it there. `site/static/icon.svg` is the same weathercock without a face. After either changes, run `scripts/make_images.py` and commit the PNG and ICO.
 - `brand/`: the group's kit (a git submodule of `CarregaErvilhas/Brand`, pinned to a release tag; Dependabot bumps it weekly). The build copies `grupo/`, `fonts/` and `vizinho.*` into `_site/`, and `checks.yml` runs `brand/check.py` on the result. A new site in the kit needs its colour in `site/base.html` (`.m-<id>`).
 - `pages.yml` builds and publishes on every push to `main` and every Monday, so grants that open and close follow the calendar without a new commit. `dco.yml` and the `indexnow` job call workflows in OCarroEletrico, pinned by SHA (its `docs/shared-ci.md`).
 
@@ -17,7 +17,7 @@ Stdlib Python only, except `make_images.py`. No CI step calls a model.
 
 ## Colours
 
-Ochre `#b87708` is the site's colour (the windmill's cap and band). It is below 4.5:1 on a light background, so text uses `#8a5200` and buttons `#a16207` on light, and both `#f5b95c` on dark. Blue (`--go`, from the solar sails) is for the install buttons and the "O essencial" box; terracotta (`--sun-*`) only for the "Atenção" box. Ochre and blue stay apart in the common kinds of colour blindness, so there is no separate palette for it.
+Leaf green `#4d7c0f` is the site's colour (from the battery on the white weathercock); it meets 4.5:1 on light backgrounds and lifts to `#a3e635` on dark. Blue (`--go`, from the solar panels) is for the install buttons and the "O essencial" box; terracotta (`--sun-*`) only for the "Atenção" box. Leaf green and solar blue stay apart in the common kinds of colour blindness, so there is no separate palette for it.
 
 ## Rewriting after Voltaria changes (by hand, locally)
 

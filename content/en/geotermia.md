@@ -56,7 +56,7 @@ These criteria are ours, not from a source.
 - **How many metres of borehole?** It depends on the rock, the water in the ground and the hours of use. As a rough idea only, one designer has shown Portuguese jobs with 80 to 120 m for 10 kW and 150 to 180 m for 15 kW. Don't design with this: use it to question a quote.
 - **A horizontal loop lives off sun and rain.** No paving, no building and no trees on top. A 120 m² house would need 180 to 240 m² of free land.
 - **Having a well isn't enough** to use groundwater. A house needs a few cubic metres an hour while the machine runs. It takes a flow test and a water analysis: iron, manganese and limescale clog and damage the system.
-- **Distance to the neighbours:** we found none in Portuguese law. Ask the council.
+- **Distance to the neighbours:** for closed-loop boreholes we found no statutory distance in Portuguese law — ask the council. For groundwater abstraction wells, the rule is 100 m between abstractions by different users of the same groundwater body, unless APA sets another limit (DL 226-A/2007, art. 41.º, n.º 2, al. d)). Ask APA and the council.
 - **In a flat**, the ground is a shared part: without the condominium there's no borehole (Código Civil, art. 1421.º).
 
 ## What the law asks for {#o-que-a-lei-pede}

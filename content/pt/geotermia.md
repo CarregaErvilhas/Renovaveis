@@ -56,7 +56,7 @@ Este critério é nosso, não vem de uma fonte.
 - **Quantos metros de furo?** Depende da rocha, da água no solo e das horas de uso. Só como ordem de grandeza, um projetista mostrou obras portuguesas com 80 a 120 m para 10 kW e 150 a 180 m para 15 kW. Não projetes com isto: serve para questionares um orçamento.
 - **A captação horizontal vive do sol e da chuva.** Não se pavimenta, não se constrói e não se plantam árvores por cima. Uma casa de 120 m² pediria 180 a 240 m² livres.
 - **Ter um furo não chega** para usar água subterrânea. Uma casa pede alguns metros cúbicos por hora enquanto a máquina trabalha. Exige ensaio de caudal e análise da água: ferro, manganês e calcário entopem e estragam.
-- **Distância aos vizinhos:** não encontrámos nenhuma na lei portuguesa. Pergunta à câmara.
+- **Distância aos vizinhos:** para sondas fechadas não encontrámos distância legal portuguesa — pergunta à câmara. Para furos de água subterrânea, a regra é de 100 m entre captações de utilizadores diferentes na mesma massa de água, salvo outro limite da APA (DL 226-A/2007, art. 41.º, n.º 2, al. d)). Pergunta à APA e à câmara.
 - **Num apartamento**, o solo é parte comum: sem o condomínio não há furo (Código Civil, art. 1421.º).
 
 ## O que a lei pede {#o-que-a-lei-pede}

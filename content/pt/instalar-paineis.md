@@ -51,7 +51,7 @@ Os conectores de fábrica não se cortam nem se trocam. E numa varanda ou fachad
 
 - **As regras técnicas das instalações elétricas (RTIEBT) não têm secção para painéis.** A famosa "secção 712" é de uma norma internacional. O que se aplica é a secção 551, dos geradores: a instalação tem de se desligar se a rede falhar ou sair dos limites (551.7.2) e ter um corte sempre acessível ao distribuidor (551.7.4).
 - **Um quadro com mais de uma fonte leva placa de aviso** (462.3), salvo se um encravamento cortar todas antes de se chegar às partes ativas.
-- **A potência do inversor não pode passar a potência certificada da casa**, e quem declara que não injeta tem de ter um dispositivo que o impeça (Regulamento Técnico e de Qualidade da DGEG, 3.1).
+- **A potência total dos inversores (da UPAC) não pode passar a potência certificada da casa** (Regulamento Técnico e de Qualidade da DGEG, 3.1.1), e quem declara que não injeta tem de ter um dispositivo que o impeça (3.1).
 - **Acima de 4 kW com ligação à rede, há um contador da produção total** (DL 15/2022, art. 95.º, n.º 1).
 - **Os equipamentos têm de estar certificados** por organismo acreditado (art. 96.º). A marcação CE sozinha não é isso.
 - **Vêm aí regras novas.** O Despacho n.º 5825/2026 mandou aprovar regulamentos substitutos em 180 dias, que ainda não encontrámos publicados. Valem os do Despacho n.º 4/2020.
