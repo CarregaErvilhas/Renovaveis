@@ -95,11 +95,11 @@ Careful with pasture: the guidance only lists "temporary crops" as eligible. Rea
 ## You're a neighbour? What you can do {#vizinhos}
 
 1. **Find out what stage it's at**, on [Participa](https://participa.pt), at the council and at DGEG.
-2. **Take part in the public consultation.** It lasts 30 days in an environmental assessment. Without one, there may be no consultation at all.
+2. **Take part in the public consultation.** It lasts 30 days in an environmental assessment: check the closing date in the notice. Without an assessment, there may be no consultation at all.
 3. **Ask for documents.** You don't have to say why. The authority has 10 working days to answer and, if it fails, you have 20 days to complain to CADA, the access-to-documents commission (Lei n.º 26/2016, arts. 5.º, 15.º e 16.º).
 4. **Write down what can be checked:** the cork oaks, the spring, the house missing from the map, the plant next door that wasn't added in.
 5. **Report what breaks the rules:** to IGAMAOT, the environmental inspectorate, over the assessment; to the council or the CCDR over noise.
-6. **Administrative court.** As a rule, three months to ask for annulment (CPTA, art. 58.º, n.º 1). If you weren't notified, the clock may start when you learned of the works (art. 59.º, n.º 3).
+6. **Administrative court.** As a rule, three months to ask for annulment (CPTA, art. 58.º, n.º 1). If you weren't notified, the clock may start at publication, even if you only learn of the works later (art. 59.º, n.º 3).
 
 :::aviso
 **Taking part in the public consultation doesn't suspend the court deadline.** Nor does asking for documents. And stopping the works takes an injunction. Talk to a lawyer now, not two months from now.

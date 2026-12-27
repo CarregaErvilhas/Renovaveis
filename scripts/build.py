@@ -864,7 +864,11 @@ def main():
     ap.add_argument("--out", default=str(core.ROOT / "_site"))
     ap.add_argument("--today", default=dt.date.today().isoformat(), help="date for open/closed facts")
     a = ap.parse_args()
-    Site(Path(a.out).resolve(), a.today).build()
+    out = Path(a.out).resolve()
+    # build() empties the folder first, so it can't be the repo, a folder above it or one with sources.
+    if out == core.ROOT or out in core.ROOT.parents or (core.ROOT in out.parents and not out.relative_to(core.ROOT).parts[0].startswith("_site")):
+        raise SystemExit(f"--out {a.out}: this folder is emptied before the build; use _site or a folder outside the repo")
+    Site(out, a.today).build()
 
 
 if __name__ == "__main__":

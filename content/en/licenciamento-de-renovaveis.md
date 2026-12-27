@@ -95,7 +95,7 @@ On the mainland and in Madeira (DL 151-B/2013, anexo II):
 - **A sensitive area** is a protected area, a Natura 2000 site or the protection zone of a listed building. RAN and REN are not.
 - **The 20 MW for solar in a sensitive area** is our reading, taking the law's table literally. If in doubt, count on an assessment.
 - **Below the threshold there may be a case-by-case screening**, decided in 25 days. The smallest projects are excluded, under several conditions at once.
-- **Exempt:** solar on buildings and artificial structures, and renewables in an acceleration zone that follow its rules (DL 15/2022, art. 42.º, n.º 2). A reservoir doesn't count as an artificial structure.
+- **Exempt:** solar on buildings and artificial structures, and renewables in an acceleration zone that follow its rules (DL 15/2022, art. 42.º, n.º 2). The exemption doesn't cover reservoirs and artificial bodies of water, heritage sites, defence areas or cases with an impact on another country (n.º 3).
 - **The decision lapses after four years** if the works don't start (DL 151-B/2013, art. 23.º).
 
 What's specific to each technology is in the guides to [solar](/centrais-solares/), [wind](/parques-eolicos/), [water](/mini-hidrica/) and [geothermal](/geotermia/).

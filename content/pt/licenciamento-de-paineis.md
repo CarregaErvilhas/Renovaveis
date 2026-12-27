@@ -145,6 +145,6 @@ A tarifa garantida mantém-se até ao fim do prazo com que foi atribuída (arts.
 ## Mitos e enganos
 
 - **"Até 800 W não há papéis nenhuns."** Só sem injetar. E, na Madeira, o limite é 700 W.
-- **"O condomínio não respondeu, tenho de esperar."** Passados os 20 dias sem oposição, a comunicação é título bastante.
+- **"O condomínio não respondeu, tenho de esperar."** Passados os 20 dias sem oposição, a comunicação é título bastante. Mas os 60 dias de antecedência continuam a valer.
 - **"Como ganho pouco com a venda, não declaro nada."** O limite é do IRS. O início de atividade é outra conversa.
 - **"Dou o que sobra, por isso não preciso de comunicar."** Precisas: dar também é injetar.

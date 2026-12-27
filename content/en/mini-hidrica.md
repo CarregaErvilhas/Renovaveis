@@ -109,8 +109,9 @@ These are typical figures from a University of Porto thesis on converting mills:
 
 ## Use it or sell it {#gastar-ou-vender}
 
-- **To use:** the plant is a self-consumption unit like any other. On the mainland, up to 800 W with no export is exempt with DGEG, up to 30 kW needs [prior notice](/licenciamento-de-paineis/#quem-precisa-de-que) and up to 1 MW is registered.
-- **To sell everything:** registration up to 1 MW, a [licence](/licenciamento-de-renovaveis/) above that. There's no longer a guaranteed tariff for new plants.
+- **To use:** the plant is a self-consumption unit like any other. On the mainland, up to 800 W with no export is exempt with DGEG, up to 30 kW needs [prior notice](/licenciamento-de-paineis/#quem-precisa-de-que) and up to 1 MW is registered and needs an operating certificate.
+- **To sell everything:** registration and an operating certificate up to 1 MW, a [licence](/licenciamento-de-renovaveis/) above that. There's no longer a guaranteed tariff for new plants.
+- **With an environmental impact assessment it is always a licence,** even below 1 MW.
 - **The two permits go together.** If the water title ends, the electricity licence falls with it (DL 15/2022, art. 38.º).
 
 ## When the concession ends {#fim-da-concessao}

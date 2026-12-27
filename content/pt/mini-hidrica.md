@@ -109,8 +109,9 @@ São valores típicos de uma tese da Universidade do Porto sobre transformar moi
 
 ## Gastar ou vender {#gastar-ou-vender}
 
-- **Para gastar:** a central é uma unidade de autoconsumo como as outras. No continente, até 800 W sem injetar está isenta na DGEG, até 30 kW faz [comunicação prévia](/licenciamento-de-paineis/#quem-precisa-de-que) e até 1 MW regista-se.
-- **Para vender tudo:** registo até 1 MW, [licença](/licenciamento-de-renovaveis/) acima disso. Já não há tarifa garantida para centrais novas.
+- **Para gastar:** a central é uma unidade de autoconsumo como as outras. No continente, até 800 W sem injetar está isenta na DGEG, até 30 kW faz [comunicação prévia](/licenciamento-de-paineis/#quem-precisa-de-que) e até 1 MW regista-se e pede certificado de exploração.
+- **Para vender tudo:** registo e certificado de exploração até 1 MW, [licença](/licenciamento-de-renovaveis/) acima disso. Já não há tarifa garantida para centrais novas.
+- **Com avaliação de impacte ambiental, é sempre licença,** mesmo abaixo de 1 MW.
 - **As duas licenças andam juntas.** Se o título da água acaba, a licença elétrica cai com ele (DL 15/2022, art. 38.º).
 
 ## Quando a concessão acaba {#fim-da-concessao}

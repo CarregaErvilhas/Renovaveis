@@ -145,6 +145,6 @@ The guaranteed tariff lasts until the end of the term it was granted for (arts. 
 ## Myths and mistakes {#mitos-e-enganos}
 
 - **"Up to 800 W there's no paperwork at all."** Only if you don't export. And in Madeira the limit is 700 W.
-- **"The condominium didn't answer, so I have to wait."** After 20 days with no objection, your notice is title enough.
+- **"The condominium didn't answer, so I have to wait."** After 20 days with no objection, your notice is title enough. But the 60 days' notice still applies.
 - **"I earn so little from sales that I needn't declare anything."** That limit is for income tax. Registering the activity is another matter.
 - **"I give the surplus away, so I don't have to notify."** You do: giving is still exporting.

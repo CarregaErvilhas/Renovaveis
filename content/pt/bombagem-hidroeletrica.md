@@ -74,7 +74,7 @@ Para quem avalia um projeto:
 - **Acima de 1 MW há [licença de produção e de exploração](/licenciamento-de-renovaveis/)** (art. 11.º, n.º 2), que dura o que durar o título da água (art. 30.º, n.º 2).
 - **Água pública pede concessão**, até 75 anos, e no fim as obras passam de graça para o Estado (Lei 58/2005, arts. 61.º e 69.º). Como se consegue está em [o moinho e o açude](/mini-hidrica/#a-concessao).
 - **Juntar bombas a uma barragem que já existe** obriga, na nossa leitura, a rever o título (DL 226-A/2007, art. 29.º), e pode ter avaliação ambiental própria.
-- **Avaliação de impacte ambiental:** há sempre se a água retida, nova ou a mais, passar de 10 milhões de m³, e em regra a partir de 20 MW (DL 151-B/2013).
+- **Avaliação de impacte ambiental:** há sempre se a água retida, nova ou a mais, passar de 10 milhões de m³, e em regra a partir de 20 MW. Em área sensível, apanha quase todas as centrais (DL 151-B/2013).
 - **Tarifas de acesso:** o produtor hidroelétrico não as paga na eletricidade que compra para bombar, até ao fim de 2029 (Regulamento Tarifário, art. 56.º).
 
 ## Porque não serve para uma casa {#porque-nao-serve-para-uma-casa}

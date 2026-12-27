@@ -95,7 +95,7 @@ No continente e na Madeira (DL 151-B/2013, anexo II):
 - **Área sensível** é área protegida, Rede Natura 2000 ou zona de proteção de imóvel classificado. RAN e REN não são.
 - **Os 20 MW para o solar em área sensível** são leitura nossa, à letra do quadro da lei. Na dúvida, conta com avaliação.
 - **Abaixo do limiar pode haver análise caso a caso**, com decisão em 25 dias. Há exclusões para os projetos mais pequenos, com várias condições ao mesmo tempo.
-- **Isentos:** o solar em edifícios e estruturas artificiais, e as renováveis numa zona de aceleração que cumpram as regras dela (DL 15/2022, art. 42.º, n.º 2). Uma albufeira não conta como estrutura artificial.
+- **Isentos:** o solar em edifícios e estruturas artificiais, e as renováveis numa zona de aceleração que cumpram as regras dela (DL 15/2022, art. 42.º, n.º 2). A isenção cai em albufeiras e massas de água artificiais, património, zonas de defesa e casos com impacte noutro país (n.º 3).
 - **A decisão caduca em quatro anos** se a obra não começar (DL 151-B/2013, art. 23.º).
 
 O que é próprio de cada tecnologia está nos guias do [solar](/centrais-solares/), do [vento](/parques-eolicos/), da [água](/mini-hidrica/) e da [geotermia](/geotermia/).

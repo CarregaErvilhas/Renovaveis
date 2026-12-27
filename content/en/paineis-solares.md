@@ -155,7 +155,7 @@ This covers consumers (DL 24/2014).
 
 - **The deadline:** 30 days if you signed at home or on a sales excursion; 14 days in other cases away from the shop, by phone or online (arts. 3.º, al. i), e 10.º, n.º 1). If you walked into the shop yourself, you don't have this right.
 - **When it starts:** for a purchase, the day you receive the last item; for services, the day of the contract. Selling and installing panels is a purchase under this law (art. 3.º, al. j)); paying a monthly fee for panels the company keeps may be a service. If in doubt, count from the day you signed.
-- **Nobody told you about this right?** The deadline stretches by another 12 months (art. 10.º, n.os 2 e 3).
+- **Nobody told you about this right?** The deadline stretches by another 12 months. If they tell you in the meantime, the 30 or 14 days start again from that day (art. 10.º, n.os 2 e 3).
 - **How to do it:** any clear statement works, sent in time. The burden of proof is yours: registered post or email, not just a phone call (art. 11.º). Penalties for withdrawing are void (n.º 7).
 - **Your money comes back within 14 days** (art. 12.º, n.º 1). After that, double (n.º 6). The seller may wait for the goods or for proof that you sent them (n.º 4). You return them within 14 days and pay for it, if you were told so (art. 13.º).
 - **"It's already installed" isn't enough to refuse.** The rule that ends the right once everything is done applies to services, and needs your express request to start early (arts. 15.º e 17.º). The law doesn't say who pays to take the panels down, and the seller may claim loss of value: send the statement anyway and take the case to arbitration.

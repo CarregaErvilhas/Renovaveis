@@ -155,7 +155,7 @@ Vale para consumidores (DL 24/2014).
 
 - **O prazo:** 30 dias se assinaste em tua casa ou numa excursão do vendedor; 14 dias nos outros casos fora da loja, por telefone ou pela internet (arts. 3.º, al. i), e 10.º, n.º 1). Quem vai à loja por sua iniciativa não tem este direito.
 - **Quando começa:** na compra, no dia em que recebes o último bem; nos serviços, no dia do contrato. Vender e instalar painéis é compra para esta lei (art. 3.º, al. j)); pagar uma mensalidade por painéis que ficam da empresa pode ser serviço. Na dúvida, conta desde a assinatura.
-- **Não te informaram deste direito?** O prazo estica mais 12 meses (art. 10.º, n.os 2 e 3).
+- **Não te informaram deste direito?** O prazo estica mais 12 meses. Se te informarem entretanto, contam-se de novo os 30 ou 14 dias desde esse dia (art. 10.º, n.os 2 e 3).
 - **Como se faz:** qualquer declaração clara serve, dentro do prazo. A prova é tua: carta registada ou email, não só telefone (art. 11.º). Penalizações por desistir são nulas (n.º 7).
 - **O dinheiro volta em 14 dias** (art. 12.º, n.º 1). Passado o prazo, em dobro (n.º 6). O vendedor pode esperar até receber os bens ou a prova do envio (n.º 4). Tu devolves em 14 dias e pagas a devolução, se foste avisado disso (art. 13.º).
 - **"Já está montado" não chega para recusar.** A regra que tira o direito depois de tudo feito é dos serviços, e exige pedido expresso para começar mais cedo (arts. 15.º e 17.º). A lei não diz quem paga a desmontagem, e o vendedor pode alegar desvalorização: manda a declaração na mesma e leva o caso à arbitragem.

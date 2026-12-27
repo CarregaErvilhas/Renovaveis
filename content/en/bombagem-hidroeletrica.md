@@ -74,7 +74,7 @@ For anyone weighing up a project:
 - **Above 1 MW it needs a [production and an operating licence](/licenciamento-de-renovaveis/)** (art. 11.º, n.º 2), which lasts as long as the water title (art. 30.º, n.º 2).
 - **Public water takes a concession**, for up to 75 years, and at the end the works pass to the State free of charge (Lei 58/2005, arts. 61.º e 69.º). How to get one is in [the mill and the weir](/mini-hidrica/#a-concessao).
 - **Adding pumps to an existing dam** means, on our reading, revising the title (DL 226-A/2007, art. 29.º), and may need an environmental assessment of its own.
-- **Environmental impact assessment:** always, if the water held back, new or extra, exceeds 10 million m³, and as a rule from 20 MW (DL 151-B/2013).
+- **Environmental impact assessment:** always, if the water held back, new or extra, exceeds 10 million m³, and as a rule from 20 MW. In a sensitive area it catches almost every plant (DL 151-B/2013).
 - **Access tariffs:** a hydro producer doesn't pay them on the electricity it buys for pumping, until the end of 2029 (Regulamento Tarifário, art. 56.º).
 
 ## Why it makes no sense for a home {#porque-nao-serve-para-uma-casa}

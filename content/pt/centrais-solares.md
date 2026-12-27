@@ -95,11 +95,11 @@ Atenção ao pasto: a orientação só dá como elegíveis as "culturas temporá
 ## És vizinho? O que podes fazer {#vizinhos}
 
 1. **Descobre em que fase está**, no [Participa](https://participa.pt), na câmara e na DGEG.
-2. **Participa na consulta pública.** São 30 dias na avaliação ambiental. Sem ela, pode não haver consulta nenhuma.
+2. **Participa na consulta pública.** São 30 dias na avaliação ambiental: confirma no anúncio a data em que acaba. Sem avaliação, pode não haver consulta nenhuma.
 3. **Pede documentos.** Não tens de dizer porquê. A entidade tem 10 dias úteis para responder e, se falhar, tens 20 dias para te queixares à CADA (Lei n.º 26/2016, arts. 5.º, 15.º e 16.º).
 4. **Escreve o que se pode verificar:** os sobreiros, a nascente, a casa que falta no mapa, a central ao lado que não foi somada.
 5. **Queixa-te do que não cumpre:** à IGAMAOT, se for a avaliação ambiental; à câmara ou à CCDR, se for ruído.
-6. **Tribunal administrativo.** Em regra, três meses para pedir a anulação (CPTA, art. 58.º, n.º 1). Se não foste notificado, o prazo pode contar de quando soubeste da obra (art. 59.º, n.º 3).
+6. **Tribunal administrativo.** Em regra, três meses para pedir a anulação (CPTA, art. 58.º, n.º 1). Se não foste notificado, o prazo pode começar logo na publicação, mesmo que só saibas da obra mais tarde (art. 59.º, n.º 3).
 
 :::aviso
 **Participar na consulta pública não suspende o prazo do tribunal.** Pedir documentos também não. E parar uma obra exige uma providência cautelar. Fala com um advogado já, não ao fim de dois meses.
