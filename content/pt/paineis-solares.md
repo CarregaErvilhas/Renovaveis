@@ -63,7 +63,7 @@ Uma proposta que promete 90 % de autoconsumo, sem bateria nem ninguém em casa d
 
 1. **Soma o consumo das horas de sol**, em kWh por ano, de preferência mês a mês.
 2. **Vê quanto produz 1 kWp** no teu telhado, no PVGIS.
-3. **Divide um pelo outro.** É o ponto de partida. No exemplo da DECO dá cerca de 1,4 kW, e a DECO foi a cerca de 1,8 kW, a contar com 30 % de sobra. Casa vazia de dia pede bem menos.
+3. **Divide um pelo outro.** É o ponto de partida, por um método nosso. No exemplo da DECO dá cerca de 1,4 kW, e a DECO foi a cerca de 1,8 kW, a contar com 30 % de sobra. Casa vazia de dia pede bem menos.
 4. **Confirma com a curva de 15 minutos** de um dia de verão e de um de inverno.
 5. **Junta o que vem aí:** carro carregado de dia, ar condicionado, bomba de calor.
 6. **Na dúvida, começa pequeno e mede.** A DECO aconselha pelo menos seis meses antes de aumentar. Pergunta já se o inversor deixa crescer.

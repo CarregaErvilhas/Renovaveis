@@ -8,7 +8,7 @@ sourceSha: "f77bf6734c27673e25a8bc49531e4f9faa987c6dfaebd77380903a708bea4d5a"
 updated: "2026-12-27"
 ---
 
-Geotermia são três coisas diferentes. Nos Açores é eletricidade feita com fluido entre 240 e 300 °C. Nas termas é água já quente. Na tua casa é uma bomba de calor que vai buscar energia a um solo a 16 ou 18 °C. Essa funciona em quase todo o país, mas o furo é caro e o nosso inverno ameno demora a pagá-lo.
+Geotermia são três coisas diferentes. Nos Açores é eletricidade feita com fluido entre 240 e 300 °C. Nas termas é água já quente. Na tua casa é uma bomba de calor que vai buscar energia a um solo a 16 ou 18 °C. Essa funciona em quase todo o país, mas o furo é caro e, na nossa opinião, o inverno ameno demora a pagá-lo.
 
 :::essencial
 - **Compara sempre com uma bomba de calor ar-água.** A geotérmica rende mais, mas o que encarece são os furos.
@@ -56,6 +56,7 @@ Este critério é nosso, não vem de uma fonte.
 - **Quantos metros de furo?** Depende da rocha, da água no solo e das horas de uso. Só como ordem de grandeza, um projetista mostrou obras portuguesas com 80 a 120 m para 10 kW e 150 a 180 m para 15 kW. Não projetes com isto: serve para questionares um orçamento.
 - **A captação horizontal vive do sol e da chuva.** Não se pavimenta, não se constrói e não se plantam árvores por cima. Uma casa de 120 m² pediria 180 a 240 m² livres.
 - **Ter um furo não chega** para usar água subterrânea. Uma casa pede alguns metros cúbicos por hora enquanto a máquina trabalha. Exige ensaio de caudal e análise da água: ferro, manganês e calcário entopem e estragam.
+- **Distância aos vizinhos:** não encontrámos nenhuma na lei portuguesa. Pergunta à câmara.
 - **Num apartamento**, o solo é parte comum: sem o condomínio não há furo (Código Civil, art. 1421.º).
 
 ## O que a lei pede {#o-que-a-lei-pede}

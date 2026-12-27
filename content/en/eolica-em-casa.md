@@ -98,7 +98,9 @@ You still notify the council beforehand, with the location, the height and radiu
 
 **With DGEG**, the energy authority, the [same bands as solar panels](/licenciamento-de-paineis/#quem-precisa-de-que) apply. Up to 800 W with nothing exported, nothing; the rest up to 30 kW, prior notice. If you already have panels, the powers add up. That's our reading: ask DGEG how to amend your registration.
 
-**Noise** is what upsets neighbours most. A typical 2 kW turbine makes about 55 dB at 15 m from the rotor, rises with the wind and carries on at night. In areas the council hasn't classified, total outdoor noise can't exceed 53 dB(A) at night (DL 9/2007, art. 11.º). If it counts as neighbourhood noise, the police can order it stopped between 11pm and 7am (art. 24.º). Talk to the people next door before you buy.
+**Noise** is what upsets neighbours most. A typical 2 kW turbine makes about 55 dB at 15 m from the rotor, rises with the wind and carries on at night. In areas the council hasn't classified, total outdoor noise can't exceed 53 dB(A) at night (DL 9/2007, art. 11.º). If it counts as neighbourhood noise, which is our reading, the police can order it stopped between 11pm and 7am (art. 24.º). Talk to the people next door before you buy.
+
+**Near an airfield or heliport**, ask the council and ANAC, the aviation authority, too. The aviation rules for small turbines are unconfirmed.
 
 ## Myths and mistakes {#mitos-e-enganos}
 

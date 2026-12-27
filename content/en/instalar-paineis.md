@@ -28,7 +28,7 @@ The table covers mainland Portugal, under the version of DL 15/2022 in force sin
 | Above 800 W, all other cases | Prior notice up to 30 kW; registration above that, up to 1 MW | Required (n.º 1) |
 
 - **The technician may come back through the side door.** With prior notice, going live is registered with a statement of responsibility from a qualified technician (art. 59.º, n.º 4). The article makes no exception for kits. Whether DGEG insists on it in practice is unconfirmed: ask before you buy.
-- **Work on the home's fixed wiring is always for a professional**, with or without a design (DL 96/2017, art. 7.º, n.os 1 e 2). A new circuit or a change to the consumer unit counts, even for panels up to 800 W.
+- **Work on the home's fixed wiring is always for a professional**, with or without a design (DL 96/2017, art. 7.º, n.os 1 e 2). A new circuit or a change to the consumer unit counts, even for panels up to 800 W. On our reading, a kit that calls for such work doesn't fit the 1.5 kW exception either.
 - **Who the professionals are:** an entidade instaladora (EI) is a licensed company. An individual technician can take on low-voltage installations up to 41.4 kVA, with insurance (Lei n.º 14/2015, art. 4.º).
 - **The installer answers** for the equipment being certified and for the installation being notified, registered or exempt (DL 15/2022, art. 84.º, n.os 3 e 4).
 - **In a block of flats**, on a shared part, you first have to [notify the building's management](/licenciamento-de-paineis/#condominio-e-casa-arrendada).
@@ -51,7 +51,7 @@ Factory connectors are not to be cut or swapped. And on a balcony or façade, a 
 
 - **The Portuguese wiring rules (RTIEBT) have no section on solar panels.** The famous "section 712" belongs to an international standard. What applies is section 551, on generators: the installation must disconnect if the grid fails or drifts out of limits (551.7.2) and have a disconnector the grid operator can always reach (551.7.4).
 - **A consumer unit with more than one source needs a warning sign** (462.3), unless an interlock cuts all of them before you reach live parts.
-- **The panels' power can't exceed the home's certified power**, and anyone who declares they don't export must have a device that prevents it (DGEG's technical and quality regulation, 3.1).
+- **The inverter's power can't exceed the home's certified power**, and anyone who declares they don't export must have a device that prevents it (DGEG's technical and quality regulation, 3.1).
 - **Above 4 kW with a grid connection, there is a meter for total output** (DL 15/2022, art. 95.º, n.º 1).
 - **Equipment must be certified** by an accredited body (art. 96.º). A CE mark alone isn't that.
 - **New rules are on the way.** Despacho n.º 5825/2026 ordered replacement regulations within 180 days, and we haven't found them published yet. The ones in Despacho n.º 4/2020 still apply.

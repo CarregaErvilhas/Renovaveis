@@ -92,7 +92,7 @@ You also pay the water resources fee, by volume used, even if you return the wat
 
 This is often the best place. The drop and the water are already there, no new weir is needed and the flow is known. Look for the valve that lowers the pressure, the inlet to a reservoir or a drop in an irrigation canal.
 
-- **The title has to cover the new use.** Changing the type of use means asking for a review (DL 226-A/2007, art. 29.º, n.º 1).
+- **The title has to cover the new use.** Changing the type of use means asking for a review (DL 226-A/2007, art. 29.º, n.º 1). We found no exemption for running already abstracted water through a turbine: ask APA.
 - **The holder of the water applies:** the irrigators' association, the council or the water company. Not whoever sells the turbine.
 - **Irrigation or supply comes first.** The turbine gets a bypass, so nothing stops when it does.
 

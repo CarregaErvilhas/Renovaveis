@@ -83,10 +83,10 @@ Careful with pasture: the guidance only lists "temporary crops" as eligible. Rea
 
 ## Where it can be built {#onde-se-pode-construir}
 
-- **Environmental assessment.** Outside sensitive areas, it's mandatory from 100 ha covered by panels and inverters. In protected areas, Natura 2000 sites or the protection zone of a listed building, from 10 ha or 20 MW (DL 151-B/2013, anexo II). Below that, there may be a case-by-case screening.
+- **Environmental assessment.** Outside sensitive areas, it's mandatory from 100 ha covered by panels and inverters. In protected areas, Natura 2000 sites or the protection zone of a listed building, from 10 ha or 20 MW (DL 151-B/2013, anexo II). That the 20 MW applies to solar is our reading. Below these thresholds, there may be a case-by-case screening.
 - **RAN**, protected farmland. It needs a binding opinion, no alternative outside it and a compatible farming project (DL 15/2022, art. 50.º, n.º 1). Saying there will be sheep isn't enough.
 - **REN**, the ecological reserve. It depends on the type of area: in some, a notice to the regional authority (CCDR) is enough; in others it's banned, such as dunes, cliffs and reservoir banks (DL 166/2008).
-- **Cork oaks and holm oaks.** Felling any of them needs authorisation, even a single tree (DL 169/2001, art. 3.º, n.º 1). In a stand, only with a declaration of essential public utility. Felling without permission means 25 years with no building or new activity on the land (art. 5.º).
+- **Cork oaks and holm oaks.** Felling any of them needs authorisation, even a single tree (DL 169/2001, art. 3.º, n.º 1). A stand can only be converted with a declaration of essential public utility. Felling a stand without permission means 25 years with no building or new activity on the land (art. 5.º).
 - **A 100 m strip against wildfires.** Whoever runs the plant clears it, but it can fall on other people's land: the owner has to let them in, with 10 working days' notice (DL 82/2021, arts. 49.º e 56.º). It is not a minimum distance to homes.
 - **Floating solar.** It also needs a title to use the water, and doesn't get the environmental exemption for artificial structures (DL 15/2022, arts. 23.º e 42.º, n.º 3).
 

@@ -61,6 +61,8 @@ The managing entity (EGAC) is mandatory. It can be a person or a company, a memb
 
 The internal rules are mandatory too. They must say at least how people join and leave, which majorities decide, how energy is shared, who pays the tariffs and what happens to the surplus and the income (art. 86.º, n.º 1). Add breakdowns, insurance and dismantling.
 
+**In a large project, the managing entity has more duties.** When households share more than 30 kW in houses or 100 kW in blocks of flats, it takes on a supplier's duties, with adaptations (art. 86.º, n.º 8). It isn't clear whether that's counted per unit or added up: ask DGEG.
+
 :::aviso
 **Members answer jointly** for the group's duties (art. 86.º, n.º 5). If the managing entity doesn't pay the access tariffs, the grid operator suspends sharing for everyone until it does.
 :::
@@ -89,7 +91,7 @@ Expect two bills:
 1. **Yours**, from your supplier, with the shared energy already taken off.
 2. **The managing entity's**, with the grid tariffs on the shared energy, split as the internal rules say.
 
-On top come your share of the work, the meters, the managing entity's fee and, as a rule, a supply contract for the panels themselves. An offer that only shows the price of the shared kWh is incomplete.
+On top come your share of the work, the meters, the managing entity's fee and, as a rule, a supply contract for the panels themselves. An offer that only shows the price of the shared kWh is incomplete. The VAT on what the managing entity charges members is unconfirmed: ask the Tax Authority.
 
 ## Switching supplier, selling up, leaving {#sair}
 

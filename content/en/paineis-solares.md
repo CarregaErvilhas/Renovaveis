@@ -63,7 +63,7 @@ A quote that promises 90% self-consumption, with no battery and nobody home by d
 
 1. **Add up your daylight consumption**, in kWh a year, ideally month by month.
 2. **See what 1 kWp yields** on your roof, in PVGIS.
-3. **Divide one by the other.** That's your starting point. In DECO's example it comes to about 1.4 kW, and DECO went for about 1.8 kW, allowing for a 30% surplus. A home that's empty by day needs far less.
+3. **Divide one by the other.** That's your starting point, by a method of our own. In DECO's example it comes to about 1.4 kW, and DECO went for about 1.8 kW, allowing for a 30% surplus. A home that's empty by day needs far less.
 4. **Check it against the 15-minute curve** of one summer day and one winter day.
 5. **Add what's coming:** a car charged by day, air conditioning, a heat pump.
 6. **If in doubt, start small and measure.** DECO advises at least six months before adding more. Ask now whether the inverter leaves room to grow.

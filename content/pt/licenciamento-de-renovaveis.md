@@ -54,7 +54,7 @@ O título de reserva de capacidade (TRC) dá o direito de injetar uma potência 
 1. **Terreno e rede.** Para a licença de produção chega um contrato-promessa. O que ele deve dizer está em [ceder o terreno](/centrais-solares/#o-contrato-do-terreno).
 2. **Título de capacidade e caução.**
 3. **Ambiente.** Avaliação de impacte, análise caso a caso ou incidências, e ainda RAN, REN e património.
-4. **Pedido da licença de produção.** Até um ano depois do título, se houver avaliação ambiental; seis meses, se não houver (art. 14.º, n.º 1). Leva plano de encerramento e plano de participação das comunidades.
+4. **Pedido da licença de produção.** Até um ano depois do título, se houver avaliação ambiental; seis meses, se não houver (art. 14.º, n.º 1). Leva plano de encerramento e plano de participação das comunidades, cujos critérios dependem de uma portaria que não encontrámos.
 5. **Licença de produção.**
 6. **Câmara:** controlo urbanístico e protocolo das contrapartidas.
 7. **Construção**, testes e vistoria.
@@ -93,6 +93,7 @@ No continente e na Madeira (DL 151-B/2013, anexo II):
 | Geotermia | Furos de 1000 m ou mais; central de 50 MW ou mais | Os mesmos furos; central de 20 MW ou mais |
 
 - **Área sensível** é área protegida, Rede Natura 2000 ou zona de proteção de imóvel classificado. RAN e REN não são.
+- **Os 20 MW para o solar em área sensível** são leitura nossa, à letra do quadro da lei. Na dúvida, conta com avaliação.
 - **Abaixo do limiar pode haver análise caso a caso**, com decisão em 25 dias. Há exclusões para os projetos mais pequenos, com várias condições ao mesmo tempo.
 - **Isentos:** o solar em edifícios e estruturas artificiais, e as renováveis numa zona de aceleração que cumpram as regras dela (DL 15/2022, art. 42.º, n.º 2). Uma albufeira não conta como estrutura artificial.
 - **A decisão caduca em quatro anos** se a obra não começar (DL 151-B/2013, art. 23.º).

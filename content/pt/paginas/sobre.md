@@ -18,7 +18,7 @@ Quase tudo o que se lê sobre painéis foi escrito por quem os vende, e quase tu
 
 - **As fontes primeiro.** O que a lei diz vem com o artigo. A posição de uma entidade é dela, nunca lei. O que vem da imprensa nunca é regra, e um estudo vem com o país e o ano.
 - **A dúvida à vista.** Quando dois diplomas se contradizem, ou quando não encontrámos resposta, dizemo-lo e dizemos a quem perguntar.
-- **Um facto, um dono.** A lei e as regras vivem no [Voltaria](https://voltaria.ocarroeletrico.com/), um conjunto aberto de guias para assistentes de IA. Este site reescreve-as para pessoas. Um agente de IA escreve as páginas, um programa confere cada artigo, número e data com o original, e a publicação é decidida por pessoas.
+- **Um facto, um dono.** A lei e as regras vivem no [Voltaria](https://voltaria.ocarroeletrico.com/), um conjunto aberto de guias para assistentes de IA. Este site reescreve-as para pessoas. Um agente de IA escreve as páginas, um programa confere se os artigos e os números que citam estão no original, e a publicação é decidida por pessoas.
 - **Sem vender nada.** Não há anúncios, comissões nem instaladores recomendados. Este site não usa cookies nem conta visitas.
 - **Aberto.** O [código e os textos](https://github.com/CarregaErvilhas/Renovaveis) estão no GitHub. O texto tem licença CC-BY-4.0: podes reutilizá-lo, desde que digas de onde vem.
 

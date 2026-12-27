@@ -71,6 +71,7 @@ O contrato segue as [regras das centrais solares](/centrais-solares/#o-contrato-
 - **O pagamento** pode ser por torre, por MW ou por percentagem. Define um mínimo com a turbina parada.
 - **Escreve o que muda se trocarem as turbinas.** Com menos torres, quem fica sem uma deixa de receber.
 - **A fundação costuma ficar.** Em dois processos de 2025, retiravam-se só os primeiros 50 cm do betão. Se queres mais fundo, escreve-o, com garantia bancária.
+- **As pás são difíceis de reciclar.** Vários países proíbem pô-las em aterro. Não encontrámos proibição própria em Portugal: pergunta para onde vão.
 
 ### É um baldio {#baldio}
 

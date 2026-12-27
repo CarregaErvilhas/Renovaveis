@@ -28,7 +28,7 @@ O quadro vale para o continente, com a redação do DL 15/2022 em vigor desde 28
 | Acima de 800 W, nos outros casos | Comunicação prévia até 30 kW; registo acima disso, até 1 MW | Obrigatório (n.º 1) |
 
 - **O técnico pode voltar pela porta dos fundos.** Com comunicação prévia, a entrada em funcionamento é registada com o termo de responsabilidade de um técnico habilitado (art. 59.º, n.º 4). O artigo não abre exceção para kits. Se a DGEG o exige na prática está por confirmar: pergunta antes de comprar.
-- **Obra na instalação fixa da casa é sempre de profissional**, com ou sem projeto (DL 96/2017, art. 7.º, n.os 1 e 2). Um circuito novo ou uma mexida no quadro contam, mesmo para painéis até 800 W.
+- **Obra na instalação fixa da casa é sempre de profissional**, com ou sem projeto (DL 96/2017, art. 7.º, n.os 1 e 2). Um circuito novo ou uma mexida no quadro contam, mesmo para painéis até 800 W. Na nossa leitura, um kit que obrigue a essa obra também não cabe na exceção dos 1,5 kW.
 - **Quem são os profissionais:** uma entidade instaladora (EI) é uma empresa habilitada. Um técnico responsável a título individual pode assumir instalações em baixa tensão até 41,4 kVA, com seguro (Lei n.º 14/2015, art. 4.º).
 - **O instalador responde** por os equipamentos estarem certificados e por a instalação estar comunicada, registada ou isenta (DL 15/2022, art. 84.º, n.os 3 e 4).
 - **Num prédio**, em parte comum, há uma [comunicação à administração](/licenciamento-de-paineis/#condominio-e-casa-arrendada) antes de tudo.
@@ -51,7 +51,7 @@ Os conectores de fábrica não se cortam nem se trocam. E numa varanda ou fachad
 
 - **As regras técnicas das instalações elétricas (RTIEBT) não têm secção para painéis.** A famosa "secção 712" é de uma norma internacional. O que se aplica é a secção 551, dos geradores: a instalação tem de se desligar se a rede falhar ou sair dos limites (551.7.2) e ter um corte sempre acessível ao distribuidor (551.7.4).
 - **Um quadro com mais de uma fonte leva placa de aviso** (462.3), salvo se um encravamento cortar todas antes de se chegar às partes ativas.
-- **A potência dos painéis não pode passar a potência certificada da casa**, e quem declara que não injeta tem de ter um dispositivo que o impeça (Regulamento Técnico e de Qualidade da DGEG, 3.1).
+- **A potência do inversor não pode passar a potência certificada da casa**, e quem declara que não injeta tem de ter um dispositivo que o impeça (Regulamento Técnico e de Qualidade da DGEG, 3.1).
 - **Acima de 4 kW com ligação à rede, há um contador da produção total** (DL 15/2022, art. 95.º, n.º 1).
 - **Os equipamentos têm de estar certificados** por organismo acreditado (art. 96.º). A marcação CE sozinha não é isso.
 - **Vêm aí regras novas.** O Despacho n.º 5825/2026 mandou aprovar regulamentos substitutos em 180 dias, que ainda não encontrámos publicados. Valem os do Despacho n.º 4/2020.

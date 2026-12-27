@@ -83,10 +83,10 @@ Atenção ao pasto: a orientação só dá como elegíveis as "culturas temporá
 
 ## Onde se pode construir {#onde-se-pode-construir}
 
-- **Avaliação ambiental.** Fora de área sensível, é obrigatória a partir de 100 ha ocupados por painéis e inversores. Em área protegida, Rede Natura ou zona de proteção de imóvel classificado, a partir de 10 ha ou 20 MW (DL 151-B/2013, anexo II). Abaixo disso, pode haver análise caso a caso.
+- **Avaliação ambiental.** Fora de área sensível, é obrigatória a partir de 100 ha ocupados por painéis e inversores. Em área protegida, Rede Natura ou zona de proteção de imóvel classificado, a partir de 10 ha ou 20 MW (DL 151-B/2013, anexo II). Que os 20 MW valem para o solar é leitura nossa. Abaixo destes limiares, pode haver análise caso a caso.
 - **RAN**, o solo agrícola protegido. Precisa de parecer vinculativo, de não haver alternativa fora dela e de um projeto agrícola compatível (DL 15/2022, art. 50.º, n.º 1). Dizer que se vão pôr ovelhas não chega.
 - **REN**, a reserva ecológica. Depende da mancha: nalgumas basta uma comunicação à CCDR, noutras é interdito, como dunas, arribas e margens de albufeira (DL 166/2008).
-- **Sobreiros e azinheiras.** Qualquer corte precisa de autorização, mesmo de uma árvore isolada (DL 169/2001, art. 3.º, n.º 1). Num povoamento, só com declaração de imprescindível utilidade pública. Cortar sem autorização dá 25 anos sem obras nem novas atividades no terreno (art. 5.º).
+- **Sobreiros e azinheiras.** Qualquer corte precisa de autorização, mesmo de uma árvore isolada (DL 169/2001, art. 3.º, n.º 1). Um povoamento só se converte com declaração de imprescindível utilidade pública. Cortar um povoamento sem autorização dá 25 anos sem obras nem novas atividades no terreno (art. 5.º).
 - **Faixa de 100 m contra incêndios.** Limpa-a quem gere a central, mas pode apanhar terrenos alheios: o dono tem de deixar entrar, com aviso de 10 dias úteis (DL 82/2021, arts. 49.º e 56.º). Não é uma distância mínima às casas.
 - **Solar flutuante.** Precisa também de título para usar a água, e não tem a isenção de avaliação ambiental das estruturas artificiais (DL 15/2022, arts. 23.º e 42.º, n.º 3).
 

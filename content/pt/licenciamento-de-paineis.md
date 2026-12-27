@@ -100,7 +100,7 @@ Há uma dúvida que ninguém resolveu ainda. O novo art. 1425.º do Código Civi
 Primeiro, gasta mais ao sol ou [guarda](/bateria-em-casa/). Depois, tens duas saídas:
 
 - **Dar.** Sem contrato de venda, a energia vai para a rede de graça. Pede comunicação prévia na mesma.
-- **Vender** a um agregador, a preço livre, ou ao comercializador de último recurso. Quem faz hoje esse papel é a SU Eletricidade, obrigada a contratar com quem lho pedir, até 1 MW (art. 288.º, n.os 1 a 3). Paga a média mensal do mercado, ajustada ao perfil de produção, menos encargos (n.º 5). Não é uma tarifa garantida.
+- **Vender** a um agregador, a preço livre, ou ao comercializador de último recurso. Quem faz hoje esse papel, a título transitório, é a SU Eletricidade, obrigada a contratar com quem lho pedir, até 1 MW (art. 288.º, n.os 1 a 3). Paga a média mensal do mercado, ajustada ao perfil de produção, menos encargos (n.º 5). Não é uma tarifa garantida.
 
 Para vender precisas do registo na DGEG em teu nome, do contador adequado e de um CPE de produção. Compara preço fixo ou indexado, mensalidade e fidelização no comparador da ERSE.
 

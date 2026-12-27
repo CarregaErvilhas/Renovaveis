@@ -92,7 +92,7 @@ Paga-se ainda a taxa de recursos hídricos, pelo volume usado, mesmo devolvendo 
 
 É muitas vezes o melhor sítio. A queda e a água já lá estão, não há açude novo e o caudal é conhecido. Procura a válvula que baixa a pressão, a entrada de um reservatório ou uma queda num canal de rega.
 
-- **O título tem de cobrir o uso novo.** Mudar o tipo de utilização obriga a pedir a revisão (DL 226-A/2007, art. 29.º, n.º 1).
+- **O título tem de cobrir o uso novo.** Mudar o tipo de utilização obriga a pedir a revisão (DL 226-A/2007, art. 29.º, n.º 1). Não encontrámos isenção para turbinar água já captada: pergunta à APA.
 - **Quem pede é o titular da água:** a associação de regantes, a câmara ou a empresa de águas. Não quem vende a turbina.
 - **A rega ou o abastecimento mandam.** A turbina leva um desvio, para que nada pare com ela.
 

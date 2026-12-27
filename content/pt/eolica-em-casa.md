@@ -98,7 +98,9 @@ Mesmo assim, notificas a câmara antes, com a localização, a cércea e o raio,
 
 **Na DGEG** contam os [mesmos escalões dos painéis](/licenciamento-de-paineis/#quem-precisa-de-que). Até 800 W sem injetar na rede, nada; o resto até 30 kW, comunicação prévia. Se já tens painéis, as potências somam-se. É leitura nossa: pergunta à DGEG como averbar.
 
-**O ruído** é o que mais zanga os vizinhos. Uma turbina típica de 2 kW dá cerca de 55 dB a 15 m do rotor, sobe com o vento e continua de noite. Em zonas não classificadas pela câmara, o ruído total no exterior não pode passar de 53 dB(A) à noite (DL 9/2007, art. 11.º). Se contar como ruído de vizinhança, a polícia pode mandá-la parar entre as 23 h e as 7 h (art. 24.º). Fala com quem mora ao lado antes de comprar.
+**O ruído** é o que mais zanga os vizinhos. Uma turbina típica de 2 kW dá cerca de 55 dB a 15 m do rotor, sobe com o vento e continua de noite. Em zonas não classificadas pela câmara, o ruído total no exterior não pode passar de 53 dB(A) à noite (DL 9/2007, art. 11.º). Se contar como ruído de vizinhança, que é a nossa leitura, a polícia pode mandá-la parar entre as 23 h e as 7 h (art. 24.º). Fala com quem mora ao lado antes de comprar.
+
+**Perto de um aeródromo ou heliporto**, pergunta também à câmara e à ANAC. As regras da aviação para turbinas pequenas estão por confirmar.
 
 ## Mitos e enganos
 

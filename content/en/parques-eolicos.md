@@ -71,6 +71,7 @@ The contract follows the [rules for solar farms](/centrais-solares/#o-contrato-d
 - **Payment** can be per tower, per MW or a percentage. Set a minimum for when the turbine is stopped.
 - **Write down what changes if they replace the turbines.** With fewer towers, whoever loses theirs stops being paid.
 - **The foundation usually stays.** In two cases from 2025, only the top 50 cm of concrete was to be removed. If you want it deeper, write it in, with a bank guarantee.
+- **Blades are hard to recycle.** Several countries ban them from landfill. We found no specific ban in Portugal: ask where they'll go.
 
 ### It's common land {#baldio}
 

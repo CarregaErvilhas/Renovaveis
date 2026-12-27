@@ -18,7 +18,7 @@ Most of what you read about solar panels was written by someone selling them, an
 
 - **Sources first.** What the law says comes with the article. A body's position is its own, never law. What comes from the press is never a rule, and a study comes with its country and year.
 - **Doubt in plain sight.** When two laws contradict each other, or when we found no answer, we say so and say who to ask.
-- **One fact, one owner.** The law and the rules live in [Voltaria](https://voltaria.ocarroeletrico.com/en), an open set of guides for AI assistants. This site rewrites them for people. An AI agent writes the pages, a program checks every article, number and date against the original, and people decide what gets published.
+- **One fact, one owner.** The law and the rules live in [Voltaria](https://voltaria.ocarroeletrico.com/en), an open set of guides for AI assistants. This site rewrites them for people. An AI agent writes the pages, a program checks that the articles and numbers they cite are in the original, and people decide what gets published.
 - **Nothing to sell.** No ads, no commissions, no recommended installers. This site uses no cookies and doesn't count visits.
 - **Open.** The [code and the text](https://github.com/CarregaErvilhas/Renovaveis) are on GitHub. The text is licensed CC-BY-4.0: reuse it, as long as you say where it comes from.
 

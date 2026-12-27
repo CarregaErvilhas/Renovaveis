@@ -54,7 +54,7 @@ The capacity reservation title (TRC) gives you the right to feed a certain power
 1. **Land and grid.** For the production licence, a promissory contract is enough. What it should say is in [leasing your land](/centrais-solares/#o-contrato-do-terreno).
 2. **Capacity title and bond.**
 3. **Environment.** An impact assessment, a case-by-case screening or a lighter assessment, plus protected farmland (RAN), the ecological reserve (REN) and heritage.
-4. **Application for the production licence.** Within a year of the title if there's an environmental assessment; six months if there isn't (art. 14.º, n.º 1). It includes a closure plan and a community participation plan.
+4. **Application for the production licence.** Within a year of the title if there's an environmental assessment; six months if there isn't (art. 14.º, n.º 1). It includes a closure plan and a community participation plan, whose criteria depend on an order we haven't found.
 5. **Production licence.**
 6. **Council:** planning control and the agreement on local contributions.
 7. **Construction**, tests and inspection.
@@ -93,6 +93,7 @@ On the mainland and in Madeira (DL 151-B/2013, anexo II):
 | Geothermal | Boreholes of 1,000 m or more; plants of 50 MW or more | The same boreholes; plants of 20 MW or more |
 
 - **A sensitive area** is a protected area, a Natura 2000 site or the protection zone of a listed building. RAN and REN are not.
+- **The 20 MW for solar in a sensitive area** is our reading, taking the law's table literally. If in doubt, count on an assessment.
 - **Below the threshold there may be a case-by-case screening**, decided in 25 days. The smallest projects are excluded, under several conditions at once.
 - **Exempt:** solar on buildings and artificial structures, and renewables in an acceleration zone that follow its rules (DL 15/2022, art. 42.º, n.º 2). A reservoir doesn't count as an artificial structure.
 - **The decision lapses after four years** if the works don't start (DL 151-B/2013, art. 23.º).

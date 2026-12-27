@@ -8,7 +8,7 @@ sourceSha: "f77bf6734c27673e25a8bc49531e4f9faa987c6dfaebd77380903a708bea4d5a"
 updated: "2026-12-27"
 ---
 
-Geothermal means three different things. In the Azores it's electricity made from fluid at between 240 and 300 °C. At the spas it's water that's already hot. At your house it's a heat pump drawing energy from ground at 16 or 18 °C. That last one works almost anywhere in the country, but the borehole is expensive and Portugal's mild winter takes its time paying for it.
+Geothermal means three different things. In the Azores it's electricity made from fluid at between 240 and 300 °C. At the spas it's water that's already hot. At your house it's a heat pump drawing energy from ground at 16 or 18 °C. That last one works almost anywhere in the country, but the borehole is expensive and, in our view, Portugal's mild winter takes its time paying for it.
 
 :::essencial
 - **Always compare it with an air-to-water heat pump.** Ground source is more efficient, but the boreholes are what push up the cost.
@@ -56,6 +56,7 @@ These criteria are ours, not from a source.
 - **How many metres of borehole?** It depends on the rock, the water in the ground and the hours of use. As a rough idea only, one designer has shown Portuguese jobs with 80 to 120 m for 10 kW and 150 to 180 m for 15 kW. Don't design with this: use it to question a quote.
 - **A horizontal loop lives off sun and rain.** No paving, no building and no trees on top. A 120 m² house would need 180 to 240 m² of free land.
 - **Having a well isn't enough** to use groundwater. A house needs a few cubic metres an hour while the machine runs. It takes a flow test and a water analysis: iron, manganese and limescale clog and damage the system.
+- **Distance to the neighbours:** we found none in Portuguese law. Ask the council.
 - **In a flat**, the ground is a shared part: without the condominium there's no borehole (Código Civil, art. 1421.º).
 
 ## What the law asks for {#o-que-a-lei-pede}

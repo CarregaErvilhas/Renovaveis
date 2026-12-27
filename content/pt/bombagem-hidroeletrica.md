@@ -8,7 +8,7 @@ sourceSha: "65d9d970e92f9712ff34623f6dc5f4a1636f79cb3bcbbb83c797570493da6527"
 updated: "2026-12-27"
 ---
 
-A bombagem gasta mais eletricidade a subir a água do que devolve ao descê-la, e mesmo assim compensa. O ganho está na hora: bombeia quando a energia sobra e turbina quando faz falta. É armazenamento, não é produção, e é a maior bateria que o país tem.
+A bombagem gasta mais eletricidade a subir a água do que devolve ao descê-la, e mesmo assim compensa. O ganho está na hora: bombeia quando a energia sobra e turbina quando faz falta. É armazenamento, não é produção: uma barragem a fazer de bateria.
 
 :::essencial
 - **Perde-se cerca de um quinto em cada ciclo.** De cada 10 kWh gastos a bombar, voltam uns 8.

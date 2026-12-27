@@ -100,7 +100,7 @@ There's one doubt nobody has settled yet. The new art. 1425.º of the Civil Code
 First, use more while the sun is up, or [store it](/bateria-em-casa/). After that, there are two ways out:
 
 - **Give it away.** With no sales contract, the energy goes to the grid for free. You still need prior notice.
-- **Sell it** to an aggregator, at a freely agreed price, or to the supplier of last resort. Today SU Eletricidade plays that part, and must sign with anyone who asks, up to 1 MW (art. 288.º, n.os 1 a 3). It pays the market's monthly average, adjusted to the production profile, minus charges (n.º 5). It isn't a guaranteed tariff.
+- **Sell it** to an aggregator, at a freely agreed price, or to the supplier of last resort. For now SU Eletricidade plays that part, on a transitional basis, and must sign with anyone who asks, up to 1 MW (art. 288.º, n.os 1 a 3). It pays the market's monthly average, adjusted to the production profile, minus charges (n.º 5). It isn't a guaranteed tariff.
 
 To sell, you need the DGEG registration in your name, the right meter and a production CPE. Compare fixed and indexed prices, monthly fees and lock-in on ERSE's comparison tool.
 

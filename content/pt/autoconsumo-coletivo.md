@@ -61,6 +61,8 @@ A entidade gestora (EGAC) é obrigatória. Pode ser uma pessoa ou uma empresa, m
 
 O regulamento interno também é obrigatório. Tem de dizer, pelo menos, como se entra e sai, que maiorias decidem, como se partilha a energia, quem paga as tarifas e o que se faz ao excedente e à receita (art. 86.º, n.º 1). Juntem avarias, seguro e desmontagem.
 
+**Num projeto grande, a entidade gestora tem mais deveres.** Na partilha entre famílias acima de 30 kW em moradias ou de 100 kW em blocos de apartamentos, passa a ter deveres de comercializador, com adaptações (art. 86.º, n.º 8). Não é claro se a conta se faz por unidade ou pela soma: pergunta à DGEG.
+
 :::aviso
 **Os membros respondem em conjunto** pelos deveres do coletivo (art. 86.º, n.º 5). Se a entidade gestora não pagar as tarifas de acesso, o operador de rede suspende a partilha de todos até ela regularizar.
 :::
@@ -89,7 +91,7 @@ Conta com duas contas:
 1. **A tua fatura**, do teu comercializador, com a energia partilhada já descontada.
 2. **A conta da entidade gestora**, com as tarifas de rede da energia partilhada, repartida como o regulamento disser.
 
-Somam-se a quota da obra, os contadores, o serviço da entidade gestora e, em regra, o contrato de fornecimento dos próprios painéis. Uma proposta que só mostre o preço do kWh partilhado está incompleta.
+Somam-se a quota da obra, os contadores, o serviço da entidade gestora e, em regra, o contrato de fornecimento dos próprios painéis. Uma proposta que só mostre o preço do kWh partilhado está incompleta. O IVA do que a entidade gestora cobra aos membros está por confirmar na Autoridade Tributária.
 
 ## Mudar de comercializador, vender a casa, sair {#sair}
 

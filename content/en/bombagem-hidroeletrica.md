@@ -8,7 +8,7 @@ sourceSha: "65d9d970e92f9712ff34623f6dc5f4a1636f79cb3bcbbb83c797570493da6527"
 updated: "2026-12-27"
 ---
 
-Pumped hydro uses more electricity lifting water than it gives back letting it down, and still pays off. The gain is in the timing: it pumps when there's energy to spare and generates when it's needed. It's storage, not production, and it's the biggest battery the country has.
+Pumped hydro uses more electricity lifting water than it gives back letting it down, and still pays off. The gain is in the timing: it pumps when there's energy to spare and generates when it's needed. It's storage, not production: a dam doing a battery's job.
 
 :::essencial
 - **About a fifth is lost in each cycle.** For every 10 kWh spent pumping, some 8 come back.

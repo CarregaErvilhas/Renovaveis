@@ -550,7 +550,7 @@ class Site:
         S = lambda k: self.s(lang, k)  # noqa: E731
         steps = lambda *ks: "<ol>" + "".join(f"<li>{S(k)}</li>" for k in ks) + "</ol>"  # noqa: E731
         ext = f'<svg aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only"> ({esc(S("art.ext"))})</span>'
-        asks = "".join(f'<li class="ask-q">{esc(self.meta[lang][s]["ask"])}</li>'
+        asks = "".join(f'<li class="ask-q"><span id="ask-{s}">{esc(self.meta[lang][s]["ask"])}</span>{self.copy_button(lang, "ask-" + s)}</li>'
                        for s in ("paineis-solares", "autoconsumo-coletivo", "eolica-em-casa", "centrais-solares")
                        if s in self.meta[lang])
         main = f"""<div class="wrap">
