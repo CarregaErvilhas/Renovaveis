@@ -13,7 +13,7 @@ A battery can let you install rapid chargers on a smaller grid connection, and s
 :::essencial
 - **Ask for connection terms with and without a battery.** Compare times and costs, and only then size it.
 - **There's no special regime for batteries at charging sites.** The general rules on storage and electrical installations apply.
-- **Peak changes on 1 April 2027** and moves to the end of the day. Redo your sums with the new hours.
+- **On the mainland, peak changes on 1 April 2027** and moves to the end of the day. Redo your sums with the new hours.
 :::
 
 This page is for those who build or run charging sites. For drivers, prices and cards are at [O Carro Elétrico](https://ocarroeletrico.com/en/carregamento-publico/).
@@ -42,7 +42,7 @@ A group of rapid chargers has peaks far above its average. If the grid can't cop
 - **Far from the nearest substation**, a new one may have to be built, with space you provide and part of the cost on you.
 - **The law allows access with restrictions** where an upgrade isn't efficient (art. 52.º-A, from DL 130/2026). It requires a certified power control device.
 
-**Allow for the new peak.** From 1 April 2027, on BTE and MT (special low and medium voltage), it moves to the end of the day, between 17:00 and 23:30, depending on the cycle, the area and the season. Set [the new hours](/tarifas-de-eletricidade/#horas-de-2027) against the hours your site charges most, and see [which cycle to choose](/bateria-na-empresa/#ciclo).
+**Allow for the new peak.** On the mainland, from 1 April 2027, on BTE and MT (special low and medium voltage), it moves to the end of the day, between 17:00 and 23:30, depending on the cycle, the area and the season. Set [the new hours](/tarifas-de-eletricidade/#horas-de-2027) against the hours your site charges most, and see [which cycle to choose](/bateria-na-empresa/#ciclo).
 
 ## Inside the charger or separate? {#integrada-ou-separada}
 
@@ -80,7 +80,7 @@ If the battery exports beyond self-consumption, you need an export capacity titl
 
 These are separate processes, and none replaces the others.
 
-- **The battery, at DGEG**, the energy authority (DL 15/2022): on its own, up to 1 MW, prior registration and a certificate. Above that, or with an environmental assessment, a licence. Next to solar panels, it follows the [generation procedure](/licenciamento-de-baterias/#com-paineis) (art. 79.º, n.º 1).
+- **The battery, at DGEG**, the energy authority (DL 15/2022): on its own, up to 1 MW, the general rule is prior registration and a certificate. Above that, or with an environmental assessment, a licence. Next to solar panels, it follows the [generation procedure](/licenciamento-de-baterias/#com-paineis) (art. 79.º, n.º 1). With no panels, behind the meter and not exporting, it's one of the [cases the law leaves open](/licenciamento-de-baterias/#casos-por-resolver): ask DGEG in writing.
 - **Charging from the grid:** the grid operator and the system manager always set the maximum power (art. 79.º, n.os 3 e 4; Despacho n.º 12991-A/2026, art. 1.º, n.os 2 e 3).
 - **The electrical installation** (DL 96/2017): on medium voltage it's Type B, with a design and a DGEG inspection. On low voltage it's Type C, inspected by an accredited body, waived for very low power.
 - **The council:** up to 1 MW, prior notification (DL 15/2022, art. 48.º, n.º 6).

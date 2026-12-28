@@ -32,7 +32,7 @@ What each option uses, and how it compares with gas and firewood, is in [heating
 
 **Start from the home's losses.** Two 100 m² homes can need very different outputs, depending on insulation, windows, air leaking in and location. The reference method is in the standard EN 12831-1. In new or renovated buildings, the law has heating and cooling sized from the actual needs and how the rooms are used (Portaria n.º 138-I/2021, annex II, point 2.3, alínea a)).
 
-**Test the quote against your gas bill.** Take the gas used on a cold day, in kWh, without the hot water. Multiply by the boiler's efficiency and divide by 24. That gives the average output in kW. If you got 96 kWh, that's 4 kW, and a 16 kW proposal needs explaining. The sum is ours.
+**Test the quote against your gas bill.** Take the gas used on a cold day, in kWh, without the hot water. Multiply by the boiler's efficiency and divide by 24. That gives the average output in kW. If the heat, after the boiler's efficiency, was 96 kWh, that's 4 kW, and a 16 kW proposal needs explaining. The sum is ours.
 
 **Why is too big a problem?** The machine can't turn down far enough to match the need, so it spends the day switching on and off. In Germany, many of 77 pumps were too big for the consumption, and some started far too often (Fraunhofer ISE, 2025).
 
@@ -245,7 +245,7 @@ Appliances that are hermetically sealed and labelled as such are left out, if th
 - under 2 kg, for gases in annex II, section 1;
 - under 3 kg of fluorinated gases, in residential buildings.
 
-One is enough. A sealed appliance at home with 3 kg or more is still exempt if it stays below the 10 tonnes. A split connected on site doesn't usually count as hermetically sealed, so the exemption mostly helps monoblocs.
+One is enough. A sealed appliance at home with 3 kg or more of an annex I gas is still exempt if it stays below the 10 tonnes. A split connected on site doesn't usually count as hermetically sealed, so the exemption mostly helps monoblocs.
 
 ## What to demand in a quote {#orcamento}
 

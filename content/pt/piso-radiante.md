@@ -96,7 +96,7 @@ As indicações são da NHBC Foundation (Reino Unido, 2016). São nossas a da so
 - **Peso:** 65 mm de betonilha são cerca de 130 kg por metro quadrado, pela nossa conta. Numa casa antiga, pergunta a um engenheiro, sobretudo com soalho de madeira.
 - **Anidrite não serve em zonas sempre molhadas** (Designing Buildings).
 
-**Num apartamento, pensa no vizinho de baixo.** O regulamento acústico limita os sons de percussão entre fogos a 60 dB nos quartos e salas (Decreto-Lei n.º 129/2002, art. 5.º, n.º 1, alínea e)). Vale nas obras de construção, reconstrução, ampliação ou alteração (art. 1.º, n.º 2). Na reabilitação pode valer outra norma (art. 5.º, n.º 8). Pede uma solução com camada acústica.
+**Num apartamento, pensa no vizinho de baixo.** Nos quartos e salas, o índice de sons de percussão vindos de outro fogo não pode passar de 60 dB. É um índice de isolamento, medido na casa que recebe o ruído, e quanto mais baixo, melhor (Decreto-Lei n.º 129/2002, art. 5.º, n.º 1, alínea e)). Vale nas obras de construção, reconstrução, ampliação ou alteração (art. 1.º, n.º 2). Na reabilitação pode valer outra norma (art. 5.º, n.º 8). Pede uma solução com camada acústica.
 
 ## Betonilha e primeiro aquecimento {#primeiro-aquecimento}
 
@@ -133,8 +133,8 @@ Só o hidráulico, e com uma máquina que faça frio. Tira calor, mas **não tir
 | 70 % | 20 °C |
 
 - **Exige sonda de humidade em cada zona e corte automático.** Não há uma margem única. Uma revisão de 2026 descreve sistemas com 2 °C entre a superfície e o ponto de orvalho, e uma norma chinesa que pede 1 a 2 °C (Energy and Buildings).
-- **Conforto:** com pessoas sentadas ou de pé, o chão não deve descer de 19 °C (Olesen, 1997).
-- **A potência é baixa:** cerca de 50 W por metro quadrado, no máximo. Só dá mais onde o sol bate diretamente no chão (Olesen, 1997). Refresca uma casa bem sombreada, não resolve uma sala virada a poente com calor extremo.
+- **Conforto:** com pessoas sentadas ou de pé, o chão não deve descer de 19 °C (conferência da ASHRAE, 1997).
+- **A potência é baixa:** cerca de 50 W por metro quadrado, no máximo. Só dá mais onde o sol bate diretamente no chão (conferência da ASHRAE, 1997). Refresca uma casa bem sombreada, não resolve uma sala virada a poente com calor extremo.
 - **No litoral húmido**, conta com desumidificação, ou com um split na sala e nos quartos. Casas de banho e cozinhas ficam de fora. É conselho nosso.
 
 ## Piso elétrico: o que a lei pede {#piso-eletrico}

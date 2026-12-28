@@ -13,7 +13,7 @@ Uma bateria pode deixar-te instalar carregadores rápidos com uma ligação à r
 :::essencial
 - **Pede condições de ligação com e sem bateria.** Compara prazos e custos, e só depois dimensiona.
 - **Não há regime especial para baterias em postos.** Valem as regras gerais do armazenamento e da instalação elétrica.
-- **A ponta muda a 1 de abril de 2027** e passa para o fim do dia. Refaz as contas com as horas novas.
+- **No continente, a ponta muda a 1 de abril de 2027** e passa para o fim do dia. Refaz as contas com as horas novas.
 :::
 
 Esta página é para quem monta ou opera postos. Para quem conduz, os preços e os cartões estão n'[O Carro Elétrico](https://ocarroeletrico.com/carregamento-publico/).
@@ -42,7 +42,7 @@ Um conjunto de carregadores rápidos tem picos muito acima da média. Se a rede 
 - **Longe do posto de transformação mais próximo**, pode ser preciso construir um novo, com espaço cedido por ti e parte dos custos à tua conta.
 - **A lei admite acesso com restrições** onde o reforço não seja eficiente (art. 52.º-A, do DL 130/2026). Exige um dispositivo certificado de controlo de potência.
 
-**Conta com a ponta nova.** A partir de 01-04-2027, em BTE e MT, ela passa para o fim do dia, entre as 17:00 e as 23:30, conforme o ciclo, a zona e a estação. Cruza [as horas novas](/tarifas-de-eletricidade/#horas-de-2027) com as horas em que o posto carrega mais, e vê [que ciclo escolher](/bateria-na-empresa/#ciclo).
+**Conta com a ponta nova.** No continente, a partir de 01-04-2027, em BTE e MT, ela passa para o fim do dia, entre as 17:00 e as 23:30, conforme o ciclo, a zona e a estação. Cruza [as horas novas](/tarifas-de-eletricidade/#horas-de-2027) com as horas em que o posto carrega mais, e vê [que ciclo escolher](/bateria-na-empresa/#ciclo).
 
 ## Dentro do carregador ou à parte? {#integrada-ou-separada}
 
@@ -80,7 +80,7 @@ Se a bateria injetar para lá do autoconsumo, é preciso um título de capacidad
 
 São processos separados, e nenhum substitui os outros.
 
-- **A bateria, na DGEG** (DL 15/2022): sozinha, até 1 MW, registo prévio e certificado. Acima, ou com avaliação ambiental, licença. Junto de painéis, segue o [procedimento da produção](/licenciamento-de-baterias/#com-paineis) (art. 79.º, n.º 1).
+- **A bateria, na DGEG** (DL 15/2022): sozinha, até 1 MW, a regra geral é registo prévio e certificado. Acima, ou com avaliação ambiental, licença. Junto de painéis, segue o [procedimento da produção](/licenciamento-de-baterias/#com-paineis) (art. 79.º, n.º 1). Sem painéis, atrás do contador e sem injetar, é um [caso por resolver](/licenciamento-de-baterias/#casos-por-resolver): pergunta à DGEG por escrito.
 - **Carregar da rede:** o operador de rede e o gestor global fixam sempre a potência máxima (art. 79.º, n.os 3 e 4; Despacho n.º 12991-A/2026, art. 1.º, n.os 2 e 3).
 - **A instalação elétrica** (DL 96/2017): em média tensão é do Tipo B, com projeto e vistoria da DGEG. Em baixa tensão é do Tipo C, com inspeção por entidade inspetora, dispensada em potências muito baixas.
 - **A câmara:** até 1 MW, notificação prévia (DL 15/2022, art. 48.º, n.º 6).

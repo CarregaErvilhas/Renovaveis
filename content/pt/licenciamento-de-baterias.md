@@ -8,7 +8,7 @@ sourceSha: "88926ced424b5334fc9da3aebfae64b3a753afafe6c1b2c4ec61e11c421231c6"
 updated: "2026-12-28"
 ---
 
-Até 1 MW, uma bateria pede registo prévio e certificado de exploração. Acima disso, licença. O que conta é a potência dos inversores, em kW, e não os kWh que a bateria guarda. Com painéis, a bateria entra no procedimento deles, mas pode torná-lo mais exigente. E há três casos pequenos em que a resposta não é clara.
+No continente, até 1 MW, uma bateria pede registo prévio e certificado de exploração. Acima disso, licença. O que conta é a potência dos inversores, em kW, e não os kWh que a bateria guarda. Com painéis, a bateria entra no procedimento deles, mas pode torná-lo mais exigente. E há três casos pequenos em que a resposta não é clara. Na [Madeira e nos Açores](/licenciamento-de-baterias/#madeira-e-acores), as regras são outras.
 
 :::essencial
 - **Olha para os kW do inversor.** É essa potência que decide o escalão (DL 15/2022, art. 3.º, alínea fff)).
@@ -108,11 +108,11 @@ Os [leilões de capacidade](/bateria-na-rede/#leiloes) dão o direito de injetar
 
 ## Ambiente, câmara e incêndio {#ambiente-e-camara}
 
-**Ambiente.** Uma bateria autónoma fica dispensada de AIA e de análise caso a caso até **50 MW/200 MWh**, ou **20 MW/80 MWh** em áreas sensíveis, com um afastamento de 5 m da vedação (Despacho Conjunto n.º 2/APA/DGEG, 2025).
+**Ambiente.** Uma bateria autónoma fica dispensada de AIA e de análise caso a caso abaixo de **50 MW/200 MWh**, ou de **20 MW/80 MWh** em áreas sensíveis, com um afastamento de 5 m da vedação (Despacho Conjunto n.º 2/APA/DGEG, 2025).
 
 - **Junto de uma central** que já tenha decisão ambiental favorável, não há AIA se ficar na área licenciada e cumprir a decisão e o afastamento.
 - **Em edifícios ou estruturas artificiais**, e em projetos em ZAER que cumpram a avaliação ambiental do programa setorial, há isenção (DL 130/2026, art. 42.º). O n.º 3 tem exceções, como imóveis protegidos ou impactos transfronteiriços significativos.
-- **A partir dos limiares**, há AIA. Abaixo deles, mas fora das condições de dispensa, pode haver análise caso a caso. Só se a decisão sujeitar o projeto a avaliação é que a licença se torna obrigatória, qualquer que seja a potência.
+- **A partir desses valores, inclusive**, há AIA, salvo as isenções do ponto anterior. Abaixo deles, mas fora das condições de dispensa, pode haver análise caso a caso. Só se a decisão sujeitar o projeto a avaliação é que a licença se torna obrigatória, qualquer que seja a potência.
 
 **Câmara.** Até 1 MW, ou em ZAER, não há controlo prévio urbanístico. Mas quem tem registo ou comunicação prévia na DGEG **notifica primeiro a câmara** e junta o comprovativo na plataforma (art. 48.º, n.os 1, 3 e 6). Acima de 1 MW e fora de ZAER, há comunicação prévia na câmara. Os planos municipais e o património continuam a valer (n.º 5), e na reserva agrícola há regras próprias (art. 50.º).
 
@@ -154,7 +154,7 @@ Para o autoconsumo com bateria, o diploma açoriano remete para regulamentação
 
 - **"O que conta é o kWh da bateria."** Conta a potência dos inversores. Os kWh só pesam na duração e nos limiares ambientais em MWh.
 - **"Até 1 MW não preciso de nada."** Precisas de registo prévio e certificado de exploração.
-- **"Uma bateria em casa não precisa de nada."** Se faz parte de autoconsumo ou injeta, há procedimento. Só o caso atrás do contador, sem injeção e sem autoconsumo, está por clarificar.
+- **"Uma bateria em casa não precisa de nada."** Se faz parte de autoconsumo ou injeta, há procedimento. Há [três casos por resolver](/licenciamento-de-baterias/#casos-por-resolver): nesses, pergunta à DGEG por escrito.
 - **"O armazenamento está isento dos procedimentos da produção."** É uma atividade com controlo próprio. A isenção de 800 W é só da produção para autoconsumo.
 - **"A licença da DGEG, ou a dispensa ambiental, resolve a câmara e os incêndios."** Correm em paralelo.
 - **"Posso registar como autoconsumo só uma bateria."** Não. O autoconsumo é produção renovável com armazenamento opcional.

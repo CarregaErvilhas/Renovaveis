@@ -52,7 +52,7 @@ Uma bateria autónoma acima de 1 MW precisa de um TRC antes da licença de produ
 Em outubro de 2026 abriram os primeiros concursos, um para baterias autónomas e outro para renováveis com bateria (Despachos n.º 12924-C/2026 e 12924-B/2026).
 
 :::aviso
-**A 23-12-2026 ainda não havia vencedores nem preços.** As candidaturas estão abertas até às 23h59 de 05-01-2027, e só depois há qualificação e licitação. Vê o [estado do concurso na DGEG](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/procedimentos-concorrenciais/atribuicao-de-titulos-de-reserva-de-capacidade-de-injecao-na-rede-eletrica-de-servico-publico-destinados-a-instalacoes-de-armazenamento-autonomo-de-eletricidade/).
+**A 23-12-2026 ainda não havia vencedores nem preços.** Ainda se recebiam candidaturas, e só depois há qualificação e licitação. Vê o prazo e o [estado do concurso na DGEG](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/procedimentos-concorrenciais/atribuicao-de-titulos-de-reserva-de-capacidade-de-injecao-na-rede-eletrica-de-servico-publico-destinados-a-instalacoes-de-armazenamento-autonomo-de-eletricidade/).
 :::
 
 | | Bateria autónoma | Renovável com bateria |
@@ -116,8 +116,8 @@ A Portaria n.º 464-A/2026/1, em vigor desde 23-10-2026, fixa as condições té
 | Tipo | Potência |
 |---|---|
 | A | De 0,8 kW a menos de 1 MW |
-| B | Até 10 MW |
-| C | Até 45 MW |
+| B | De 1 MW a menos de 10 MW |
+| C | De 10 MW a menos de 45 MW |
 | D | 45 MW ou mais, ou ligação a 110 kV ou mais |
 
 - **Formar rede e inércia sintética.** "Formar rede" (grid-forming) é ser capaz de sustentar a tensão e a frequência, em vez de só as seguir. É obrigatório no tipo D e em qualquer ligação à rede de transporte (art. 4.º, n.º 3, al. a)). Nos tipos A, B e C, só quando o TRC, o título ou o leilão o preveem. No A não se exige inércia sintética.
@@ -136,7 +136,7 @@ A bombagem e o armazenamento que já dão inércia síncrona ficam excluídos de
 
 O caminho da licença, passo a passo, está em [licenciamento de baterias](/licenciamento-de-baterias/#acima-de-1-mw).
 
-Uma bateria autónoma abaixo de 50 MW/200 MWh, ou de 20 MW/80 MWh em áreas sensíveis, está dispensada de avaliação de impacte ambiental, com [condições](/licenciamento-de-baterias/#ambiente-e-camara). Acima, há avaliação, salvo as isenções do DL 130/2026. Um grande projeto no Carregado ficou sujeito por ultrapassar os limiares.
+Uma bateria autónoma abaixo de 50 MW/200 MWh, ou de 20 MW/80 MWh em áreas sensíveis, está dispensada de avaliação de impacte ambiental, com [condições](/licenciamento-de-baterias/#ambiente-e-camara). A partir desses valores, há avaliação, salvo as isenções do DL 130/2026. Um grande projeto no Carregado ficou sujeito por ultrapassar os limiares.
 
 **Vais ter uma ao lado?** Lê também [o que a lei diz sobre incêndio](/seguranca-de-baterias/), porque não fixa distâncias de separação.
 

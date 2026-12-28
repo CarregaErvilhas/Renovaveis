@@ -8,7 +8,7 @@ sourceSha: "88926ced424b5334fc9da3aebfae64b3a753afafe6c1b2c4ec61e11c421231c6"
 updated: "2026-12-28"
 ---
 
-Up to 1 MW, a battery in Portugal needs prior registration and an operating certificate. Above that, a licence. What counts is the inverters' power, in kW, not the kWh the battery stores. With solar panels, the battery joins their procedure, but can make it stricter. And there are three small cases where the answer isn't clear.
+In mainland Portugal, a battery up to 1 MW needs prior registration and an operating certificate. Above that, a licence. What counts is the inverters' power, in kW, not the kWh the battery stores. With solar panels, the battery joins their procedure, but can make it stricter. And there are three small cases where the answer isn't clear. [Madeira and the Azores](/licenciamento-de-baterias/#madeira-e-acores) have rules of their own.
 
 :::essencial
 - **Look at the inverter's kW.** That's the power that decides your band (DL 15/2022, art. 3.º, alínea fff)).
@@ -108,11 +108,11 @@ The [capacity auctions](/bateria-na-rede/#leiloes) give you the right to export,
 
 ## Environment, council and fire {#ambiente-e-camara}
 
-**Environment.** A standalone battery needs no EIA or case-by-case screening up to **50 MW/200 MWh**, or **20 MW/80 MWh** in sensitive areas, with a 5 m setback from the fence (Despacho Conjunto n.º 2/APA/DGEG, 2025).
+**Environment.** A standalone battery needs no EIA or case-by-case screening below **50 MW/200 MWh**, or **20 MW/80 MWh** in sensitive areas, with a 5 m setback from the fence (Despacho Conjunto n.º 2/APA/DGEG, 2025).
 
 - **Next to a plant** that already has a favourable environmental decision, there's no EIA if it stays within the licensed area and respects the decision and the setback.
 - **In buildings or artificial structures**, and in ZAER projects that comply with the sector programme's environmental assessment, there's an exemption (DL 130/2026, art. 42.º). N.º 3 has exceptions, such as protected buildings or significant cross-border impacts.
-- **From the thresholds up**, there's an EIA. Below them, but outside the conditions for the waiver, there may be case-by-case screening. Only if that decision subjects the project to assessment does the licence become mandatory, whatever the power.
+- **At those figures and above**, there's an EIA, apart from the exemptions in the previous point. Below them, but outside the conditions for the waiver, there may be case-by-case screening. Only if that decision subjects the project to assessment does the licence become mandatory, whatever the power.
 
 **Council.** Up to 1 MW, or in a ZAER, there's no prior planning control. But anyone with a registration or prior notice at DGEG **notifies the council first** and uploads the proof to the platform (art. 48.º, n.os 1, 3 e 6). Above 1 MW and outside a ZAER, there's prior notice at the council. Municipal plans and heritage rules still apply (n.º 5), and farmland reserves have rules of their own (art. 50.º).
 
@@ -154,7 +154,7 @@ For self-consumption with a battery, the Azores law refers to further regulation
 
 - **"What counts is the battery's kWh."** The inverters' power counts. The kWh only matter for duration and for the environmental thresholds in MWh.
 - **"Up to 1 MW I don't need anything."** You need prior registration and an operating certificate.
-- **"A battery at home needs nothing."** If it's part of self-consumption or exports, there's a procedure. Only the case behind the meter, with no export and no self-consumption, is unclear.
+- **"A battery at home needs nothing."** If it's part of self-consumption or exports, there's a procedure. There are [three cases the law leaves open](/licenciamento-de-baterias/#casos-por-resolver): for those, ask DGEG in writing.
 - **"Storage is exempt from the generation procedures."** It's an activity with its own controls. The 800 W exemption is only for generation for self-consumption.
 - **"The DGEG licence, or the environmental waiver, settles the council and fire safety."** They run in parallel.
 - **"I can register a battery alone as self-consumption."** No. Self-consumption is renewable generation with optional storage.

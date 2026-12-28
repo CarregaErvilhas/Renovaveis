@@ -96,7 +96,7 @@ The guidance is from the NHBC Foundation (UK, 2016). Adding up the resistances, 
 - **Weight:** 65 mm of screed is about 130 kg per square metre, by our sums. In an old house, ask an engineer, above all with timber floorboards.
 - **Anhydrite won't do in areas that are always wet** (Designing Buildings).
 
-**In a flat, think of the neighbour below.** The acoustic regulation limits impact sound between homes to 60 dB in bedrooms and living rooms (Decreto-Lei n.º 129/2002, art. 5.º, n.º 1, alínea e)). It applies to construction, reconstruction, extension or alteration works (art. 1.º, n.º 2). For refurbishment another rule may apply (art. 5.º, n.º 8). Ask for a solution with an acoustic layer.
+**In a flat, think of the neighbour below.** In bedrooms and living rooms, the index for impact sound coming from another home can't go over 60 dB. It's an insulation index, measured in the home that receives the noise, and lower is better (Decreto-Lei n.º 129/2002, art. 5.º, n.º 1, alínea e)). It applies to construction, reconstruction, extension or alteration works (art. 1.º, n.º 2). For refurbishment another rule may apply (art. 5.º, n.º 8). Ask for a solution with an acoustic layer.
 
 ## Screed and first heating {#primeiro-aquecimento}
 
@@ -133,8 +133,8 @@ Only a water system can, and with a machine that makes cold. It takes away heat,
 | 70% | 20 °C |
 
 - **Insist on a humidity sensor in each zone and an automatic cut-off.** There's no single margin. A 2026 review describes systems with 2 °C between the surface and the dew point, and a Chinese standard that asks for 1 to 2 °C (Energy and Buildings).
-- **Comfort:** with people sitting or standing, the floor shouldn't go below 19 °C (Olesen, 1997).
-- **The output is low:** about 50 W per square metre at most. It only gives more where the sun falls directly on the floor (Olesen, 1997). It freshens a well-shaded house, it won't rescue a west-facing room in extreme heat.
+- **Comfort:** with people sitting or standing, the floor shouldn't go below 19 °C (ASHRAE conference, 1997).
+- **The output is low:** about 50 W per square metre at most. It only gives more where the sun falls directly on the floor (ASHRAE conference, 1997). It freshens a well-shaded house, it won't rescue a west-facing room in extreme heat.
 - **On the humid coast**, allow for dehumidifying, or a split in the living room and bedrooms. Bathrooms and kitchens are left out. That advice is ours.
 
 ## Electric floors: what the law asks {#piso-eletrico}

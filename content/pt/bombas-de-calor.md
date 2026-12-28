@@ -32,7 +32,7 @@ Quanto gasta cada solução, e a comparação com o gás e a lenha, está em [aq
 
 **Parte das perdas da casa.** Duas casas de 100 m² podem precisar de potências muito diferentes, conforme o isolamento, as janelas, o ar que entra e o concelho. O método de referência é o da norma EN 12831-1. Em edifícios novos ou renovados, a lei manda dimensionar a climatização a partir das necessidades de aquecimento e arrefecimento e do uso dos espaços (Portaria n.º 138-I/2021, anexo II, ponto 2.3, alínea a)).
 
-**Testa o orçamento com a fatura do gás.** Pega no gás de um dia frio, em kWh, sem a água quente. Multiplica pelo rendimento da caldeira e divide por 24. Dá a potência média em kW. Se deu 96 kWh, foram 4 kW, e uma proposta de 16 kW precisa de explicação. A conta é nossa.
+**Testa o orçamento com a fatura do gás.** Pega no gás de um dia frio, em kWh, sem a água quente. Multiplica pelo rendimento da caldeira e divide por 24. Dá a potência média em kW. Se, já com o rendimento, deu 96 kWh, são 4 kW, e uma proposta de 16 kW precisa de explicação. A conta é nossa.
 
 **Porque é que grande demais é mau?** A máquina não consegue baixar até à necessidade e passa o dia a ligar e desligar. Na Alemanha, muitas de 77 bombas estavam grandes para o consumo, e algumas arrancavam vezes demais (Fraunhofer ISE, 2025).
 
@@ -245,7 +245,7 @@ Ficam de fora os aparelhos hermeticamente fechados e rotulados como tal, se cump
 - menos de 2 kg, para os gases do anexo II, secção 1;
 - menos de 3 kg de gases fluorados, em edifícios residenciais.
 
-Basta uma. Um aparelho de casa selado, com 3 kg ou mais, continua isento se ficar abaixo das 10 toneladas. Um split ligado em obra não costuma contar como hermeticamente fechado, por isso a isenção serve sobretudo aos monoblocos.
+Basta uma. Um aparelho de casa selado, com 3 kg ou mais de um gás do anexo I, continua isento se ficar abaixo das 10 toneladas. Um split ligado em obra não costuma contar como hermeticamente fechado, por isso a isenção serve sobretudo aos monoblocos.
 
 ## O que exigir num orçamento {#orcamento}
 

@@ -52,7 +52,7 @@ A standalone battery above 1 MW needs a TRC before the production licence (DL 15
 In October 2026 the first tenders opened, one for standalone batteries and another for renewables with a battery (Despachos n.º 12924-C/2026 and 12924-B/2026).
 
 :::aviso
-**On 23 December 2026 there were no winners or prices yet.** Applications are open until 23:59 on 5 January 2027, and only then come qualification and bidding. Check the [state of the tender at DGEG](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/procedimentos-concorrenciais/atribuicao-de-titulos-de-reserva-de-capacidade-de-injecao-na-rede-eletrica-de-servico-publico-destinados-a-instalacoes-de-armazenamento-autonomo-de-eletricidade/).
+**On 23 December 2026 there were no winners or prices yet.** Applications were still being accepted, and only then come qualification and bidding. Check the deadline and the [state of the tender at DGEG](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/procedimentos-concorrenciais/atribuicao-de-titulos-de-reserva-de-capacidade-de-injecao-na-rede-eletrica-de-servico-publico-destinados-a-instalacoes-de-armazenamento-autonomo-de-eletricidade/).
 :::
 
 | | Standalone battery | Renewable with a battery |
@@ -116,8 +116,8 @@ Portaria n.º 464-A/2026/1, in force since 23 October 2026, sets the technical c
 | Type | Power |
 |---|---|
 | A | From 0.8 kW to under 1 MW |
-| B | Up to 10 MW |
-| C | Up to 45 MW |
+| B | From 1 MW to under 10 MW |
+| C | From 10 MW to under 45 MW |
 | D | 45 MW or more, or connected at 110 kV or more |
 
 - **Grid-forming and synthetic inertia.** Grid-forming means being able to hold up voltage and frequency, rather than just following them. It's mandatory for type D and for any connection to the transmission grid (art. 4.º, n.º 3, al. a)). For types A, B and C, only when the TRC, the permit or the auction says so. Type A isn't asked for synthetic inertia.
@@ -136,7 +136,7 @@ Pumped hydro and storage that already provide synchronous inertia are excluded f
 
 The licensing path, step by step, is in [battery licensing](/licenciamento-de-baterias/#acima-de-1-mw).
 
-A standalone battery below 50 MW/200 MWh, or 20 MW/80 MWh in sensitive areas, needs no environmental impact assessment, with [conditions](/licenciamento-de-baterias/#ambiente-e-camara). Above that there is one, apart from the exemptions in DL 130/2026. A large project in Carregado had to have one for going over the thresholds.
+A standalone battery below 50 MW/200 MWh, or 20 MW/80 MWh in sensitive areas, needs no environmental impact assessment, with [conditions](/licenciamento-de-baterias/#ambiente-e-camara). At those figures and above there is one, apart from the exemptions in DL 130/2026. A large project in Carregado had to have one for going over the thresholds.
 
 **Is one coming next door to you?** Read [what the law says on fire](/seguranca-de-baterias/) too, because it sets no separation distances.
 
