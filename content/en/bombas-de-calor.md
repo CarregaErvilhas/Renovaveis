@@ -185,7 +185,7 @@ Aim higher. On 13 November 2025, the Porto Court of Appeal upheld the removal of
 
 **At the council**, ask first. The law exempts indoor works with no impact on façades and roofs (Decreto-Lei n.º 555/99, art. 6.º, n.º 1, alínea b)). The list of minor works mentions panels, batteries and solar collectors, not outdoor units, but the municipal rules may add them (art. 6.º-A, n.º 1, alíneas g) e i)).
 
-Even for exempt works, the council has to be told of the start up to five days ahead (arts. 6.º, n.º 12, and 80.º-A, n.º 1). In listed buildings or protected areas, the exemption for minor works doesn't apply (art. 6.º-A, n.º 2).
+Even for exempt works, the council has to be told at least five days before work starts (arts. 6.º, n.º 12, and 80.º-A, n.º 1). In listed buildings or protected areas, the exemption for minor works doesn't apply (art. 6.º-A, n.º 2).
 
 ## Electricity, solar panels and off-peak hours {#eletricidade}
 
@@ -207,11 +207,15 @@ Phasing out fossil fuel boilers by 2040 is a goal for national plans, asked for 
 
 ## Grants and taxes {#apoios-e-impostos}
 
+Start with the taxes. A heat pump pays VAT at the standard rate, with no income tax deduction for simply buying one:
+
 {{factos id=iva-equipamentos-renovaveis}}
 
 {{factos id=irs-equipamentos-renovaveis-sem-deducao}}
 
 {{factos id=imi-eficiencia-energetica}}
+
+As for grants, neither of these is taking new applicants today:
 
 {{factos id=fa-vale-eficiencia-2023-simplificado}}
 

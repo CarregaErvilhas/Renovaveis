@@ -8,7 +8,7 @@ sourceSha: "6f943bdcf916a26a5f8c6a3d28307382e584ae6c9be234e482004093043a5421"
 updated: "2026-12-28"
 ---
 
-Cheap-rate hours change in mainland Portugal in 2027, but not on 1 January and not for everyone at once. For homes on a two-period or three-period tariff, the switch goes meter by meter, between July and December. Until yours changes, the old hours apply. In the Azores and Madeira, nothing changes.
+Cheap-rate hours change in mainland Portugal in 2027, but not on 1 January and not for everyone at once. For homes on a two-period or three-period tariff, the switch goes meter by meter, between July and December. Until yours changes, the old hours apply. In the Azores and Madeira, this change doesn't apply.
 
 :::essencial
 - **Your supplier has to warn you** at least 30 days before your meter changes hours.
@@ -185,7 +185,7 @@ There's a [social tariff for gas](/tarifas-de-gas/#tarifa-social) too.
 
 ## Myths and mistakes {#mitos-e-enganos}
 
-- **"All the hours change on 1 January 2027."** No. Businesses start on 1 April 2027, and homes on two or three periods change between 1 July 2027 and 31 December 2027.
+- **"All the hours change on 1 January 2027."** No. Businesses on BTE, MT, AT and MAT start on 1 April 2027. Homes and small businesses on two or three periods change between 1 July 2027 and 31 December 2027.
 - **"Access tariffs are going down, so my bill will too."** The bill also has the energy and the supplier's own costs. In 2027 the regulated tariff goes up.
 - **"ERSE's price is what I'll pay."** It leaves out VAT and the other taxes and charges.
 - **"The access tariff comes on top of the supplier's price."** It's already in there.

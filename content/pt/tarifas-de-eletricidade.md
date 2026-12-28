@@ -185,7 +185,7 @@ Também há [tarifa social no gás](/tarifas-de-gas/#tarifa-social).
 
 ## Mitos e enganos
 
-- **"As horas mudam todas a 1 de janeiro de 2027."** Não. As empresas começam a 1-4-2027 e as casas com bi ou tri-horária mudam entre 1-7-2027 e 31-12-2027.
+- **"As horas mudam todas a 1 de janeiro de 2027."** Não. As empresas em BTE, MT, AT e MAT começam a 1-4-2027. As casas e os pequenos negócios com bi ou tri-horária mudam entre 1-7-2027 e 31-12-2027.
 - **"As tarifas de acesso descem, logo a fatura desce."** A fatura tem também a energia e a comercialização. Em 2027, a tarifa regulada sobe.
 - **"O preço da ERSE é o que vou pagar."** Falta-lhe o IVA e os outros impostos e taxas.
 - **"Ao preço do comercializador ainda se soma a tarifa de acesso."** Já está incluída.

@@ -185,7 +185,7 @@ Aponta para mais. Em 13-11-2025, o Tribunal da Relação do Porto confirmou a re
 
 **Na câmara**, pergunta primeiro. A lei isenta as obras no interior sem impacto nas fachadas e coberturas (Decreto-Lei n.º 555/99, art. 6.º, n.º 1, alínea b)). A lista de obras de escassa relevância fala de painéis, baterias e coletores solares, não de unidades exteriores, mas o regulamento municipal pode acrescentá-las (art. 6.º-A, n.º 1, alíneas g) e i)).
 
-Mesmo numa obra isenta, a câmara tem de ser informada do início até cinco dias antes (arts. 6.º, n.º 12, e 80.º-A, n.º 1). Em imóveis classificados ou em zona de proteção, a isenção das obras de escassa relevância não se aplica (art. 6.º-A, n.º 2).
+Mesmo numa obra isenta, a câmara tem de ser informada do início das obras, o mais tardar cinco dias antes (arts. 6.º, n.º 12, e 80.º-A, n.º 1). Em imóveis classificados ou em zona de proteção, a isenção das obras de escassa relevância não se aplica (art. 6.º-A, n.º 2).
 
 ## Eletricidade, painéis e horas de vazio {#eletricidade}
 
@@ -207,11 +207,15 @@ O fim das caldeiras fósseis até 2040 é um objetivo dos planos nacionais, pedi
 
 ## Apoios e impostos {#apoios-e-impostos}
 
+Primeiro, os impostos. Uma bomba de calor paga IVA à taxa normal, e não há dedução no IRS pela simples compra:
+
 {{factos id=iva-equipamentos-renovaveis}}
 
 {{factos id=irs-equipamentos-renovaveis-sem-deducao}}
 
 {{factos id=imi-eficiencia-energetica}}
+
+Quanto a apoios, nenhum destes dois aceita hoje novos candidatos:
 
 {{factos id=fa-vale-eficiencia-2023-simplificado}}
 

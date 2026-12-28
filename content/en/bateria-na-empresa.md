@@ -55,7 +55,7 @@ There's no longer a peak in the morning or early afternoon. On the weekly cycle,
 
 ### Which cycle to choose {#ciclo}
 
-On MT, AT and MAT, if the business says nothing by the deadline its supplier gives, it stays on the weekly cycle. It can switch in the following 60 days, without the 12-month minimum stay (art. 8.º, n.os 4 a 6).
+On MT, AT and MAT, if the business says nothing by the deadline its supplier gives, it goes onto the weekly cycle by default. It can switch in the following 60 days, without the 12-month minimum stay (art. 8.º, n.os 4 a 6).
 
 There's also a weekly cycle **by season**, which is a different one, only for those on these levels who chose it. The peak hour changes with the season and the grid area:
 
