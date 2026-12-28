@@ -11,7 +11,7 @@ renovaveis.net: the renewables site of the O Carro Elétrico group, for people, 
 - `scripts/core.py`: shared code. `GROUPS` (the skills this site publishes, by home page group), `SKIP` (the ones it doesn't, and why), `GRUPO` (the group's sites on `/grupo/`, read from `brand/group.json`).
 - `brand/grupo/renovaveis.svg`: the mascot, a white weathercock with solar panels for a tail, a battery and flowing water. It lives in Brand, like every site's: change it there. `site/static/icon.svg` is the same weathercock simplified for small sizes: eyes and beak, no cheeks, wattles or wing. After either changes, run `scripts/make_images.py` and commit the PNG and ICO.
 - `brand/`: the group's kit (a git submodule of `CarregaErvilhas/Brand`, pinned to a release tag; Dependabot bumps it weekly). The build copies `grupo/`, `fonts/` and `vizinho.*` into `_site/`, and `checks.yml` runs `brand/check.py` on the result. A new site in the kit needs its colour in `site/base.html` (`.m-<id>`).
-- `pages.yml` builds and publishes on every push to `main` and every Monday, so grants that open and close follow the calendar without a new commit. `dco.yml` and the `indexnow` job call workflows in OCarroEletrico, pinned by SHA (its `docs/shared-ci.md`).
+- `pages.yml` builds and publishes on every push to `main` and every Monday, so grants that open and close follow the calendar without a new commit. `dco.yml` and the `indexnow` job call workflows in `CarregaErvilhas/.github`, pinned by SHA (its `README.md`).
 
 Stdlib Python only, except `make_images.py`. No CI step calls a model.
 
