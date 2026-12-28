@@ -22,7 +22,7 @@ The right size doesn't come from your yearly bill. It comes from what the house 
 - **What can move to the middle of the day:** the water heater, the washing machine, the car.
 - **The roof:** orientation, slope, free area, age, material, and whose it is. In a block of flats or a rented home, check first [who has to say yes](/licenciamento-de-paineis/#condominio-e-casa-arrendada).
 - **The shade:** at what hours and in which months. Take photos.
-- **What's coming:** an electric car, a heat pump, a battery.
+- **What's coming:** an electric car, a [heat pump](/bombas-de-calor/), a [battery](/bateria-em-casa/).
 - **What you want:** to save money, or to have power in a blackout? That's different equipment.
 
 Three units people mix up: **kWp** is the panels' power under test, **kW** is the inverter's output (the one the law counts) and **kWh** is energy.

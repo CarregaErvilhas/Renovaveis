@@ -45,7 +45,7 @@ O título de reserva de capacidade (TRC) dá o direito de injetar uma potência 
 **O acesso geral pode estar fechado.** A DGEG suspendeu em 2020 os pedidos novos para venda total e, em 2022, prolongou a suspensão até anunciar a reabertura, exceto para autoconsumo, comunidades de energia e demonstração. A lei não prevê esta suspensão, mas as páginas da DGEG ainda a mostram. O contacto para dúvidas é apoio.renovaveis@dgeg.gov.pt.
 :::
 
-- **Não precisam de título novo:** juntar baterias ou outra fonte a uma central, sobre-equipar, reequipar, e o autoconsumo com excedente até 1 MVA (n.º 3).
+- **Não precisam de título novo:** juntar [baterias](/licenciamento-de-baterias/) ou outra fonte a uma central, sobre-equipar, reequipar, e o autoconsumo com excedente até 1 MVA (n.º 3).
 - **A linha até à rede paga-a o promotor** (art. 53.º, n.º 1, al. b)).
 - **O título pode vir com restrições:** a injeção pode ser cortada nas condições que lá estiverem, às vezes de forma permanente (art. 52.º-A).
 

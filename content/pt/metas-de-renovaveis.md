@@ -41,7 +41,7 @@ Pelo menos 5 % da capacidade instalada em 2030 deve ainda ser de tecnologias ino
 
 - **Edifícios:** meta indicativa de 75 % de energia renovável no conjunto dos edifícios do país em 2030 (art. 5.º, n.º 1). Não é uma obrigação de cada um.
 - **Aquecer e arrefecer:** a quota renovável tem de subir, em média, pelo menos 1,1 pontos por ano entre 2026 e 2030 (art. 7.º, n.º 1). A lei prevê um plano de ação para as bombas de calor.
-- **Uma bomba de calor conta** pela energia que tira do ar, da água ou do solo. Uma que dê 4 unidades de calor por cada unidade de eletricidade conta 3.
+- **Uma [bomba de calor](/bombas-de-calor/) conta** pela energia que tira do ar, da água ou do solo. Uma que dê 4 unidades de calor por cada unidade de eletricidade conta 3.
 - **Quem te vende o equipamento** tem de te informar das características, do custo, da eficiência e dos benefícios (art. 49.º, n.º 1). Pede-o por escrito.
 
 ## Na indústria e no gás {#industria-e-gas}

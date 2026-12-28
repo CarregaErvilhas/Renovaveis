@@ -11,7 +11,7 @@ updated: "2026-12-27"
 Geotermia são três coisas diferentes. Nos Açores é eletricidade feita com fluido entre 240 e 300 °C. Nas termas é água já quente. Na tua casa é uma bomba de calor que vai buscar energia a um solo a 16 ou 18 °C. Essa funciona em quase todo o país, mas o furo é caro e, na nossa opinião, o inverno ameno demora a pagá-lo.
 
 :::essencial
-- **Compara sempre com uma bomba de calor ar-água.** A geotérmica rende mais, mas o que encarece são os furos.
+- **Compara sempre com uma [bomba de calor ar-água](/bombas-de-calor/).** A geotérmica rende mais, mas o que encarece são os furos.
 - **Antes do furo, isola a casa.** Menos calor pedido são menos metros.
 - **Queres usar água do subsolo e devolvê-la?** Ninguém fura antes de a APA responder por escrito.
 :::

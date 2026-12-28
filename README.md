@@ -1,6 +1,6 @@
 # Renováveis
 
-O site https://renovaveis.net: as energias renováveis em Portugal explicadas a quem as quer usar. Painéis em casa e no prédio, baterias, vento, água, geotermia, comunidades de energia, centrais e parques, com a lei e a fonte de cada facto. É um site do grupo d'[O Carro Elétrico](https://ocarroeletrico.com/).
+O site https://renovaveis.net: as energias renováveis em Portugal explicadas a quem as quer usar. Painéis em casa e no prédio, baterias, aquecimento, tarifas de luz e gás, vento, água, geotermia, comunidades de energia, centrais e parques, com a lei e a fonte de cada facto. É um site do grupo d'[O Carro Elétrico](https://ocarroeletrico.com/).
 
 O conhecimento vem do [Voltaria](https://github.com/CarregaErvilhas/voltaria) (submódulo em `voltaria/`), um conjunto de Agent Skills para assistentes de IA. Aqui é reescrito para pessoas, em português e em inglês.
 

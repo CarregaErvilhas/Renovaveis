@@ -28,13 +28,10 @@ LANGS = ("pt", "en")
 # Skills that don't get a page, and why.
 SKIP = {
     # Electric cars and charging: ocarroeletrico.com has these pages. Link there (agent/SYSTEM.md, "Ligações").
-    "afir", "afir-nap", "autonomia", "baterias", "carregamento-publico", "carregar-em-casa", "empresas-e-frotas",
+    "afir", "afir-nap", "autonomia", "baterias", "carregamento-publico", "carregar-em-casa", "catalogo-ev", "empresas-e-frotas",
     "instalacao-eletrica", "regime-2010", "sub-cpe", "tarifas-de-acesso", "tecnologia-de-carregamento",
     # Mostly grants for electric vehicles. The ones for renewables are {{factos}} in the page of their topic.
     "incentivos",
-    # Batteries beyond the home, heating and tariffs: a second batch, not written yet.
-    "bateria-em-postos", "bateria-na-empresa", "bateria-na-rede", "licenciamento-de-baterias", "seguranca-de-baterias",
-    "aquecer-a-casa", "bombas-de-calor", "piso-radiante", "tarifas-de-eletricidade", "tarifas-de-gas",
 }
 
 # What this site publishes, by home page group, in order. Voltaria covers more than renewables and grows on its
@@ -42,8 +39,12 @@ SKIP = {
 # list: decide, then add it to GROUPS or to SKIP.
 GROUPS = [
     ("casa", ["paineis-solares", "instalar-paineis", "licenciamento-de-paineis", "bateria-em-casa", "eolica-em-casa"]),
+    ("calor", ["aquecer-a-casa", "bombas-de-calor", "piso-radiante"]),
+    ("tarifas", ["tarifas-de-eletricidade", "tarifas-de-gas"]),
     ("partilha", ["autoconsumo-coletivo", "garantias-de-origem"]),
     ("agua", ["mini-hidrica", "geotermia", "bombagem-hidroeletrica"]),
+    ("baterias", ["seguranca-de-baterias", "licenciamento-de-baterias", "bateria-na-empresa", "bateria-em-postos",
+                  "bateria-na-rede"]),
     ("centrais", ["centrais-solares", "parques-eolicos", "licenciamento-de-renovaveis", "metas-de-renovaveis"]),
 ]
 

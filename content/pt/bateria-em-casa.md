@@ -38,7 +38,7 @@ Um exemplo só com contas: 10 kWh na ficha, 90 % de profundidade de descarga, 90
 
 **Guardar no vazio para gastar na ponta?** Só compensa se o preço final da ponta, descontadas as perdas, for maior do que o preço final do vazio mais o desgaste da bateria. Compara preços finais da fatura, não só as tarifas de acesso. E só podes carregar da rede se o inversor o permitir e se couber na capacidade autorizada (DL 15/2022, art. 79.º, n.os 3 e 4).
 
-**Os horários mudam em 2027.** No continente, cada contador bi ou tri-horário muda na sua data, entre 01-07 e 31-12-2027, com aviso de 30 dias do comercializador (Diretiva ERSE n.º 3/2026). Vais ter de reprogramar as horas de carga.
+**[Os horários mudam em 2027](/tarifas-de-eletricidade/#horas-de-2027).** No continente, cada contador bi ou tri-horário muda na sua data, entre 01-07 e 31-12-2027, com aviso de 30 dias do comercializador (Diretiva ERSE n.º 3/2026). Vais ter de reprogramar as horas de carga.
 
 ## Ter luz num apagão {#apagao}
 
@@ -77,7 +77,7 @@ Antes de assinar, confirma a compatibilidade por escrito, a saída de backup, o 
 
 - **Contam os kW dos inversores, não os kWh.** E a potência da bateria pode fazer subir o escalão.
 - **A bateria segue o procedimento dos painéis** (DL 15/2022, art. 79.º, n.º 1), com uma diferença: o Despacho n.º 12991-A/2026 pede registo prévio até 1 MW quando há armazenamento junto. A [comunicação prévia](/licenciamento-de-paineis/) dos painéis pode não chegar. Pergunta à DGEG antes de comprar.
-- **Bateria sem painéis, atrás do contador:** a lei não resolve o caso de forma expressa. Confirma na DGEG.
+- **Bateria sem painéis, atrás do contador:** a lei não resolve o caso de forma expressa. Confirma na DGEG. Vê [os casos por resolver](/licenciamento-de-baterias/#casos-por-resolver).
 - **Quem instala:** acima de 800 W, uma entidade instaladora ou um técnico responsável (art. 84.º, n.º 1). A exceção é equipamento certificado que não careça de instalação, abaixo de 1,5 kW.
 - **Seguro de responsabilidade civil:** obrigatório para tudo o que não esteja isento (art. 98.º, n.º 1).
 
@@ -86,7 +86,7 @@ Antes de assinar, confirma a compatibilidade por escrito, a saída de backup, o 
 O local mais comum é a garagem ou um compartimento técnico, longe de água, calor e pancadas. Um sótão quente ou um armário pequeno costumam ser má ideia. O manual do fabricante manda na temperatura, nos afastamentos e na ventilação. Um guia britânico, que não é lei cá, desaconselha quartos, caminhos de saída, sótãos e caves sem acesso ao exterior.
 
 :::aviso
-**Acima de 1 000 VAh, cerca de 1 kWh, há uma regra de incêndio** para baterias que, à letra, também se aplica dentro de casa. É leitura nossa, e não há posição oficial. Confirma com quem fiscaliza antes de instalar.
+**Acima de 1 000 VAh, cerca de 1 kWh, há uma regra de incêndio** para baterias que, à letra, também se aplica dentro de casa. É leitura nossa, e não há posição oficial. Confirma com quem fiscaliza antes de instalar. Vê [o que a regra pede](/seguranca-de-baterias/#onde-a-por).
 :::
 
 ## IVA, IRS e apoios {#iva-irs-e-apoios}

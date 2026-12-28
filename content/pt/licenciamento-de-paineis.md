@@ -3,9 +3,9 @@ title: "Painéis legais: do kit de varanda ao telhado do prédio"
 description: "Quando tens de registar painéis solares na DGEG, o que o condomínio pode recusar, seguro, câmara, contador, venda do excedente e impostos em Portugal."
 ask: "Quero pôr 4 painéis no telhado do meu prédio, só para a minha casa. O condomínio pode recusar?"
 source: "licenciamento-de-paineis"
-sourceCommit: "aa1080cdc22ca2846b533a04831b4f816621cdce"
-sourceSha: "23e5a93769ade2ec72313c4a6752aca8601d9c7c605833bba68a8b352e6191dd"
-updated: "2026-12-27"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "c837bc456ddf8841cfd8c26d987d618d83c0346c529870bd5bcfc47661bf3174"
+updated: "2026-12-28"
 ---
 
 Duas respostas decidem quase tudo: que potência tem o inversor e se alguma energia vai para a rede, vendida ou não. Até 800 W sem injetar, não há papéis na DGEG. Daí até 30 kW basta uma comunicação prévia, que sai na hora e deixa instalar logo. Uma casa cabe aqui com folga.
@@ -27,7 +27,7 @@ Continente, DL 15/2022, art. 11.º, na redação em vigor desde 28-08-2026:
 | Mais de 30 kW, até 1 MW | Registo prévio | Antes do certificado e de 8 em 8 anos | Obrigatório |
 | Mais de 1 MW, ou sujeito a avaliação ambiental | [Licença](/licenciamento-de-renovaveis/) | Depende da licença | Obrigatório |
 
-Se juntares uma bateria, vale o procedimento mais exigente que abranja tudo (art. 11.º, n.º 7): vê [o que muda com a bateria](/bateria-em-casa/).
+Se juntares uma bateria, vale o procedimento mais exigente que abranja tudo (art. 11.º, n.º 7): vê [o que muda com a bateria](/licenciamento-de-baterias/#com-paineis).
 
 ## Kits de varanda e de tomada {#kits-de-varanda-e-de-tomada}
 
@@ -44,7 +44,7 @@ A isenção é do papel, não da [segurança do circuito](/instalar-paineis/#kit
 
 1. **Avisa a câmara** e guarda o comprovativo, que vai para o portal.
 2. **Cria a conta do produtor** no [portal da DGEG](https://apps.dgeg.gov.pt/DGEG/), no menu Energia, "Nova Entidade Autoconsumo". Precisas do NIF do titular do contrato de eletricidade e do CPE.
-3. **Escolhe o procedimento:** "Nova MCP" até 30 kW, "Nova UPAC" acima disso. Com bateria, a lei aponta para o registo prévio, e o portal não mostra essa opção: pergunta à DGEG.
+3. **Escolhe o procedimento:** "Nova MCP" até 30 kW, "Nova UPAC" acima disso. Com bateria, a lei aponta para o registo prévio, e as instruções do portal não falam de baterias: [pergunta à DGEG](/licenciamento-de-baterias/#com-paineis).
 
 **Até 30 kW, comunicação prévia.** O comprovativo sai sozinho e deixa instalar logo (art. 59.º, n.os 2 e 3). Depois da obra, registas a entrada em funcionamento com o termo do técnico (n.º 4). Se injetares, não podes passar a potência certificada da casa nem a do ramal (art. 81.º, n.º 5). Não há taxa de registo.
 

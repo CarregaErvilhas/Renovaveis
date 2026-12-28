@@ -3,9 +3,9 @@ title: "Legal solar panels: from balcony kit to shared roof"
 description: "When you must register solar panels in Portugal, what a condominium can refuse, insurance, the council, the meter, selling your surplus and tax."
 ask: "I want 4 solar panels on the roof of my building in Portugal, just for my flat. Can the condominium refuse?"
 source: "licenciamento-de-paineis"
-sourceCommit: "aa1080cdc22ca2846b533a04831b4f816621cdce"
-sourceSha: "23e5a93769ade2ec72313c4a6752aca8601d9c7c605833bba68a8b352e6191dd"
-updated: "2026-12-27"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "c837bc456ddf8841cfd8c26d987d618d83c0346c529870bd5bcfc47661bf3174"
+updated: "2026-12-28"
 ---
 
 Two answers settle almost everything: how powerful the inverter is, and whether any energy goes to the grid, sold or not. Up to 800 W with nothing exported, there's no paperwork with DGEG, the energy authority. From there to 30 kW, prior notice is enough: it's issued on the spot and lets you install straight away. A home fits in there with room to spare.
@@ -27,7 +27,7 @@ Mainland, DL 15/2022, art. 11.º, in the version in force since 28 August 2026:
 | Over 30 kW, up to 1 MW | Prior registration (registo prévio) | Before the certificate and every 8 years | Mandatory |
 | Over 1 MW, or subject to environmental assessment | [Licence](/licenciamento-de-renovaveis/) | Depends on the licence | Mandatory |
 
-Add a battery and the strictest procedure that covers everything applies (art. 11.º, n.º 7): see [what a battery changes](/bateria-em-casa/).
+Add a battery and the strictest procedure that covers everything applies (art. 11.º, n.º 7): see [what a battery changes](/licenciamento-de-baterias/#com-paineis).
 
 ## Balcony and plug-in kits {#kits-de-varanda-e-de-tomada}
 
@@ -44,7 +44,7 @@ The exemption is from paperwork, not from [circuit safety](/instalar-paineis/#ki
 
 1. **Tell the council** and keep the receipt, which goes into the portal.
 2. **Create the producer account** in the [DGEG portal](https://apps.dgeg.gov.pt/DGEG/), under Energia, "Nova Entidade Autoconsumo". You need the tax number of the electricity contract holder and the CPE (the supply point code).
-3. **Choose the procedure:** "Nova MCP" up to 30 kW, "Nova UPAC" above it. With a battery, the law points to prior registration, and the portal doesn't show that option: ask DGEG.
+3. **Choose the procedure:** "Nova MCP" up to 30 kW, "Nova UPAC" above it. With a battery, the law points to prior registration, and the portal's instructions don't mention batteries: [ask DGEG](/licenciamento-de-baterias/#com-paineis).
 
 **Up to 30 kW, prior notice.** The receipt comes out automatically and lets you install at once (art. 59.º, n.os 2 e 3). After the work, you register the start of operation with the technician's statement (n.º 4). If you export, you can't exceed the home's certified power or that of its connection (art. 81.º, n.º 5). There is no registration fee.
 
