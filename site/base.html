@@ -243,9 +243,10 @@
   .hero-text { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
   .ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px; }
   .stage { position: relative; display: grid; place-items: center; min-height: 360px; }
+  .stage:has(.bubble) { padding-top: 76px; }  /* room for the bubble above the mascot's crest */
   .blob { position: absolute; width: min(90%, 390px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 38% 34%, var(--ink-soft), var(--go-soft) 72%); }
   .mascot { position: relative; width: min(300px, 70vw); filter: drop-shadow(0 18px 18px rgba(15, 23, 42, .16)); }
-  .bubble { position: absolute; top: 2%; left: 0; background: var(--card); color: var(--fg); border-radius: 18px 18px 18px 4px; padding: 9px 15px; font-weight: 900; font-size: 1.0625rem; box-shadow: var(--shadow); max-width: 12em; line-height: 1.25; }
+  .bubble { position: absolute; top: 0; left: 0; background: var(--card); color: var(--fg); border-radius: 18px 18px 18px 4px; padding: 9px 15px; font-weight: 900; font-size: 1.0625rem; box-shadow: var(--shadow); width: max-content; max-width: min(17em, 100%); line-height: 1.25; text-wrap: balance; }
   .arm-wave { transform-origin: 190px 200px; }
   .blink { transform-origin: center 172px; }
   @keyframes bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
