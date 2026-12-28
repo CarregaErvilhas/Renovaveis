@@ -45,7 +45,7 @@ The capacity reservation title (TRC) gives you the right to feed a certain power
 **General access may be closed.** In 2020 DGEG suspended new requests to sell everything and, in 2022, extended the suspension until it announces the reopening, except for self-consumption, energy communities and demonstration projects. The law doesn't provide for this suspension, but DGEG's pages still show it. The contact for questions is apoio.renovaveis@dgeg.gov.pt.
 :::
 
-- **No new title needed for:** adding batteries or another source to a plant, over-equipping, repowering, and self-consumption with a surplus of up to 1 MVA (n.º 3).
+- **No new title needed for:** adding [batteries](/licenciamento-de-baterias/) or another source to a plant, over-equipping, repowering, and self-consumption with a surplus of up to 1 MVA (n.º 3).
 - **The developer pays for the line to the grid** (art. 53.º, n.º 1, al. b)).
 - **The title may come with restrictions:** output can be cut under the conditions written in it, sometimes permanently (art. 52.º-A).
 

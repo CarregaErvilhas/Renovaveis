@@ -41,7 +41,7 @@ At least 5% of the capacity installed in 2030 should also be innovative technolo
 
 - **Buildings:** an indicative target of 75% renewable energy across the country's buildings in 2030 (art. 5.º, n.º 1). It isn't a duty on each one.
 - **Heating and cooling:** the renewable share must rise by at least 1.1 points a year on average between 2026 and 2030 (art. 7.º, n.º 1). The law provides for an action plan for heat pumps.
-- **A heat pump counts** for the energy it draws from the air, water or ground. One that gives 4 units of heat for each unit of electricity counts as 3.
+- **A [heat pump](/bombas-de-calor/) counts** for the energy it draws from the air, water or ground. One that gives 4 units of heat for each unit of electricity counts as 3.
 - **Whoever sells you the equipment** has to tell you about its features, cost, efficiency and benefits (art. 49.º, n.º 1). Ask for it in writing.
 
 ## In industry and gas {#industria-e-gas}

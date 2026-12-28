@@ -94,5 +94,5 @@ Uma [bateria](/bateria-em-casa/) de 10 kWh cabe numa parede. O que faz sentido n
 - **"Bombar água dá energia de graça."** Perde-se cerca de um quinto em cada ciclo.
 - **"A bombagem é energia renovável."** É armazenamento. Vale o que valer a eletricidade que a carregou.
 - **"Portugal já tem gigawatts de baterias."** Quase sempre é a bombagem somada.
-- **"Com barragens não são precisas baterias."** Fazem coisas diferentes.
+- **"Com barragens não são precisas baterias."** Fazem coisas diferentes. Vê [o que uma bateria faz pela rede](/bateria-na-rede/).
 - **"Foi uma barragem com bombagem que religou o país."** Foram uma hídrica e uma central a gás, com a ajuda da ligação a Espanha.

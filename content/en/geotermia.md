@@ -11,7 +11,7 @@ updated: "2026-12-27"
 Geothermal means three different things. In the Azores it's electricity made from fluid at between 240 and 300 °C. At the spas it's water that's already hot. At your house it's a heat pump drawing energy from ground at 16 or 18 °C. That last one works almost anywhere in the country, but the borehole is expensive and, in our view, Portugal's mild winter takes its time paying for it.
 
 :::essencial
-- **Always compare it with an air-to-water heat pump.** Ground source is more efficient, but the boreholes are what push up the cost.
+- **Always compare it with an [air-to-water heat pump](/bombas-de-calor/).** Ground source is more efficient, but the boreholes are what push up the cost.
 - **Insulate before you drill.** Less heat needed means fewer metres.
 - **Want to use groundwater and put it back?** Nobody drills until APA, the environment agency, has answered in writing.
 :::

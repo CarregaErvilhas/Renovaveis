@@ -38,7 +38,7 @@ A worked example, just the arithmetic: 10 kWh on the datasheet, 90% depth of dis
 
 **Store off-peak to use at peak?** It only pays if the final peak price, after losses, is higher than the final off-peak price plus the wear on the battery. Compare the final prices on your bill, not just the grid access tariffs. And you can only charge from the grid if the inverter allows it and it fits the authorised capacity (DL 15/2022, art. 79.º, n.os 3 e 4).
 
-**The hours change in 2027.** On the mainland, each two-period or three-period meter switches on its own date, between 1 July and 31 December 2027, with 30 days' notice from the supplier (Diretiva ERSE n.º 3/2026). You'll have to reprogram the charging hours.
+**[The hours change in 2027](/tarifas-de-eletricidade/#horas-de-2027).** On the mainland, each two-period or three-period meter switches on its own date, between 1 July and 31 December 2027, with 30 days' notice from the supplier (Diretiva ERSE n.º 3/2026). You'll have to reprogram the charging hours.
 
 ## Power in a blackout {#apagao}
 
@@ -77,7 +77,7 @@ Before you sign, get the compatibility in writing, along with the backup output,
 
 - **What counts is the inverters' kW, not the kWh.** And the battery's power can push you up a band.
 - **The battery follows the panels' procedure** (DL 15/2022, art. 79.º, n.º 1), with one difference: Despacho n.º 12991-A/2026 asks for prior registration up to 1 MW when there's storage alongside. The panels' [prior notice](/licenciamento-de-paineis/) may not be enough. Ask DGEG, the energy authority, before you buy.
-- **A battery without panels, behind the meter:** the law doesn't expressly settle it. Check with DGEG.
+- **A battery without panels, behind the meter:** the law doesn't expressly settle it. Check with DGEG. See [the cases the law leaves open](/licenciamento-de-baterias/#casos-por-resolver).
 - **Who installs it:** above 800 W, a licensed company or a responsible technician (art. 84.º, n.º 1). The exception is certified equipment that needs no installation, below 1.5 kW.
 - **Liability insurance:** mandatory for anything that isn't exempt (art. 98.º, n.º 1).
 
@@ -86,7 +86,7 @@ Before you sign, get the compatibility in writing, along with the backup output,
 The usual place is a garage or a utility room, away from water, heat and knocks. A hot attic or a small cupboard tends to be a bad idea. The manufacturer's manual rules on temperature, clearances and ventilation. A British guide, which isn't law here, advises against bedrooms, escape routes, attics and basements with no way out.
 
 :::aviso
-**Above 1,000 VAh, about 1 kWh, there's a fire rule** for batteries that, read literally, applies inside homes too. That's our reading, and there's no official position. Check with the fire safety authority before you install.
+**Above 1,000 VAh, about 1 kWh, there's a fire rule** for batteries that, read literally, applies inside homes too. That's our reading, and there's no official position. Check with the fire safety authority before you install. See [what the rule asks for](/seguranca-de-baterias/#onde-a-por).
 :::
 
 ## VAT, income tax and grants {#iva-irs-e-apoios}

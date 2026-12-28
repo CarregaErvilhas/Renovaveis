@@ -22,7 +22,7 @@ O tamanho certo não sai da fatura do ano, sai do que a casa gasta enquanto há 
 - **O que pode passar para o meio do dia:** termoacumulador, máquinas, carro.
 - **O telhado:** orientação, inclinação, área livre, idade, material, e de quem é. Num prédio ou numa casa arrendada, vê primeiro [quem tem de dizer que sim](/licenciamento-de-paineis/#condominio-e-casa-arrendada).
 - **A sombra:** a que horas e em que meses. Tira fotografias.
-- **O que vem aí:** carro elétrico, bomba de calor, bateria.
+- **O que vem aí:** carro elétrico, [bomba de calor](/bombas-de-calor/), [bateria](/bateria-em-casa/).
 - **O que queres:** poupar ou ter luz num apagão? São equipamentos diferentes.
 
 Três unidades que se confundem: **kWp** é a potência dos painéis em ensaio, **kW** é a saída do inversor (a que a lei conta) e **kWh** é a energia.

@@ -27,7 +27,7 @@ Mainland, DL 15/2022, art. 11.º, in the version in force since 28 August 2026:
 | Over 30 kW, up to 1 MW | Prior registration (registo prévio) | Before the certificate and every 8 years | Mandatory |
 | Over 1 MW, or subject to environmental assessment | [Licence](/licenciamento-de-renovaveis/) | Depends on the licence | Mandatory |
 
-Add a battery and the strictest procedure that covers everything applies (art. 11.º, n.º 7): see [what a battery changes](/bateria-em-casa/).
+Add a battery and the strictest procedure that covers everything applies (art. 11.º, n.º 7): see [what a battery changes](/licenciamento-de-baterias/#com-paineis).
 
 ## Balcony and plug-in kits {#kits-de-varanda-e-de-tomada}
 

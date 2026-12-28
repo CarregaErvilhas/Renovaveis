@@ -27,7 +27,7 @@ Continente, DL 15/2022, art. 11.º, na redação em vigor desde 28-08-2026:
 | Mais de 30 kW, até 1 MW | Registo prévio | Antes do certificado e de 8 em 8 anos | Obrigatório |
 | Mais de 1 MW, ou sujeito a avaliação ambiental | [Licença](/licenciamento-de-renovaveis/) | Depende da licença | Obrigatório |
 
-Se juntares uma bateria, vale o procedimento mais exigente que abranja tudo (art. 11.º, n.º 7): vê [o que muda com a bateria](/bateria-em-casa/).
+Se juntares uma bateria, vale o procedimento mais exigente que abranja tudo (art. 11.º, n.º 7): vê [o que muda com a bateria](/licenciamento-de-baterias/#com-paineis).
 
 ## Kits de varanda e de tomada {#kits-de-varanda-e-de-tomada}
 

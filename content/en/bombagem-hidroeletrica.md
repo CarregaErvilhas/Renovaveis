@@ -94,5 +94,5 @@ A 10 kWh [battery](/bateria-em-casa/) fits on a wall. What does make sense on a 
 - **"Pumping water gives you free energy."** About a fifth is lost in each cycle.
 - **"Pumped hydro is renewable energy."** It's storage. It's worth whatever the electricity that charged it is worth.
 - **"Portugal already has gigawatts of batteries."** That's nearly always pumped hydro added in.
-- **"With dams you don't need batteries."** They do different things.
+- **"With dams you don't need batteries."** They do different things. See [what a battery does for the grid](/bateria-na-rede/).
 - **"A pumped hydro dam switched the country back on."** It was a hydro plant and a gas plant, helped by the link to Spain.
