@@ -28,7 +28,7 @@ LANGS = ("pt", "en")
 # Skills that don't get a page, and why.
 SKIP = {
     # Electric cars and charging: ocarroeletrico.com has these pages. Link there (agent/SYSTEM.md, "Ligações").
-    "afir", "afir-nap", "autonomia", "baterias", "carregamento-publico", "carregar-em-casa", "empresas-e-frotas",
+    "afir", "afir-nap", "autonomia", "baterias", "carregamento-publico", "carregar-em-casa", "catalogo-ev", "empresas-e-frotas",
     "instalacao-eletrica", "regime-2010", "sub-cpe", "tarifas-de-acesso", "tecnologia-de-carregamento",
     # Mostly grants for electric vehicles. The ones for renewables are {{factos}} in the page of their topic.
     "incentivos",

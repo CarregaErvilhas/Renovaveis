@@ -3,12 +3,12 @@ title: "Gás natural: quanto custa e quando acaba a tarifa regulada"
 description: "O ano do gás, os escalões de consumo, a tarifa regulada que termina no fim de 2027, as tarifas de acesso e a tarifa social do gás natural no continente."
 ask: "Estou na tarifa regulada do gás natural. Até quando a posso manter e em que escalão de consumo estou?"
 source: "tarifas-de-gas"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "376a6e3bdc445b0dc08c9ef17786b0d232dea20a19ec6e8fbd3b0b8f440b6789"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "76f7c77321977b0f368c65bbaedfd7b164fe2dd5b6c826c7b000efb0348a8d70"
 updated: "2026-12-28"
 ---
 
-A tarifa regulada do gás natural tem fim marcado: 31 de dezembro de 2027. Até lá, só a pode ter quem gasta até 10 000 m³ por ano. Depois dessa data, o contrato tem de estar no mercado livre.
+A tarifa regulada do gás natural tem fim marcado: 31 de dezembro de 2027. Até lá, só a pode ter quem gasta até 10 000 m³ por ano. Depois dessa data, a regra é o mercado livre. A exceção é quem tem tarifa social, que pode ficar onde está.
 
 :::essencial
 - **O ano do gás começa em outubro.** Vai de 1 de outubro a 30 de setembro, e a ERSE pode mexer no preço da energia de três em três meses.
@@ -22,7 +22,11 @@ Tudo o que se segue é sobre gás natural no continente. A diretiva da ERSE não
 
 A tarifa regulada é aplicada pelo comercializador de último recurso e só existe para consumos até 10 000 m³ por ano. Acima disso, já está extinta.
 
-O fim a 31 de dezembro de 2027 vem da Portaria n.º 121-B/2025/1, citada pela ERSE. Se a lei mudar o prazo, vale a lei. Se tens tarifa social, pergunta à ERSE o que muda para ti nessa data.
+O fim a 31 de dezembro de 2027 vem da Portaria n.º 121-B/2025/1. Se a lei mudar o prazo, vale a lei.
+
+**Tens tarifa social? Não és obrigado a mudar.** A lei chama-te cliente economicamente vulnerável, e manténs o direito a ser fornecido pelo comercializador de último recurso depois dessa data. Também podes escolher o mercado livre (DL 62/2020, art. 61.º, n.º 3; DL 74/2012, arts. 2.º, n.º 3, e 5.º, n.º 1).
+
+**Ninguém fica sem gás por falta de comercializador.** O de último recurso fornece também quem ficou sem o seu, porque este foi impedido de exercer a atividade, e os locais onde não há oferta no mercado livre (DL 62/2020, art. 61.º, n.º 4).
 
 Não precisas de esperar pelo último dia. Compara ofertas no [simulador de preços da ERSE](https://simuladorprecos.erse.pt/).
 
@@ -75,5 +79,6 @@ Também há [tarifa social na eletricidade](/tarifas-de-eletricidade/#tarifa-soc
 
 - **"Os preços do gás mudam em janeiro, como os da luz."** O ano do gás começa a 1 de outubro. Em janeiro pode haver uma atualização da energia, como de três em três meses.
 - **"Posso ficar na tarifa regulada para sempre."** Acaba a 31 de dezembro de 2027, se a lei não mudar o prazo.
+- **"Em 2028 somos todos obrigados a mudar para o mercado livre."** Quem tem tarifa social pode continuar no comercializador de último recurso.
 - **"Ao preço do gás ainda se soma a tarifa de acesso."** Já está incluída.
 - **"Estes preços também valem para a botija."** Não. O butano e o propano não são tarifas reguladas pela ERSE nesta diretiva.

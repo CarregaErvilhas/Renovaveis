@@ -3,8 +3,8 @@ title: "Uma bateria precisa de licença? Depende dos kW"
 description: "Quando basta o registo na DGEG, quando é preciso licença, o que muda com painéis, AIA, câmara, título de reserva de capacidade, Madeira e Açores."
 ask: "Tenho painéis registados na DGEG e quero juntar uma bateria com inversor próprio. Que procedimento tenho de fazer e o que tenho de avisar à câmara?"
 source: "licenciamento-de-baterias"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "88926ced424b5334fc9da3aebfae64b3a753afafe6c1b2c4ec61e11c421231c6"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "860b51694e6e98087c4416f500a909d2ce4777874c13e88ee53412c34d52f79d"
 updated: "2026-12-28"
 ---
 
@@ -57,7 +57,7 @@ Também até 1 MW. O operador de rede e o gestor global do sistema verificam se 
 
 ## Bateria com painéis {#com-paineis}
 
-- **No portal da DGEG**, o registo faz-se em "Nova MCP", a comunicação prévia até 30 kW, ou em "Nova UPAC", o registo acima disso. Com bateria, a lei aponta para o registo prévio: se não encontrares essa opção, pergunta à DGEG.
+- **No portal da DGEG**, o registo faz-se em "Nova MCP", a comunicação prévia até 30 kW, ou em "Nova UPAC", o registo acima disso. As instruções da DGEG não falam de baterias, e não vimos o portal por dentro: pergunta que opção escolher. Se a plataforma não estiver disponível, o pedido segue por via eletrónica, pelos meios indicados no site da DGEG, com a opção "armazenamento" (Despacho n.º 12991-A/2026, art. 8.º, n.º 2).
 - **Os kW da bateria contam** e podem fazer subir o escalão, por exemplo de comunicação prévia para registo.
 - **Já tens título?** Juntar uma bateria sem aumentar o que podes injetar chama-se hibridização. Dispensa novo título de reserva de capacidade e averba-se ao que já existe, a pedido (art. 18.º, n.º 3, al. b); Despacho n.º 12991-A/2026, art. 2.º, n.º 3). Se a injeção aumentar, o acréscimo precisa de capacidade atribuída (art. 2.º, n.º 4, do despacho).
 - **Num condomínio**, há dois casos. Para uma instalação do prédio, maioria simples (art. 85.º, n.º 1; Código Civil, art. 1425.º). Para a de um só condómino, aviso de 60 dias e direito de oposição (art. 85.º, n.os 2 a 8). O detalhe está em [painéis no condomínio](/licenciamento-de-paineis/).

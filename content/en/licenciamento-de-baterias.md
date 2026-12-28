@@ -3,8 +3,8 @@ title: "Does a battery need a licence? It depends on the kW"
 description: "When registering with Portugal's DGEG is enough, when you need a licence, what solar panels change, environmental rules, the council, Madeira and the Azores."
 ask: "I have solar panels registered with DGEG in Portugal and want to add a battery with its own inverter. Which procedure applies, and what do I tell the council?"
 source: "licenciamento-de-baterias"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "88926ced424b5334fc9da3aebfae64b3a753afafe6c1b2c4ec61e11c421231c6"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "860b51694e6e98087c4416f500a909d2ce4777874c13e88ee53412c34d52f79d"
 updated: "2026-12-28"
 ---
 
@@ -57,7 +57,7 @@ That goes for up to 1 MW too. The grid operator and the system manager check whe
 
 ## A battery with solar panels {#com-paineis}
 
-- **On DGEG's portal**, you register under "Nova MCP", the prior notice for up to 30 kW, or "Nova UPAC", the registration above that. With a battery, the law points to prior registration: if you can't find that option, ask DGEG.
+- **On DGEG's portal**, you register under "Nova MCP", the prior notice for up to 30 kW, or "Nova UPAC", the registration above that. DGEG's instructions don't mention batteries, and we haven't seen the portal from the inside: ask which option to choose. If the platform is down, you apply electronically, by the means given on DGEG's website, with the option "armazenamento" (storage) (Despacho n.º 12991-A/2026, art. 8.º, n.º 2).
 - **The battery's kW count** and can push you up a band, for instance from prior notice to registration.
 - **Already have a permit?** Adding a battery without raising what you can export is called hybridisation. It needs no new capacity reserve title and is added to the existing permit, on request (art. 18.º, n.º 3, al. b); Despacho n.º 12991-A/2026, art. 2.º, n.º 3). If exports go up, the extra needs capacity to be allocated (art. 2.º, n.º 4, of the order).
 - **In a condominium**, there are two cases. For a system belonging to the building, a simple majority (art. 85.º, n.º 1; Código Civil, art. 1425.º). For one owner's system, 60 days' notice and a right to object (art. 85.º, n.os 2 a 8). The detail is in [solar panels in a condominium](/licenciamento-de-paineis/).

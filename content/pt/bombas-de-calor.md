@@ -3,8 +3,8 @@ title: "Bomba de calor: como escolher, e o que exigir no orçamento"
 description: "Que tipo e que potência, como ler a etiqueta, gases que saem do mercado, ruído, condomínio, legionela, quem pode instalar e nove pontos para o orçamento."
 ask: "Tenho radiadores antigos e um orçamento para uma bomba de calor ar-água. Como sei se a potência está certa e se os radiadores servem?"
 source: "bombas-de-calor"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "7f52454c58c755050889652242cc67edd4f25aa2ba172b3b68c5e37b1125f9e0"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "a1cb8ce80f5995cb3d892226f55e9f6ca3ecff5c3cdc471d821aeaa217a76a23"
 updated: "2026-12-28"
 ---
 
@@ -229,13 +229,16 @@ Quanto a apoios, nenhum destes dois aceita hoje novos candidatos:
 
 ### Quando é obrigatório procurar fugas {#fugas}
 
-Para os gases do anexo I do regulamento, como o R32 e o R410A, a partir de 5 toneladas de CO2 equivalente (Regulamento 2024/573, art. 5.º, n.os 1 e 6). Se a máquina usa outro gás fluorado, pergunta ao técnico que limite se aplica. São cerca de 7,4 kg de R32 ou 2,4 kg de R410A, pela nossa conta.
+Depende do gás, e há dois limiares (Regulamento 2024/573, art. 5.º, n.os 1 e 6):
 
-| Gás na máquina | Intervalo máximo, em meses |
-|---|---|
-| De 5 a menos de 50 toneladas | 12 |
-| De 50 a menos de 500 toneladas | 6 |
-| 500 toneladas ou mais | 3 |
+- **R32, R410A e os outros gases do anexo I:** a partir de 5 toneladas de CO2 equivalente. São cerca de 7,4 kg de R32 ou 2,4 kg de R410A, pela nossa conta.
+- **Gases do anexo II, secção 1**, os HFO, como o R1234yf: a partir de 1 kg, seja qual for o equivalente de CO2.
+
+| Gases do anexo I | Gases do anexo II, secção 1 | Intervalo máximo, em meses |
+|---|---|---|
+| De 5 a menos de 50 toneladas | De 1 a menos de 10 kg | 12 |
+| De 50 a menos de 500 toneladas | De 10 a menos de 100 kg | 6 |
+| 500 toneladas ou mais | 100 kg ou mais | 3 |
 
 Com um sistema de deteção de fugas, o intervalo passa para o dobro.
 

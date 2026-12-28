@@ -3,8 +3,8 @@ title: "Heat pumps: how to choose, and what to ask for in a quote"
 description: "Which type and size, how to read the label, gases leaving the market, noise, condominium rules, legionella, who can install, and nine points for your quote."
 ask: "I have old radiators in Portugal and a quote for an air-to-water heat pump. How do I know if the size is right and the radiators will do?"
 source: "bombas-de-calor"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "7f52454c58c755050889652242cc67edd4f25aa2ba172b3b68c5e37b1125f9e0"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "a1cb8ce80f5995cb3d892226f55e9f6ca3ecff5c3cdc471d821aeaa217a76a23"
 updated: "2026-12-28"
 ---
 
@@ -229,13 +229,16 @@ As for grants, neither of these is taking new applicants today:
 
 ### When leak checks are mandatory {#fugas}
 
-For gases in annex I of the regulation, such as R32 and R410A, from 5 tonnes of CO2 equivalent (Regulation 2024/573, art. 5.º, n.os 1 e 6). If the machine uses another fluorinated gas, ask the technician which limit applies. That's about 7.4 kg of R32 or 2.4 kg of R410A, by our sums.
+It depends on the gas, and there are two thresholds (Regulation 2024/573, art. 5.º, n.os 1 e 6):
 
-| Gas in the machine | Longest interval, in months |
-|---|---|
-| From 5 to under 50 tonnes | 12 |
-| From 50 to under 500 tonnes | 6 |
-| 500 tonnes or more | 3 |
+- **R32, R410A and the other annex I gases:** from 5 tonnes of CO2 equivalent. That's about 7.4 kg of R32 or 2.4 kg of R410A, by our sums.
+- **Gases in annex II, section 1**, the HFOs, such as R1234yf: from 1 kg, whatever the CO2 equivalent.
+
+| Annex I gases | Annex II, section 1 gases | Longest interval, in months |
+|---|---|---|
+| From 5 to under 50 tonnes | From 1 to under 10 kg | 12 |
+| From 50 to under 500 tonnes | From 10 to under 100 kg | 6 |
+| 500 tonnes or more | 100 kg or more | 3 |
 
 With a leak detection system, the interval doubles.
 

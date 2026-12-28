@@ -3,8 +3,8 @@ title: "Carregadores rápidos sem reforçar a rede: a bateria chega?"
 description: "Quando uma bateria evita um ramal novo num posto de carregamento, integrada ou separada, o que a lei permite, como se liga e licencia, e o que ela não faz."
 ask: "Quero instalar carregadores rápidos num local com pouca potência de rede. Uma bateria evita o reforço, e que licenças preciso?"
 source: "bateria-em-postos"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "e339276c50d20c879a54360b11607d98c94a3fe852c395df8da59ca7fb8b9216"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "44d2783b52ef421ebcf95bf1f2d1caf990f70a30ab42381b9ac851e848a9701c"
 updated: "2026-12-28"
 ---
 
@@ -58,7 +58,7 @@ Um conjunto de carregadores rápidos tem picos muito acima da média. Se a rede 
 
 ## O que a lei diz {#o-que-diz-a-lei}
 
-**O regulamento europeu (AFIR) não pede bateria.** Também não liga a potência dos carregadores à capacidade de ligação nem fixa um mínimo de bateria, segundo a Comissão Europeia. O que exige são duas coisas. Os pontos públicos têm de estar ligados digitalmente. E os construídos após 13-04-2024, ou renovados após 14-10-2024, têm de permitir carregamento inteligente. Vê [o que mais o AFIR pede](https://ocarroeletrico.com/afir/).
+**O regulamento europeu (AFIR) não pede bateria.** Também não liga a potência dos carregadores à capacidade de ligação nem fixa um mínimo de bateria, segundo a Comissão Europeia. O que exige são duas coisas. Todos os pontos públicos, também os antigos, têm de ter ligação digital desde 14-10-2024 (art. 5.º, n.º 7). E os instalados após 13-04-2024, ou renovados após 14-10-2024, têm de permitir carregamento inteligente (n.º 8). Vê [o que mais o AFIR pede](https://ocarroeletrico.com/afir/).
 
 **Em Portugal, o operador do posto tem direitos claros** (DL 93/2025):
 
@@ -110,7 +110,7 @@ Há quatro modelos: a bateria é do operador do posto; é de um terceiro, com pa
 
 ## Mitos e enganos
 
-- **"O AFIR obriga a ter bateria."** Não. Exige carregamento inteligente e ligação digital.
+- **"O AFIR obriga a ter bateria."** Não. Exige ligação digital em todos os pontos públicos, e carregamento inteligente nos novos e nos renovados.
 - **"Com bateria, já não preciso de ligação."** Num posto ligado à rede, precisas de ligação, contador e contrato. Só um sistema isolado, com produção própria e inversor adequado, carrega sem rede. Uma bateria sozinha não é fonte de energia.
 - **"A bateria mantém sempre a potência máxima."** Só enquanto tiver energia. Depois, o carro carrega à velocidade da ligação.
 - **"A bateria do posto é uma UPS."** Só se o projeto o prever.

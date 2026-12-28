@@ -3,12 +3,12 @@ title: "Natural gas: what it costs, and the regulated tariff's end"
 description: "The gas year, consumption bands, the regulated tariff that ends in late 2027, access tariffs and the social tariff for natural gas in mainland Portugal."
 ask: "I'm on the regulated natural gas tariff in Portugal. How long can I keep it, and which consumption band am I in?"
 source: "tarifas-de-gas"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "376a6e3bdc445b0dc08c9ef17786b0d232dea20a19ec6e8fbd3b0b8f440b6789"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "76f7c77321977b0f368c65bbaedfd7b164fe2dd5b6c826c7b000efb0348a8d70"
 updated: "2026-12-28"
 ---
 
-Portugal's regulated natural gas tariff has an end date: 31 December 2027. Until then it's only open to those using up to 10,000 m³ a year. After that date, your contract has to be on the open market.
+Portugal's regulated natural gas tariff has an end date: 31 December 2027. Until then it's only open to those using up to 10,000 m³ a year. After that date, the open market is the rule. The exception is anyone on the social tariff, who can stay put.
 
 :::essencial
 - **The gas year starts in October.** It runs from 1 October to 30 September, and ERSE, the energy regulator, can adjust the energy price every three months.
@@ -22,7 +22,11 @@ Everything here is about natural gas on the mainland. ERSE's directive sets no p
 
 The regulated tariff is applied by the supplier of last resort and only exists for consumption up to 10,000 m³ a year. Above that, it's already gone.
 
-The end on 31 December 2027 comes from Portaria n.º 121-B/2025/1, cited by ERSE. If the law changes the deadline, the law wins. If you have the social tariff, ask ERSE what changes for you on that date.
+The end on 31 December 2027 comes from Portaria n.º 121-B/2025/1. If the law changes the deadline, the law wins.
+
+**On the social tariff? You don't have to move.** The law calls you an economically vulnerable customer, and you keep the right to be served by the supplier of last resort after that date. You can also choose the open market (DL 62/2020, art. 61.º, n.º 3; DL 74/2012, arts. 2.º, n.º 3, and 5.º, n.º 1).
+
+**Nobody goes without gas for lack of a supplier.** The supplier of last resort also serves people whose own supplier has been barred from trading, and places with no offers on the open market (DL 62/2020, art. 61.º, n.º 4).
 
 You needn't wait until the last day. Compare offers on [ERSE's price simulator](https://simuladorprecos.erse.pt/).
 
@@ -75,5 +79,6 @@ There's a [social tariff for electricity](/tarifas-de-eletricidade/#tarifa-socia
 
 - **"Gas prices change in January, like electricity."** The gas year starts on 1 October. January may bring an update to the energy price, as can happen every three months.
 - **"I can stay on the regulated tariff for ever."** It ends on 31 December 2027, unless the law moves the deadline.
+- **"In 2028 we all have to move to the open market."** Anyone on the social tariff can stay with the supplier of last resort.
 - **"The access tariff comes on top of the gas price."** It's already included.
 - **"These prices apply to bottled gas too."** No. Butane and propane aren't tariffs regulated by ERSE in this directive.

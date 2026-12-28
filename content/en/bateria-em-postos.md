@@ -3,8 +3,8 @@ title: "Rapid chargers without a grid upgrade: will a battery do?"
 description: "When a battery spares a charging site a new grid connection, built in or separate, what Portuguese law allows, how to connect and license it, and its limits."
 ask: "I want to install rapid chargers in Portugal at a site with little grid power. Does a battery avoid the upgrade, and which permits do I need?"
 source: "bateria-em-postos"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "e339276c50d20c879a54360b11607d98c94a3fe852c395df8da59ca7fb8b9216"
+sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
+sourceSha: "44d2783b52ef421ebcf95bf1f2d1caf990f70a30ab42381b9ac851e848a9701c"
 updated: "2026-12-28"
 ---
 
@@ -58,7 +58,7 @@ A group of rapid chargers has peaks far above its average. If the grid can't cop
 
 ## What the law says {#o-que-diz-a-lei}
 
-**The European regulation (AFIR) doesn't ask for a battery.** Nor does it tie the chargers' power to the connection capacity or set a minimum battery, according to the European Commission. It requires two things. Public points must be digitally connected. And those built after 13 April 2024, or renovated after 14 October 2024, must be capable of smart charging. See [what else AFIR asks for](https://ocarroeletrico.com/en/afir/).
+**The European regulation (AFIR) doesn't ask for a battery.** Nor does it tie the chargers' power to the connection capacity or set a minimum battery, according to the European Commission. It requires two things. Every public point, old ones included, has had to be digitally connected since 14 October 2024 (art. 5.º, n.º 7). And those installed after 13 April 2024, or renovated after 14 October 2024, must be capable of smart charging (n.º 8). See [what else AFIR asks for](https://ocarroeletrico.com/en/afir/).
 
 **In Portugal, the charge point operator has clear rights** (DL 93/2025):
 
@@ -110,7 +110,7 @@ There are four models: the charge point operator owns it; a third party owns it 
 
 ## Myths and mistakes {#mitos-e-enganos}
 
-- **"AFIR makes you have a battery."** No. It requires smart charging and a digital connection.
+- **"AFIR makes you have a battery."** No. It requires a digital connection at every public point, and smart charging at new and renovated ones.
 - **"With a battery, I no longer need a connection."** At a grid-connected site you need a connection, a meter and a contract. Only an isolated system, with its own generation and a suitable inverter, charges without the grid. A battery alone isn't a source of energy.
 - **"The battery always keeps up full power."** Only while it has energy. After that, the car charges at the speed of the connection.
 - **"The site's battery is a UPS."** Only if the design provides for it.
