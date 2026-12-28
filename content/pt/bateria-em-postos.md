@@ -58,7 +58,7 @@ Um conjunto de carregadores rápidos tem picos muito acima da média. Se a rede 
 
 ## O que a lei diz {#o-que-diz-a-lei}
 
-**O regulamento europeu (AFIR) não pede bateria.** Também não liga a potência dos carregadores à capacidade de ligação nem fixa um mínimo de bateria, segundo a Comissão Europeia. O que exige são postos ligados digitalmente e carregamento inteligente, nos pontos públicos construídos após 13-04-2024 ou renovados após 14-10-2024. Vê [o que mais o AFIR pede](https://ocarroeletrico.com/afir/).
+**O regulamento europeu (AFIR) não pede bateria.** Também não liga a potência dos carregadores à capacidade de ligação nem fixa um mínimo de bateria, segundo a Comissão Europeia. O que exige são duas coisas. Os pontos públicos têm de estar ligados digitalmente. E os construídos após 13-04-2024, ou renovados após 14-10-2024, têm de permitir carregamento inteligente. Vê [o que mais o AFIR pede](https://ocarroeletrico.com/afir/).
 
 **Em Portugal, o operador do posto tem direitos claros** (DL 93/2025):
 

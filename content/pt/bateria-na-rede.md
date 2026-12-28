@@ -47,7 +47,7 @@ Tem muito mais solar, mais bombagem, uma meta muito maior e um mecanismo de capa
 
 ## Os leilões de 2026 {#leiloes}
 
-Uma bateria autónoma acima de 1 MW precisa de um TRC antes da licença de produção (DL 15/2022, art. 18.º). Consegue-se por acesso geral, por acordo com o operador ou por concurso. Os pedidos novos por acesso geral estão [suspensos](/licenciamento-de-renovaveis/), e falta confirmar se isso abrange as baterias: pede resposta escrita à DGEG antes de investir. Juntar bateria a uma central que já tem título está [dispensado](/licenciamento-de-baterias/#com-paineis).
+Uma bateria autónoma acima de 1 MW precisa de um TRC antes da licença de produção (DL 15/2022, art. 18.º). Consegue-se por acesso geral, por acordo com o operador ou por concurso. Os pedidos novos por acesso geral estão [suspensos](/licenciamento-de-renovaveis/), e falta confirmar se isso abrange as baterias: pede resposta escrita à DGEG antes de investir. Juntar bateria a uma central que já tem título está [dispensado](/licenciamento-de-baterias/#com-paineis), se não aumentar o que ela pode injetar.
 
 Em outubro de 2026 abriram os primeiros concursos, um para baterias autónomas e outro para renováveis com bateria (Despachos n.º 12924-C/2026 e 12924-B/2026).
 

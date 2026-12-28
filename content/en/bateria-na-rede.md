@@ -47,7 +47,7 @@ It has far more solar, more pumped hydro, a much bigger target and a capacity me
 
 ## The 2026 auctions {#leiloes}
 
-A standalone battery above 1 MW needs a TRC before the production licence (DL 15/2022, art. 18.º). You get one through general access, by agreement with the operator or by tender. New applications through general access are [suspended](/licenciamento-de-renovaveis/), and it's still to be confirmed whether that covers batteries: get a written answer from DGEG before you invest. Adding a battery to a plant that already has its title is [exempt](/licenciamento-de-baterias/#com-paineis).
+A standalone battery above 1 MW needs a TRC before the production licence (DL 15/2022, art. 18.º). You get one through general access, by agreement with the operator or by tender. New applications through general access are [suspended](/licenciamento-de-renovaveis/), and it's still to be confirmed whether that covers batteries: get a written answer from DGEG before you invest. Adding a battery to a plant that already has its title is [exempt](/licenciamento-de-baterias/#com-paineis), if it doesn't raise what the plant can export.
 
 In October 2026 the first tenders opened, one for standalone batteries and another for renewables with a battery (Despachos n.º 12924-C/2026 and 12924-B/2026).
 

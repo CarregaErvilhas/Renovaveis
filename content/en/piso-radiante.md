@@ -100,7 +100,7 @@ The guidance is from the NHBC Foundation (UK, 2016). Adding up the resistances, 
 
 ## Screed and first heating {#primeiro-aquecimento}
 
-1. **A pressure test before covering**, with a record, and the circuit kept under pressure while the screed is poured. EN 1264-4 asks for twice the working pressure and at least 6 bar, according to the NHBC Foundation.
+1. **A pressure test before covering**, with a record, and the circuit kept under pressure while the screed is poured. EN 1264-4 asks for twice the working pressure and at least 6 bar, according to the NHBC Foundation. We haven't read the standard's 2021 edition: check the figure in the system's manual.
 2. **Photos and a measured plan of the pipes**, before the screed. That's what stops you drilling through a pipe ten years from now.
 3. **Wait.** German protocols start the first heating on day 21 for cement screed and day 7 for calcium sulphate. It's 3 days with water at 25 °C, then 4 days at the system's maximum temperature, never above 55 °C. If the screed's manufacturer says otherwise, the manufacturer wins.
 4. **Measure the moisture** before gluing the covering. That first heating tests the system, it doesn't guarantee the screed has dried. The protocols then provide for another, controlled one to dry it. The NHBC Foundation advises against using the floor for that.

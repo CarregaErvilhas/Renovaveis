@@ -59,6 +59,7 @@ It differs between working days, Saturdays and Sundays. Available at every volta
 
 - **On two or three periods**, the cheap rate (vazio) covers both off-peak and super off-peak.
 - **The "fora de vazio" rate on two periods** covers both peak and mid-peak.
+- **On the open market**, the price is whatever your contract says. Check with your supplier which hours it uses to bill your energy.
 - **MT, AT and MAT** also have a weekly cycle by season, with hours that depend on the grid area. They're in the directive.
 
 :::aviso

@@ -58,7 +58,7 @@ A group of rapid chargers has peaks far above its average. If the grid can't cop
 
 ## What the law says {#o-que-diz-a-lei}
 
-**The European regulation (AFIR) doesn't ask for a battery.** Nor does it tie the chargers' power to the connection capacity or set a minimum battery, according to the European Commission. What it requires is digitally connected points and smart charging, at public points built after 13 April 2024 or renovated after 14 October 2024. See [what else AFIR asks for](https://ocarroeletrico.com/en/afir/).
+**The European regulation (AFIR) doesn't ask for a battery.** Nor does it tie the chargers' power to the connection capacity or set a minimum battery, according to the European Commission. It requires two things. Public points must be digitally connected. And those built after 13 April 2024, or renovated after 14 October 2024, must be capable of smart charging. See [what else AFIR asks for](https://ocarroeletrico.com/en/afir/).
 
 **In Portugal, the charge point operator has clear rights** (DL 93/2025):
 

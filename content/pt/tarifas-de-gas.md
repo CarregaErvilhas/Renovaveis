@@ -22,7 +22,7 @@ Tudo o que se segue é sobre gás natural no continente. A diretiva da ERSE não
 
 A tarifa regulada é aplicada pelo comercializador de último recurso e só existe para consumos até 10 000 m³ por ano. Acima disso, já está extinta.
 
-O fim a 31 de dezembro de 2027 vem da Portaria n.º 121-B/2025/1, citada pela ERSE. Se a lei mudar o prazo, vale a lei.
+O fim a 31 de dezembro de 2027 vem da Portaria n.º 121-B/2025/1, citada pela ERSE. Se a lei mudar o prazo, vale a lei. Se tens tarifa social, pergunta à ERSE o que muda para ti nessa data.
 
 Não precisas de esperar pelo último dia. Compara ofertas no [simulador de preços da ERSE](https://simuladorprecos.erse.pt/).
 

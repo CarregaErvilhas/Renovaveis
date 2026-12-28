@@ -22,7 +22,7 @@ Everything here is about natural gas on the mainland. ERSE's directive sets no p
 
 The regulated tariff is applied by the supplier of last resort and only exists for consumption up to 10,000 m³ a year. Above that, it's already gone.
 
-The end on 31 December 2027 comes from Portaria n.º 121-B/2025/1, cited by ERSE. If the law changes the deadline, the law wins.
+The end on 31 December 2027 comes from Portaria n.º 121-B/2025/1, cited by ERSE. If the law changes the deadline, the law wins. If you have the social tariff, ask ERSE what changes for you on that date.
 
 You needn't wait until the last day. Compare offers on [ERSE's price simulator](https://simuladorprecos.erse.pt/).
 

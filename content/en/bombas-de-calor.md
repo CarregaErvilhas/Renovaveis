@@ -46,7 +46,7 @@ The effect on efficiency is smaller than people say. In a sample of 282 pumps, h
 
 You don't have to switch to underfloor heating. In the German project, well-sized radiators ran at temperatures similar to those of floors.
 
-**Run this test before you buy** (the method is ours). On a cold day, set the boiler to 50 to 55 °C and open every valve, all day long. If the house warms up, the radiators will do. If one room falls short, change that radiator, not all of them.
+**Run this test before you buy** (the method is ours). On a cold day, set the boiler to 50 to 55 °C and open every valve, all day long. If the house warms up, that's a good sign. If one room falls short, change that radiator, not all of them. It's a hint: on a colder day they may not be enough, so it doesn't replace the designer's room-by-room calculation.
 
 The sums for the energy certificate assume 35 °C for radiant surfaces, 45 °C for fan coils and 65 °C for conventional radiators. That's a convention for calculating, not a limit.
 
@@ -229,7 +229,7 @@ As for grants, neither of these is taking new applicants today:
 
 ### When leak checks are mandatory {#fugas}
 
-From 5 tonnes of CO2 equivalent of fluorinated gas (Regulation 2024/573, art. 5.º, n.os 1 e 6). That's about 7.4 kg of R32 or 2.4 kg of R410A, by our sums.
+For gases in annex I of the regulation, such as R32 and R410A, from 5 tonnes of CO2 equivalent (Regulation 2024/573, art. 5.º, n.os 1 e 6). If the machine uses another fluorinated gas, ask the technician which limit applies. That's about 7.4 kg of R32 or 2.4 kg of R410A, by our sums.
 
 | Gas in the machine | Longest interval, in months |
 |---|---|

@@ -59,6 +59,7 @@ Muda entre dias úteis, sábados e domingos. Existe em todos os níveis de tens�
 
 - **Na bi-horária e na tri-horária**, o vazio junta o vazio normal e o super vazio.
 - **O "fora de vazio" da bi-horária** junta a ponta e as cheias.
+- **No mercado livre**, o preço é o do contrato. Confirma com o comercializador que horas usa para te cobrar a energia.
 - **MT, AT e MAT** têm também um ciclo semanal por épocas, com horas que dependem da área de rede. Estão na diretiva.
 
 :::aviso

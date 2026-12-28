@@ -100,7 +100,7 @@ As indicações são da NHBC Foundation (Reino Unido, 2016). São nossas a da so
 
 ## Betonilha e primeiro aquecimento {#primeiro-aquecimento}
 
-1. **Ensaio de pressão antes de tapar**, com registo, e o circuito em pressão durante a betonagem. A EN 1264-4 pede o dobro da pressão de serviço e pelo menos 6 bar, segundo a NHBC Foundation.
+1. **Ensaio de pressão antes de tapar**, com registo, e o circuito em pressão durante a betonagem. A EN 1264-4 pede o dobro da pressão de serviço e pelo menos 6 bar, segundo a NHBC Foundation. Não lemos a edição de 2021 da norma: confirma o valor no manual do sistema.
 2. **Fotografias e planta dos tubos com medidas**, antes da betonilha. É o que evita furar um tubo daqui a dez anos.
 3. **Esperar.** Protocolos alemães começam o primeiro aquecimento ao 21.º dia na betonilha de cimento e ao 7.º na de sulfato de cálcio. São 3 dias com água a 25 °C e depois 4 dias à temperatura máxima da instalação, sem passar de 55 °C. Se o fabricante da betonilha mandar outra coisa, manda ele.
 4. **Medir a humidade** antes de colar o revestimento. Aquele aquecimento testa a instalação, não garante que a betonilha secou. Os protocolos preveem depois outro, controlado, para secar. A NHBC Foundation desaconselha usar o piso para isso.

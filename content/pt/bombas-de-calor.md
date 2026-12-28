@@ -46,7 +46,7 @@ No rendimento, o efeito é menor do que se diz. Numa amostra de 282 bombas, meta
 
 Não é preciso mudar para piso radiante. No projeto alemão, radiadores bem dimensionados trabalharam a temperaturas parecidas com as do piso.
 
-**Faz o teste antes de comprar** (o método é nosso). Num dia frio, põe a caldeira a 50 a 55 °C e abre todas as válvulas, o dia inteiro. Se a casa aquece, os radiadores servem. Se falha uma divisão, troca esse radiador, não todos.
+**Faz o teste antes de comprar** (o método é nosso). Num dia frio, põe a caldeira a 50 a 55 °C e abre todas as válvulas, o dia inteiro. Se a casa aquece, é bom sinal. Se falha uma divisão, troca esse radiador, não todos. É um indício: num dia mais frio pode não chegar, por isso não substitui o cálculo do projetista, divisão a divisão.
 
 Para os cálculos do certificado energético assumem-se 35 °C em superfícies radiantes, 45 °C em ventiloconvetores e 65 °C em radiadores convencionais. É uma convenção de cálculo, não um limite.
 
@@ -229,7 +229,7 @@ Quanto a apoios, nenhum destes dois aceita hoje novos candidatos:
 
 ### Quando é obrigatório procurar fugas {#fugas}
 
-A partir de 5 toneladas de CO2 equivalente de gás fluorado (Regulamento 2024/573, art. 5.º, n.os 1 e 6). São cerca de 7,4 kg de R32 ou 2,4 kg de R410A, pela nossa conta.
+Para os gases do anexo I do regulamento, como o R32 e o R410A, a partir de 5 toneladas de CO2 equivalente (Regulamento 2024/573, art. 5.º, n.os 1 e 6). Se a máquina usa outro gás fluorado, pergunta ao técnico que limite se aplica. São cerca de 7,4 kg de R32 ou 2,4 kg de R410A, pela nossa conta.
 
 | Gás na máquina | Intervalo máximo, em meses |
 |---|---|
