@@ -32,6 +32,7 @@ Lê antes de escrever:
 - Quando a skill diz "ver a skill `x`" ou "está em `x`", faz uma ligação: `[o que vais encontrar lá](/x/)`. O texto da ligação diz o que há do outro lado, nunca "clica aqui" nem o nome da pasta.
 - Páginas que existem: as skills publicadas (`GROUPS` em `scripts/core.py`). Uma ligação para outra falha o build.
 - Tema de carros elétricos ou de carregamento: liga à página d'O Carro Elétrico, `https://ocarroeletrico.com/<skill>/` (em inglês, `https://ocarroeletrico.com/en/<skill>/`), se ela existir lá.
+- A skill `incentivos` divide-se pelos dois sites: aqui fica só a energia (casa, empresa, agricultura, IVA, IRS e IMI); carros, postos, IUC, ISV e estacionamento ficam na página d'O Carro Elétrico, com uma ligação.
 - Tema que não tem página em lado nenhum: diz o essencial numa frase, sem ligação.
 - Para uma secção de outra página: `/x/#id-do-intertitulo` (o id é o intertítulo em minúsculas, sem acentos, com hífens).
 - Em inglês escreves as mesmas ligações (`/x/`): o build põe o `/en`.
