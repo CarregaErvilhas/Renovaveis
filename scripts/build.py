@@ -492,7 +492,8 @@ class Site:
       <span class="eyebrow">{S("strip.eyebrow")}</span>
       <h2>{S("strip.title")}</h2>
       <p class="lead">{S("strip.lead")}</p>
-      <div class="ctas"><a class="btn btn-go" href="{self.install_href(lang)}">{S("strip.cta")}</a></div>
+      <div class="ctas"><a class="btn btn-go" href="{self.install_href(lang)}">{S("strip.cta")}</a><a class="btn btn-line" href="{core.OHMIGO_URL[lang]}" target="_blank" rel="noopener">{S("strip.ohmigo")}<span class="sr-only"> ({esc(S("art.ext"))})</span></a></div>
+      <p class="way-note">{S("strip.ohmigo.note")}</p>
     </div>
     <div>
       <p class="way-for">{S("strip.claude")}</p>
@@ -585,6 +586,13 @@ class Site:
         <p>{S("inst.cli.one")}</p>
         {self.command(lang, "one")}
         <p class="way-note">{S("inst.cli.note")}</p>
+      </section>
+      <section class="way way-wide" id="ohmigo">
+        <p class="way-for">{S("inst.ohmigo.for")}</p>
+        <h2>{S("inst.ohmigo.t")}</h2>
+        <p>{S("inst.ohmigo.p")}</p>
+        <div class="ctas"><a class="btn btn-sm btn-go" href="{core.OHMIGO_URL[lang]}#instalar" target="_blank" rel="noopener">{S("inst.ohmigo.cta")}{ext}</a></div>
+        <p class="way-note">{S("inst.ohmigo.note")}</p>
       </section>
       <section class="way way-wide" id="chatgpt">
         <p class="way-for">{S("inst.gpt.for")}</p>

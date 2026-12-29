@@ -11,6 +11,7 @@ As instruções completas estão em https://renovaveis.net/instalar/. Em resumo:
 - **Claude Code, pelo repositório, com todos os temas:** `/plugin marketplace add CarregaErvilhas/voltaria` e `/plugin install voltaria@voltaria`.
 - **Claude, pelo diretório (versão mais pequena, sem todos os temas deste site):** [abre o plugin Voltaria](https://claude.ai/customize/plugins/id/b5ae0f0c-81d0-4792-9bc0-393ac59b067f%40anthropic-plugin-directory?via=directory) e adiciona-o à tua conta.
 - **Outros agentes:** `npx skills add CarregaErvilhas/voltaria`.
+- **ChatGPT, Claude e Grok, sem ficheiros:** o [ohmigo](https://ohmigo.renovaveis.net/), um servidor MCP do mesmo grupo, com os mesmos temas.
 
 ## Construir o site
 
