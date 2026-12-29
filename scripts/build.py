@@ -41,7 +41,7 @@ EXTRA_SLUGS = {
     "instalar": {"pt": "instalar", "en": "install"},
 }
 PRIVACY_DATE = "2026-12-27"
-INSTALL_DATE = "2026-12-27"
+INSTALL_DATE = "2026-12-29"
 GRUPO_DATE = "2026-12-27"
 VOLTARIA_REPO = "CarregaErvilhas/voltaria"
 # The commands /instalar/ shows, by id. One place, so the page and its copy buttons can't differ.
@@ -561,14 +561,7 @@ class Site:
   </header>
   <div class="install-body">
     <div class="ways">
-      <section class="way way-main" id="claude">
-        <p class="way-for">{S("inst.dir.for")}</p>
-        <h2>{S("inst.dir.t")}</h2>
-        {steps("inst.dir.s1", "inst.dir.s2", "inst.dir.s3")}
-        <div class="ctas"><a class="btn btn-sm btn-go" href="{PLUGIN_URL}" target="_blank" rel="noopener">{S("inst.dir.cta")}{ext}</a></div>
-        <p class="way-note">{S("inst.dir.note")}</p>
-      </section>
-      <section class="way" id="repositorio">
+      <section class="way way-main" id="repositorio">
         <p class="way-for">{S("inst.repo.for")}</p>
         <h2>{S("inst.repo.t")}</h2>
         <p>{S("inst.repo.app")}</p>
@@ -576,6 +569,13 @@ class Site:
         {self.command(lang, "marketplace")}
         {self.command(lang, "plugin")}
         <p class="way-note">{S("inst.repo.note")}</p>
+      </section>
+      <section class="way" id="claude">
+        <p class="way-for">{S("inst.dir.for")}</p>
+        <h2>{S("inst.dir.t")}</h2>
+        {steps("inst.dir.s1", "inst.dir.s2", "inst.dir.s3")}
+        <div class="ctas"><a class="btn btn-sm btn-line" href="{PLUGIN_URL}" target="_blank" rel="noopener">{S("inst.dir.cta")}{ext}</a></div>
+        <p class="way-note">{S("inst.dir.note")}</p>
       </section>
       <section class="way" id="outros-agentes">
         <p class="way-for">{S("inst.cli.for")}</p>

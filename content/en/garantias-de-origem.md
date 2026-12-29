@@ -3,9 +3,9 @@ title: "Green power on your bill: what the guarantee proves"
 description: "What a guarantee of origin is, how to check a 100% renewable tariff in Portugal, whether your home can ask for one, and what the auctions raise."
 ask: "My Portuguese supplier says my electricity is 100% renewable. How do I check that on the bill?"
 source: "garantias-de-origem"
-sourceCommit: "aa1080cdc22ca2846b533a04831b4f816621cdce"
-sourceSha: "49a04f706356098aa9b01c050d111d4566bb6031cca5320198bb127dcf4b9056"
-updated: "2026-12-27"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "ca8bce4b87ea2faeb5214bbb425d130195ab3319bfad4f57d8fc73f5679c1202"
+updated: "2026-12-29"
 ---
 
 When a tariff says "100% renewable", what stands behind it is a document: the guarantee of origin. It proves that 1 MWh was produced from renewable sources and that someone set it aside for you. It doesn't prove that this very electricity reached your home, or that it was made at the hour you used it.

@@ -3,9 +3,9 @@ title: "Electricity tariffs: what you pay, and new hours in 2027"
 description: "Regulated tariff or open market, grid access tariffs, the social tariff and Portugal's new off-peak and peak hours for 2027, on the mainland and the islands."
 ask: "I'm on a two-period tariff in mainland Portugal. When does my meter switch to the new hours, and when will off-peak be?"
 source: "tarifas-de-eletricidade"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "6f943bdcf916a26a5f8c6a3d28307382e584ae6c9be234e482004093043a5421"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "c42d08df7650aacd0b3825c504087719ecaafc9d551b83b9a34388482219dcf9"
+updated: "2026-12-29"
 ---
 
 Cheap-rate hours change in mainland Portugal in 2027, but not on 1 January and not for everyone at once. For homes on a two-period or three-period tariff, the switch goes meter by meter, between July and December. Until yours changes, the old hours apply. In the Azores and Madeira, this change doesn't apply.

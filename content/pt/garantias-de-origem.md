@@ -3,9 +3,9 @@ title: "Energia verde na fatura: o que a garantia prova"
 description: "O que é uma garantia de origem, como confirmar uma tarifa 100 % renovável, se a tua casa a pode pedir e quanto rendem os leilões em Portugal."
 ask: "O meu comercializador diz que a energia é 100 % renovável. Como confirmo isso na fatura?"
 source: "garantias-de-origem"
-sourceCommit: "aa1080cdc22ca2846b533a04831b4f816621cdce"
-sourceSha: "49a04f706356098aa9b01c050d111d4566bb6031cca5320198bb127dcf4b9056"
-updated: "2026-12-27"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "ca8bce4b87ea2faeb5214bbb425d130195ab3319bfad4f57d8fc73f5679c1202"
+updated: "2026-12-29"
 ---
 
 Quando uma tarifa diz "100 % renovável", o que está por trás é um documento: a garantia de origem. Prova que 1 MWh foi produzido a partir de fontes renováveis e que alguém o reservou para ti. Não prova que foi essa eletricidade que te chegou a casa, nem à hora a que a gastaste.

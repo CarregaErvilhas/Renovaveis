@@ -3,9 +3,9 @@ title: "Tarifas de luz: o que pagas e as horas que mudam em 2027"
 description: "Tarifa regulada ou mercado livre, tarifas de acesso às redes, tarifa social e as novas horas de vazio, cheias e ponta de 2027, no continente e nas ilhas."
 ask: "Tenho tarifa bi-horária no continente. Quando é que o meu contador muda para as horas novas e a que horas passa a ser o vazio?"
 source: "tarifas-de-eletricidade"
-sourceCommit: "4a213b32bcca490468e06fd50c8697b8b4f2bafa"
-sourceSha: "6f943bdcf916a26a5f8c6a3d28307382e584ae6c9be234e482004093043a5421"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "c42d08df7650aacd0b3825c504087719ecaafc9d551b83b9a34388482219dcf9"
+updated: "2026-12-29"
 ---
 
 As horas baratas da eletricidade mudam em 2027 no continente, mas não a 1 de janeiro nem para todos ao mesmo tempo. Nas casas com tarifa bi ou tri-horária, a troca faz-se contador a contador, entre julho e dezembro. Até lá, valem as horas antigas. Nos Açores e na Madeira, esta mudança não se aplica.

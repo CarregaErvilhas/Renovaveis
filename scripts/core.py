@@ -30,8 +30,6 @@ SKIP = {
     # Electric cars and charging: ocarroeletrico.com has these pages. Link there (agent/SYSTEM.md, "Ligações").
     "afir", "afir-nap", "autonomia", "baterias", "carregamento-publico", "carregar-em-casa", "catalogo-ev", "empresas-e-frotas",
     "instalacao-eletrica", "regime-2010", "sub-cpe", "tarifas-de-acesso", "tecnologia-de-carregamento",
-    # Mostly grants for electric vehicles. The ones for renewables are {{factos}} in the page of their topic.
-    "incentivos",
 }
 
 # What this site publishes, by home page group, in order. Voltaria covers more than renewables and grows on its
@@ -40,7 +38,7 @@ SKIP = {
 GROUPS = [
     ("casa", ["paineis-solares", "instalar-paineis", "licenciamento-de-paineis", "bateria-em-casa", "eolica-em-casa"]),
     ("calor", ["aquecer-a-casa", "bombas-de-calor", "piso-radiante"]),
-    ("tarifas", ["tarifas-de-eletricidade", "tarifas-de-gas"]),
+    ("tarifas", ["incentivos", "tarifas-de-eletricidade", "tarifas-de-gas"]),
     ("partilha", ["autoconsumo-coletivo", "garantias-de-origem"]),
     ("agua", ["mini-hidrica", "geotermia", "bombagem-hidroeletrica"]),
     ("baterias", ["seguranca-de-baterias", "licenciamento-de-baterias", "bateria-na-empresa", "bateria-em-postos",
