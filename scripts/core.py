@@ -22,6 +22,8 @@ SITE_NAME = "Renováveis"
 SITE_ID = "renovaveis"
 SITE_URL = "https://renovaveis.net"
 VOLTARIA_URL = "https://github.com/CarregaErvilhas/voltaria"
+# ohmigo, the group's MCP server, on its page about energy at home.
+OHMIGO_URL = {"pt": "https://ohmigo.renovaveis.net/", "en": "https://ohmigo.renovaveis.net/en"}
 SITE_REPO_URL = "https://github.com/CarregaErvilhas/Renovaveis"
 LANGS = ("pt", "en")
 
