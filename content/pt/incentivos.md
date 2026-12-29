@@ -3,8 +3,8 @@ title: "Há apoio para painéis ou bomba de calor? O que está aberto"
 description: "Os apoios à energia em casa e na empresa: o que está aberto, o que fechou, o que só foi anunciado, e o IVA, o IRS e o IMI de painéis e bombas de calor."
 ask: "Quero trocar as janelas e pôr painéis solares em casa. Há algum apoio aberto no meu concelho e que IVA pago?"
 source: "incentivos"
-sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
-sourceSha: "5292cc7fad3ca80c75a663a9faaeb28e8772a34caf4e4c10a472917e17773ca8"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "e666630246aaed7c126ef48bdfca556f6d3ea4a454bd7f01a4f8413429e27da1"
 updated: "2026-12-29"
 ---
 

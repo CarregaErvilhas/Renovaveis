@@ -3,9 +3,9 @@ title: "Gás natural: quanto custa e quando acaba a tarifa regulada"
 description: "O ano do gás, os escalões de consumo, a tarifa regulada que termina no fim de 2027, as tarifas de acesso e a tarifa social do gás natural no continente."
 ask: "Estou na tarifa regulada do gás natural. Até quando a posso manter e em que escalão de consumo estou?"
 source: "tarifas-de-gas"
-sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
-sourceSha: "76f7c77321977b0f368c65bbaedfd7b164fe2dd5b6c826c7b000efb0348a8d70"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "419f7cf03d8abe0bf9196b0eeadc8061e31a77ea773e67eaaf6a331b5316c24a"
+updated: "2026-12-29"
 ---
 
 A tarifa regulada do gás natural tem fim marcado: 31 de dezembro de 2027. Até lá, só a pode ter quem gasta até 10 000 m³ por ano. Depois dessa data, a regra é o mercado livre. A exceção é quem tem tarifa social, que pode ficar onde está.

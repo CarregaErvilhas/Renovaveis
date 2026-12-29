@@ -3,8 +3,8 @@ title: "Grants for solar panels or a heat pump: what's open"
 description: "Energy grants for homes and businesses in Portugal: what's open, what has closed, what's only been announced, and VAT, IRS and IMI on panels and heat pumps."
 ask: "I want new windows and solar panels on my house in Portugal. Is any grant open where I live, and what VAT will I pay?"
 source: "incentivos"
-sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
-sourceSha: "5292cc7fad3ca80c75a663a9faaeb28e8772a34caf4e4c10a472917e17773ca8"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "e666630246aaed7c126ef48bdfca556f6d3ea4a454bd7f01a4f8413429e27da1"
 updated: "2026-12-29"
 ---
 

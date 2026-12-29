@@ -3,9 +3,9 @@ title: "Natural gas: what it costs, and the regulated tariff's end"
 description: "The gas year, consumption bands, the regulated tariff that ends in late 2027, access tariffs and the social tariff for natural gas in mainland Portugal."
 ask: "I'm on the regulated natural gas tariff in Portugal. How long can I keep it, and which consumption band am I in?"
 source: "tarifas-de-gas"
-sourceCommit: "943b0ff681c24dd03296bf59877230ebf5d7a72e"
-sourceSha: "76f7c77321977b0f368c65bbaedfd7b164fe2dd5b6c826c7b000efb0348a8d70"
-updated: "2026-12-28"
+sourceCommit: "1a187fd092109d5fea8e1ece606334108637f792"
+sourceSha: "419f7cf03d8abe0bf9196b0eeadc8061e31a77ea773e67eaaf6a331b5316c24a"
+updated: "2026-12-29"
 ---
 
 Portugal's regulated natural gas tariff has an end date: 31 December 2027. Until then it's only open to those using up to 10,000 m³ a year. After that date, the open market is the rule. The exception is anyone on the social tariff, who can stay put.
