@@ -13,7 +13,7 @@ For a household starting today, the short answer is a disappointing one: on 24 D
 :::essencial
 - **Did you already apply to Vale Eficiência?** Look at that first: a short deadline may be running, and missing it cancels everything.
 - **Ask your council.** Local grants don't show up on the national lists.
-- **Announced isn't open.** Until the call is published there are no rules, amounts or dates. Compare quotes at the price without a grant.
+- **Announced isn't open.** Until applications are, compare quotes at the price without a grant.
 :::
 
 ## What's open, and who it's for {#o-que-esta-aberto}
@@ -47,7 +47,7 @@ Self-consumption in central government buildings has its own call, open only to 
 For businesses, support comes mostly from Portugal 2030, the EU-funded programme, which we haven't gone through in full. What we confirmed on 24 December 2026:
 
 - **Algarve:** there's a [call for micro, small and medium-sized businesses in the region](https://algarve.portugal2030.pt/2026/10/08/algarve-2030-disponibiliza-e1-milhao-para-apoiar-a-transicao-climatica-e-energetica-das-empresas/), in two phases. Solar panels only qualify alongside energy efficiency measures.
-- **Rest of the mainland:** the national call on energy efficiency and decarbonisation (SITCE) closed on 29 May 2026 for ordinary applicants. The remaining phase is only for large companies under a contractual investment scheme.
+- **Rest of the mainland:** the national call on energy efficiency and decarbonisation (SITCE) has closed for ordinary applicants. The remaining phase is only for large companies under a contractual investment scheme.
 
 The others are on the [Portugal 2030 list of calls](https://portugal2030.pt/avisos/).
 
@@ -87,21 +87,9 @@ Don't wait for a grant with no date, and don't buy now counting on a future one 
 
 ## The schemes that have closed {#fechados}
 
-These still turn up in adverts and in chats with the neighbours. None takes new applicants.
+These still turn up in adverts and in chats with the neighbours. None takes new applicants. Each round follows the rules of its own call: they're here for people who applied at the time, and for comparing years.
 
-| Scheme | What it paid for |
-|---|---|
-| Edifícios Mais Sustentáveis | Solar panels, batteries with panels, heat pumps, solar water heating, windows and insulation |
-| Vale Eficiência | Windows, heat pumps, solar water heating and solar panels; the second phase also covered a battery. Only for vulnerable households on the mainland |
-| E-LAR | Swapping a gas hob, oven or water heater for an electric one |
-| Condomínios Residenciais | Thermal insulation of blocks of flats, nothing else |
-| Energy communities and collective self-consumption | Shared renewable generation, with or without a battery. Both calls are under [sharing energy with the neighbours](/autoconsumo-coletivo/#apoios) |
-
-The extra money Edifícios Mais Sustentáveis received later was only for applications already submitted.
-
-### What each round paid {#historico}
-
-Each round follows the rules of its own call. They're here for people who applied at the time, and for comparing years.
+The extra money that Edifícios Mais Sustentáveis, the scheme for greener buildings, received later was only for applications already submitted. The calls for energy communities and collective self-consumption, also closed, are under [grants for sharing energy](/autoconsumo-coletivo/#apoios).
 
 {{factos kind=apoio series=fundo-ambiental-edificios estado=fechado}}
 
@@ -153,8 +141,8 @@ This is the general rule, not tax advice. If you run a business or work for your
 
 The islands have their own grants, and we haven't been through them all.
 
-- **Azores:** SOLENERGE, for solar panels (Decreto Regulamentar Regional n.º 17/2022/A), closed on 28 February 2026. PROENERGIA has been suspended indefinitely since February 2026. Energy efficiency support under Açores 2030 has been announced, but we've read no call and don't know whether it includes panels. See the Azores energy portal, Portal da Energia dos Açores.
-- **Madeira:** +ENERGIA supports solar panels, batteries, solar water heating and heat pumps for hot water, for households, condominiums and small and medium-sized businesses. The call we read closed on 30 May 2025, and the extra money of August 2026 was only for applications already submitted (Portaria n.º 412/2026 da Região). We couldn't confirm whether another has opened. Ask the regional energy directorate, Direção Regional de Energia.
+- **Azores:** SOLENERGE, for solar panels (Decreto Regulamentar Regional n.º 17/2022/A), has closed: its terms are at the end of this section. PROENERGIA has been suspended indefinitely since February 2026. Energy efficiency support under Açores 2030 has been announced, but we've read no call and don't know whether it includes panels. See the Azores energy portal, Portal da Energia dos Açores.
+- **Madeira:** +ENERGIA supports solar panels, batteries, solar water heating and heat pumps for hot water, for households, condominiums and small and medium-sized businesses. The call we read, from 2025, has closed, and the extra money of August 2026 was only for applications already submitted (Portaria n.º 412/2026 da Região). We couldn't confirm whether another has opened. Ask the regional energy directorate, Direção Regional de Energia.
 
 {{factos kind=apoio series=solenerge estado=fechado}}
 

@@ -13,7 +13,7 @@ Para uma família que chega agora, a resposta curta é má: a 24-12-2026 não en
 :::essencial
 - **Já tinhas uma candidatura ao Vale Eficiência?** Vê isso primeiro: pode haver um prazo curto a correr, e falhá-lo cancela tudo.
 - **Pergunta na tua câmara.** Os apoios locais não aparecem nas listas nacionais.
-- **Anunciado não é aberto.** Sem aviso não há regras, valores nem data. Compara os orçamentos pelo preço sem apoio.
+- **Anunciado não é aberto.** Enquanto não houver candidaturas, compara os orçamentos pelo preço sem apoio.
 :::
 
 ## O que está aberto, e para quem {#o-que-esta-aberto}
@@ -47,7 +47,7 @@ O autoconsumo em edifícios da Administração Pública Central tem um aviso pr�
 Para empresas, os apoios vêm sobretudo do Portugal 2030, que não percorremos todo. O que confirmámos a 24-12-2026:
 
 - **Algarve:** há um [aviso para micro, pequenas e médias empresas da região](https://algarve.portugal2030.pt/2026/10/08/algarve-2030-disponibiliza-e1-milhao-para-apoiar-a-transicao-climatica-e-energetica-das-empresas/), em duas fases. Os painéis só entram como complemento de medidas de eficiência energética.
-- **Resto do continente:** o aviso nacional de eficiência energética e descarbonização (SITCE) fechou a 29-05-2026 no regime geral. A fase que faltava é só para grandes empresas em regime contratual de investimento.
+- **Resto do continente:** o aviso nacional de eficiência energética e descarbonização (SITCE) já fechou no regime geral. A fase que faltava é só para grandes empresas em regime contratual de investimento.
 
 Os outros estão nos [avisos do Portugal 2030](https://portugal2030.pt/avisos/).
 
@@ -87,21 +87,9 @@ Não esperes por um apoio sem data, nem compres já a contar que um apoio futuro
 
 ## Os programas que já fecharam {#fechados}
 
-São os que ainda aparecem em anúncios e em conversas de vizinhos. Nenhum aceita novos candidatos.
+São os que ainda aparecem em anúncios e em conversas de vizinhos. Nenhum aceita novos candidatos. As regras de cada edição são as do aviso dela: servem para quem já se candidatou, e para comparar anos.
 
-| Programa | O que pagava |
-|---|---|
-| Edifícios Mais Sustentáveis | Painéis, baterias com painéis, bombas de calor, solar térmico, janelas e isolamento |
-| Vale Eficiência | Janelas, bombas de calor, solar térmico e painéis; a 2.ª fase incluía também bateria. Só para famílias vulneráveis do continente |
-| E-LAR | Trocar fogão, forno ou esquentador a gás por elétrico |
-| Condomínios Residenciais | Só o isolamento térmico do prédio |
-| Comunidades de energia e autoconsumo coletivo | Produção renovável partilhada, com ou sem bateria. Os dois avisos estão em [autoconsumo coletivo](/autoconsumo-coletivo/#apoios) |
-
-O reforço de dinheiro que os Edifícios Mais Sustentáveis tiveram depois foi só para candidaturas já entregues.
-
-### O que cada edição pagava {#historico}
-
-As regras de cada edição são as do aviso dela. Servem para quem já se candidatou, e para comparar anos.
+O reforço de dinheiro que os Edifícios Mais Sustentáveis tiveram depois foi só para candidaturas já entregues. Os avisos para comunidades de energia e autoconsumo coletivo, também fechados, estão em [apoios para partilhar energia](/autoconsumo-coletivo/#apoios).
 
 {{factos kind=apoio series=fundo-ambiental-edificios estado=fechado}}
 
@@ -153,8 +141,8 @@ Isto é a regra, não um parecer fiscal. Numa empresa ou como independente, conf
 
 As ilhas têm apoios próprios, e não os percorremos todos.
 
-- **Açores:** o SOLENERGE, para painéis (Decreto Regulamentar Regional n.º 17/2022/A), fechou a 28-02-2026. O PROENERGIA está suspenso por tempo indeterminado desde fevereiro de 2026. Foi anunciado um apoio à eficiência energética pelo Açores 2030, sem aviso que tenhamos lido e sem se saber se inclui painéis. Vê o Portal da Energia dos Açores.
-- **Madeira:** o +ENERGIA apoia painéis, baterias, solar térmico e bombas de calor para água quente, para famílias, condomínios e PME. O aviso que lemos fechou a 30-05-2025, e o reforço de verba de agosto de 2026 foi só para candidaturas já entregues (Portaria n.º 412/2026 da Região). Não conseguimos confirmar se abriu outro. Pergunta à Direção Regional de Energia.
+- **Açores:** o SOLENERGE, para painéis (Decreto Regulamentar Regional n.º 17/2022/A), já fechou: as condições estão no fim desta secção. O PROENERGIA está suspenso por tempo indeterminado desde fevereiro de 2026. Foi anunciado um apoio à eficiência energética pelo Açores 2030, sem aviso que tenhamos lido e sem se saber se inclui painéis. Vê o Portal da Energia dos Açores.
+- **Madeira:** o +ENERGIA apoia painéis, baterias, solar térmico e bombas de calor para água quente, para famílias, condomínios e PME. O aviso que lemos, o de 2025, já fechou, e o reforço de verba de agosto de 2026 foi só para candidaturas já entregues (Portaria n.º 412/2026 da Região). Não conseguimos confirmar se abriu outro. Pergunta à Direção Regional de Energia.
 
 {{factos kind=apoio series=solenerge estado=fechado}}
 
