@@ -38,7 +38,7 @@ def main():
     ap.add_argument("--no-external", action="store_true"); a = ap.parse_args()
     root = pathlib.Path(a.site).resolve(); bad = []; ext = set(); parsed = {}
     for f in root.rglob("*.html"):
-        p = P(); p.feed(f.read_text(errors="ignore")); parsed[f] = p
+        p = P(); p.feed(f.read_text(encoding="utf-8")); parsed[f] = p
     for f, p in parsed.items():
         base = "/" + str(f.relative_to(root))
         for h in p.links:
